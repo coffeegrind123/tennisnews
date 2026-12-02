@@ -1,17 +1,33 @@
 [
   {
-    "title": "Enjoyed being a guest!\nWe previewed ATP Finals\nThoughts on what Alcaraz is doing with his serve + the new Shelton JCF partnership ✨",
+    "title": "When Andy Murray retired, coached Novak for a minute, then started playing golf like a madman, it was a reminder what a process retirement is for a pro athlete.\nHere I write about an initiative the @atptour has taken to ease that transition.\n tennisconnected.com/atp-expa…",
     "description": "",
-    "link": "https://nitter.catsarch.com/AmyLundyDahl/status/2121727167579250899#m",
+    "link": "https://nitter.catsarch.com/AmyLundyDahl/status/2127871419807584514#m",
     "handle": "amylundydahl",
     "author": "Amy Lundy",
     "outlet": "Tennis Connected",
-    "date": "2026-11-15 00:09 EET",
+    "date": "2026-12-01 23:04 EET",
     "is_retweet": false,
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.028802884786626855,
+      "score": 0.12728475949815227,
+      "detections": []
+    }
+  },
+  {
+    "title": "Men’s & Women’s Tennis are among the hardest to crack at the (US) college level.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/AmyLundyDahl/status/2127474410881986804#m",
+    "handle": "amylundydahl",
+    "author": "Amy Lundy",
+    "outlet": "Tennis Connected",
+    "date": "2026-11-30 20:46 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03730621090398317,
       "detections": []
     }
   },
@@ -60,22 +76,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.13772788051523724,
-      "detections": []
-    }
-  },
-  {
-    "title": "Here are my thoughts on Jannik Sinner and his upcoming surgery. I state these as an orthopedic surgeon specializing in knee surgery/injuries who has cared for numerous high-level athletes, including pros, over the years.\n\nFirst, regarding the presumed diagnosis (that we are being told) of iliotibial band friction syndrome (ITB friction syndrome). ITB friction syndrome is a common overuse ailment, especially in distance runners and cyclists. Not too common in tennis players. It is usually due to ",
-    "description": "",
-    "link": "https://nitter.catsarch.com/drnickUSA/status/2124910966655639598#m",
-    "handle": "amylundydahl",
-    "author": "Amy Lundy",
-    "outlet": "Tennis Connected",
-    "date": "2026-11-23 19:00 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.27883675740211084,
       "detections": []
     }
   },
@@ -400,6 +400,38 @@
     }
   },
   {
+    "title": "@andyroddick is right about Davis Cup! Greatest matches ever. Mexico City. Death threats, in a Bull Ring, bodyguards with machine guns, warnings from the State Dept. Hartford, CT. Fans out of control! Reprimanded by German Tennis A. Go back to old format. Maybe every other year.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/TimMayotte/status/2127766465134899563#m",
+    "handle": "tennispublisher",
+    "author": "Randy Walker",
+    "outlet": "World Tennis Magazine",
+    "date": "2026-12-01 16:07 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.24069348493024315,
+      "detections": []
+    }
+  },
+  {
+    "title": "Six byes in the qualies of the Tallahassee 15K event this week and six byes in MAIN DRAW doubles too... missed opportunities",
+    "description": "",
+    "link": "https://nitter.catsarch.com/TennisPublisher/status/2127521223269597468#m",
+    "handle": "tennispublisher",
+    "author": "Randy Walker",
+    "outlet": "World Tennis Magazine",
+    "date": "2026-11-30 23:52 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.029332859875327487,
+      "detections": []
+    }
+  },
+  {
     "title": "Group photo from our recent PPR Pickleball workshop in China with our international director Nik Slater!",
     "description": "",
     "link": "https://nitter.catsarch.com/ptrtennis/status/2127415935698890856#m",
@@ -448,38 +480,6 @@
     }
   },
   {
-    "title": "Fair point, however, for the first 71 years of the competition that started in 1900, the defending Davis Cup champion got a bye to the final and hosted the final",
-    "description": "",
-    "link": "https://nitter.catsarch.com/TennisPublisher/status/2127047565325619604#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-11-29 16:30 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04713737802199073,
-      "detections": []
-    }
-  },
-  {
-    "title": "Nik Slater, our International Director, recently conducted a PPR pickleball workshop in Singapore. Pickleball is exploding all over Asia and Singapore is one area that has seen some of the biggest growth .",
-    "description": "",
-    "link": "https://nitter.catsarch.com/ptrtennis/status/2126731984043180302#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-11-28 19:36 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03782002310899822,
-      "detections": []
-    }
-  },
-  {
     "title": "Had the chance to attend the USA Standing Adaptive Tennis tournament at @SMU. \n\nThe athletes have decreased mobility due to amputations, congenital conditions, etc., and they are SO impressive. \n\nThis is Nico Basaez from Chile (vs. Yusuke Hatano of Japan). Amazing. @USTATexas",
     "description": "",
     "link": "https://nitter.catsarch.com/BlairHenley/status/1602024208615219207#m",
@@ -492,6 +492,22 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.07516741505665173,
+      "detections": []
+    }
+  },
+  {
+    "title": "Maybe you found the ATP Finals boring this year, but apparently not as boring as Jim Courier found them in 1993\n(@christophclarey!)",
+    "description": "",
+    "link": "https://nitter.catsarch.com/tennisabstract/status/2127735088137846842#m",
+    "handle": "blairhenley",
+    "author": "Blair Henley",
+    "outlet": "World Tennis Magazine",
+    "date": "2026-12-01 14:02 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.043997226573948174,
       "detections": []
     }
   },
@@ -540,22 +556,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.04352624941443914,
-      "detections": []
-    }
-  },
-  {
-    "title": "Coco said she beat everybody's butts at UNO during the rain delay😆",
-    "description": "",
-    "link": "https://nitter.catsarch.com/hoppang121/status/2124331309577523585#m",
-    "handle": "blairhenley",
-    "author": "Blair Henley",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-11-22 04:37 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0693910702720187,
       "detections": []
     }
   },
@@ -800,9 +800,57 @@
     }
   },
   {
+    "title": "I really don’t care much about these awards but Jódar’s dad not even making the nominees is a big joke 😅",
+    "description": "",
+    "link": "https://nohup.cz/josemorgado/status/2127794473035788372#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-01 17:58 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03446555537936072,
+      "detections": []
+    }
+  },
+  {
+    "title": "Incredible stat.",
+    "description": "",
+    "link": "https://nohup.cz/josemorgado/status/2127774881660166632#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-01 16:40 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03912128272722558,
+      "detections": []
+    }
+  },
+  {
+    "title": "Roger Federer and Rafael Nadal sharing a tennis court ❤️🔥",
+    "description": "",
+    "link": "https://nohup.cz/josemorgado/status/2127763858928652425#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-01 15:56 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04921218562971882,
+      "detections": []
+    }
+  },
+  {
     "title": "Three generations \n\nWhat a photo",
     "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2127461695438102810#m",
+    "link": "https://nohup.cz/josemorgado/status/2127461695438102810#m",
     "handle": "josemorgado",
     "author": "José Morgado",
     "outlet": "Record Portugal / SportTV",
@@ -818,7 +866,7 @@
   {
     "title": "Rules for the 2026 Next Gen Finals. \n\nSame as in previous years.",
     "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2127440070252888495#m",
+    "link": "https://nohup.cz/josemorgado/status/2127440070252888495#m",
     "handle": "josemorgado",
     "author": "José Morgado",
     "outlet": "Record Portugal / SportTV",
@@ -832,57 +880,25 @@
     }
   },
   {
-    "title": "From yesterday: \n\nCarlos Alcaraz being Carlos Alcaraz",
+    "title": "Carlos Alcaraz, Alexander Zverev and Ben Shelton to headline charity matches at Australian Open Opening Week",
     "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2127388053014728810#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-11-30 15:03 EET",
+    "link": "https://nohup.cz/MichalSamulski/status/2127472866317000771#m",
+    "handle": "MichalSamulski",
+    "author": "Michal Samulski",
+    "outlet": "ITWA / Tennis Hall of Fame",
+    "date": "2026-11-30 20:40 EET",
     "is_retweet": false,
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.1021564976351095,
-      "detections": []
-    }
-  },
-  {
-    "title": "I’m not really shocked by his words as he was chosen and elected to defend and represent Italian tennis and their players. And he is actually doing a good job…\n\nWhat’s strange is the way the ATP and ITF/World Tennis ignores this kind of quotes every two months and keep giving Italy multiple year deals of big events 😅",
-    "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2127387767311134734#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-11-30 15:02 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.15294888827469233,
-      "detections": []
-    }
-  },
-  {
-    "title": "Carlos Alcaraz will play an exho with Fonseca in São Paulo at December 12th and then start his off season two days later in Murcia. \n\nHolidays for now.",
-    "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2127385321956331664#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-11-30 14:52 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05744855999482232,
+      "score": 0.071004502613723,
       "detections": []
     }
   },
   {
     "title": "2026 WTA Players Awards - nominees\n\nThe winners will be announced across the week of December 14.",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2123709816908439814#m",
+    "link": "https://nohup.cz/MichalSamulski/status/2123709816908439814#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -898,7 +914,7 @@
   {
     "title": "Alexander Zverev, Ben Shelton and Flavio Cobolli are confirmed for next year's ATP500 Munich, 10-18 April.",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2122720220535980350#m",
+    "link": "https://nohup.cz/MichalSamulski/status/2122720220535980350#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -914,7 +930,7 @@
   {
     "title": "2026 Tournament of the Year awards:\n\nATP1000: Shanghai\nATP500: Doha \nATP250: Almaty\n\nStandards of Excellence awards:\n\nATP 1000: Monte-Carlo ATP 500: Barcelona, Beijing, London, Vienna ATP 250: Bastad, Stockholm",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2121644915050566059#m",
+    "link": "https://nohup.cz/MichalSamulski/status/2121644915050566059#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -930,7 +946,7 @@
   {
     "title": "ATP Finals in Turin - singles and doubles draw",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2120849606577705463#m",
+    "link": "https://nohup.cz/MichalSamulski/status/2120849606577705463#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -940,22 +956,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.03864400678608278,
-      "detections": []
-    }
-  },
-  {
-    "title": "Another return to @bybitsthlmopen where it all began for me - starting tennis coverage onsite.\nBack in 1992, I watched Becker, Edberg, Sampras, Stich and Courier at the Globen. Today with Fritz, Rune and Musetti at Kungliga Tennishallen.",
-    "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2120830532829565258#m",
-    "handle": "MichalSamulski",
-    "author": "Michal Samulski",
-    "outlet": "ITWA / Tennis Hall of Fame",
-    "date": "2026-11-12 12:46 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.049609339818030916,
       "detections": []
     }
   }

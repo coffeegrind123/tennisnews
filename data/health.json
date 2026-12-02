@@ -7,17 +7,7 @@
       "count": 20,
       "error": ""
     },
-    "Lob & Smash": {
-      "type": "rss",
-      "count": 20,
-      "error": ""
-    },
     "Tennis Connected": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
-    "Tennis View Magazine": {
       "type": "rss",
       "count": 10,
       "error": ""
@@ -27,7 +17,22 @@
       "count": 10,
       "error": ""
     },
+    "Lob & Smash": {
+      "type": "rss",
+      "count": 20,
+      "error": ""
+    },
+    "Tennis View Magazine": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
     "Tennis365": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
+    "Last Word on Tennis": {
       "type": "rss",
       "count": 10,
       "error": ""
@@ -42,11 +47,6 @@
       "count": 10,
       "error": ""
     },
-    "Open Court": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
     "10sBalls": {
       "type": "rss",
       "count": 16,
@@ -57,9 +57,9 @@
       "count": 20,
       "error": ""
     },
-    "Last Word on Tennis": {
+    "Yahoo Sports Tennis": {
       "type": "rss",
-      "count": 10,
+      "count": 20,
       "error": ""
     },
     "World Tennis Magazine": {
@@ -72,12 +72,12 @@
       "count": 10,
       "error": ""
     },
-    "Ubitennis": {
+    "Open Court": {
       "type": "rss",
-      "count": 20,
+      "count": 10,
       "error": ""
     },
-    "Yahoo Sports Tennis": {
+    "Ubitennis": {
       "type": "rss",
       "count": 20,
       "error": ""
@@ -87,15 +87,15 @@
       "count": 10,
       "error": ""
     },
-    "ESPN Tennis": {
-      "type": "rss",
-      "count": 0,
-      "error": "no entries from any user agent (Mozilla:202, feedparser:202, Mozilla:202); last http=202, bozo=None"
-    },
     "Women's Tennis Blog": {
       "type": "rss",
       "count": 20,
       "error": ""
+    },
+    "ESPN Tennis": {
+      "type": "rss",
+      "count": 0,
+      "error": "no entries from any user agent (Mozilla:202, feedparser:202, Mozilla:202); last http=202, bozo=None"
     },
     "Tennis Ireland": {
       "type": "rss",
@@ -124,7 +124,7 @@
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennisworldusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a62bb002df8f2ae9 Performance and Se"
+        "bodyHead": "www.tennisworldusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6364dad2854acf3 Performance and Se"
       },
       "challenge_retry": "never cleared"
     },
@@ -138,14 +138,14 @@
       "count": 0,
       "error": "",
       "empty_diagnostic": {
-        "url": "https://www.tennis.com.au/news-and-events/news-and-features/all-news",
+        "url": "https://www.tennis.com.au/fan-zone/news",
         "title": "Just a moment...",
-        "htmlLen": 44517,
+        "htmlLen": 44387,
         "bodyTextLen": 265,
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a62bb2058f92ae43 Performance and Securit"
+        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6364fb27e46a219 Performance and Securit"
       },
       "challenge_retry": "never cleared"
     },
@@ -156,7 +156,7 @@
     },
     "Australian Open": {
       "type": "scrape",
-      "count": 11,
+      "count": 14,
       "error": ""
     },
     "US Open": {
@@ -196,8 +196,19 @@
     },
     "Brisbane International": {
       "type": "scrape",
-      "count": 6,
-      "error": ""
+      "count": 0,
+      "error": "",
+      "empty_diagnostic": {
+        "url": "https://www.tennis.com.au/brisbane-international",
+        "title": "Just a moment...",
+        "htmlLen": 44435,
+        "bodyTextLen": 265,
+        "markers": [
+          "cloudflare-challenge"
+        ],
+        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a63656b879efa219 Performance and Securit"
+      },
+      "challenge_retry": "never cleared"
     },
     "Asian Tennis Federation": {
       "type": "scrape",
@@ -216,7 +227,7 @@
     },
     "DuckDuckGo News": {
       "type": "scrape",
-      "count": 134,
+      "count": 137,
       "error": ""
     }
   },
@@ -230,9 +241,9 @@
         "timeline": 1,
         "challenged": 13,
         "rate-limited": 0,
-        "nitter-empty": 1,
+        "nitter-empty": 0,
         "no-tokens": 1,
-        "dead": 101,
+        "dead": 102,
         "retired": 2,
         "retired_skipped": 0
       },
@@ -243,13 +254,13 @@
         "https://nitter.mizuki.st"
       ],
       "verified_bad": [
-        "https://nitter.kareem.one",
         "https://bird.habedieeh.re",
+        "https://nitter.ip6arpa.uk",
         "https://nuku.trabun.org",
-        "https://nitter.freedit.eu",
         "https://nitter.netbub.com",
         "https://lightbrd.com",
-        "https://nitter.ip6arpa.uk",
+        "https://nitter.kareem.one",
+        "https://nitter.freedit.eu",
         "https://nitter.tiekoetter.com"
       ],
       "bases": [
@@ -258,9 +269,9 @@
         "https://nitter.meowing.monster",
         "https://nitter.mizuki.st",
         "https://nitter.femboy.delivery",
-        "https://nitter.adminforge.de",
-        "https://nitter.kareem.one",
-        "https://bird.habedieeh.re"
+        "https://bird.habedieeh.re",
+        "https://nitter.ip6arpa.uk",
+        "https://nuku.trabun.org"
       ]
     },
     "error": "",
@@ -269,9 +280,9 @@
   "proxy_error": "4 attempts failed: URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>",
   "proxy": "configured but UNREACHABLE - fell back to direct",
   "assets": {
-    "blocked": 6462,
-    "allowed": 7802,
-    "blocked_pct": 45.3
+    "blocked": 10340,
+    "allowed": 8021,
+    "blocked_pct": 56.3
   },
   "navigation": {
     "floored": 2,
@@ -336,8 +347,9 @@
       "DDG/ZEIT ONLINE": 1
     }
   },
-  "generated_at": "2026-11-30 17:58:18 UTC",
+  "generated_at": "2026-12-02 00:54:15 UTC",
   "empty_sources": [
+    "Brisbane International",
     "ESPN Tennis",
     "Tennis Australia",
     "Tennis Ireland",
