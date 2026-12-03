@@ -12,7 +12,7 @@
       "count": 10,
       "error": ""
     },
-    "Perfect Tennis": {
+    "Tennis View Magazine": {
       "type": "rss",
       "count": 10,
       "error": ""
@@ -22,7 +22,7 @@
       "count": 20,
       "error": ""
     },
-    "Tennis View Magazine": {
+    "Perfect Tennis": {
       "type": "rss",
       "count": 10,
       "error": ""
@@ -32,7 +32,17 @@
       "count": 10,
       "error": ""
     },
+    "Tennis Now": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
     "Last Word on Tennis": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
+    "World Tennis Magazine": {
       "type": "rss",
       "count": 10,
       "error": ""
@@ -42,17 +52,22 @@
       "count": 20,
       "error": ""
     },
-    "Tennis Now": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
     "10sBalls": {
       "type": "rss",
       "count": 16,
       "error": ""
     },
+    "Racquet Magazine": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
     "BBC Tennis": {
+      "type": "rss",
+      "count": 20,
+      "error": ""
+    },
+    "Ubitennis": {
       "type": "rss",
       "count": 20,
       "error": ""
@@ -62,24 +77,9 @@
       "count": 20,
       "error": ""
     },
-    "World Tennis Magazine": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
-    "Racquet Magazine": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
     "Open Court": {
       "type": "rss",
       "count": 10,
-      "error": ""
-    },
-    "Ubitennis": {
-      "type": "rss",
-      "count": 20,
       "error": ""
     },
     "Tennis Nerd": {
@@ -119,12 +119,12 @@
       "empty_diagnostic": {
         "url": "https://www.tennisworldusa.org/",
         "title": "Just a moment...",
-        "htmlLen": 44347,
+        "htmlLen": 44368,
         "bodyTextLen": 270,
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennisworldusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6364dad2854acf3 Performance and Se"
+        "bodyHead": "www.tennisworldusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a64052ef0d98fa75 Performance and Se"
       },
       "challenge_retry": "never cleared"
     },
@@ -138,14 +138,14 @@
       "count": 0,
       "error": "",
       "empty_diagnostic": {
-        "url": "https://www.tennis.com.au/fan-zone/news",
+        "url": "https://www.tennis.com.au/news-and-events/news-and-features/all-news",
         "title": "Just a moment...",
-        "htmlLen": 44387,
+        "htmlLen": 44538,
         "bodyTextLen": 265,
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6364fb27e46a219 Performance and Securit"
+        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a64054f0efd2b1f6 Performance and Securit"
       },
       "challenge_retry": "never cleared"
     },
@@ -166,7 +166,7 @@
     },
     "Wimbledon": {
       "type": "scrape",
-      "count": 14,
+      "count": 15,
       "error": ""
     },
     "Novak Djokovic": {
@@ -181,8 +181,19 @@
     },
     "USTA Florida": {
       "type": "scrape",
-      "count": 15,
-      "error": ""
+      "count": 0,
+      "error": "",
+      "empty_diagnostic": {
+        "url": "https://www.ustaflorida.com/news/?ki-cf-botcl=1",
+        "title": "Just a moment...",
+        "htmlLen": 44492,
+        "bodyTextLen": 267,
+        "markers": [
+          "cloudflare-challenge"
+        ],
+        "bodyHead": "www.ustaflorida.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a64059fdaf34f7a8 Performance and Secur"
+      },
+      "challenge_retry": "never cleared"
     },
     "Rafael Nadal Fans": {
       "type": "scrape",
@@ -206,7 +217,7 @@
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a63656b879efa219 Performance and Securit"
+        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6405d172d8bb1f6 Performance and Securit"
       },
       "challenge_retry": "never cleared"
     },
@@ -227,12 +238,12 @@
     },
     "DuckDuckGo News": {
       "type": "scrape",
-      "count": 137,
+      "count": 110,
       "error": ""
     }
   },
   "twitter": {
-    "tweets": 60,
+    "tweets": 56,
     "accounts": 12,
     "instances": {
       "status": "discovered",
@@ -241,37 +252,37 @@
         "timeline": 1,
         "challenged": 13,
         "rate-limited": 0,
-        "nitter-empty": 0,
-        "no-tokens": 1,
+        "nitter-empty": 1,
+        "no-tokens": 0,
         "dead": 102,
         "retired": 2,
         "retired_skipped": 0
       },
       "verified_good": [
-        "https://nitter.catsarch.com",
         "https://nohup.cz",
+        "https://nitter.catsarch.com",
         "https://nitter.meowing.monster",
         "https://nitter.mizuki.st"
       ],
       "verified_bad": [
         "https://bird.habedieeh.re",
         "https://nitter.ip6arpa.uk",
-        "https://nuku.trabun.org",
-        "https://nitter.netbub.com",
-        "https://lightbrd.com",
-        "https://nitter.kareem.one",
         "https://nitter.freedit.eu",
+        "https://lightbrd.com",
+        "https://nitter.netbub.com",
+        "https://nitter.kareem.one",
+        "https://nuku.trabun.org",
         "https://nitter.tiekoetter.com"
       ],
       "bases": [
-        "https://nitter.catsarch.com",
         "https://nohup.cz",
+        "https://nitter.catsarch.com",
         "https://nitter.meowing.monster",
         "https://nitter.mizuki.st",
+        "https://nitter.mie.foundation",
         "https://nitter.femboy.delivery",
         "https://bird.habedieeh.re",
-        "https://nitter.ip6arpa.uk",
-        "https://nuku.trabun.org"
+        "https://nitter.ip6arpa.uk"
       ]
     },
     "error": "",
@@ -280,9 +291,9 @@
   "proxy_error": "4 attempts failed: URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>",
   "proxy": "configured but UNREACHABLE - fell back to direct",
   "assets": {
-    "blocked": 10340,
-    "allowed": 8021,
-    "blocked_pct": 56.3
+    "blocked": 6863,
+    "allowed": 7382,
+    "blocked_pct": 48.2
   },
   "navigation": {
     "floored": 2,
@@ -293,15 +304,17 @@
   "defender": {
     "available": true,
     "error": "",
-    "scanned": 607,
-    "flagged": 0,
-    "redacted": 0,
-    "by_source": {},
-    "captured": 0
+    "scanned": 566,
+    "flagged": 1,
+    "redacted": 1,
+    "by_source": {
+      "DDG/Women's Tennis Association": 1
+    },
+    "captured": 1
   },
   "injections": {
-    "total_recorded": 75,
-    "new_this_run": 0,
+    "total_recorded": 76,
+    "new_this_run": 1,
     "repeat_this_run": 0,
     "by_source": {
       "DuckDuckGo News": 25,
@@ -344,15 +357,17 @@
       "DDG/Lente Desportiva이(가) MSN.com에서 작성": 1,
       "DDG/WELT": 1,
       "DDG/Heute auf MSN.com": 1,
-      "DDG/ZEIT ONLINE": 1
+      "DDG/ZEIT ONLINE": 1,
+      "DDG/Women's Tennis Association": 1
     }
   },
-  "generated_at": "2026-12-02 00:54:15 UTC",
+  "generated_at": "2026-12-03 06:06:56 UTC",
   "empty_sources": [
     "Brisbane International",
     "ESPN Tennis",
     "Tennis Australia",
     "Tennis Ireland",
-    "Tennis World USA"
+    "Tennis World USA",
+    "USTA Florida"
   ]
 }
