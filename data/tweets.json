@@ -11,7 +11,23 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.12728475949815227,
+      "score": 0.12273355314397763,
+      "detections": []
+    }
+  },
+  {
+    "title": "The Top 20 Highest Paid Female Athletes of 2026\n\nBy @Sportico \n\n12 #tennis players, including leader Coco Gauff, the Williamses and three players who have not yet won a Grand Slam title: Zheng Qinwen, Jessie Pegula and Alex Eala",
+    "description": "",
+    "link": "https://nitter.catsarch.com/christophclarey/status/2128547232685363557#m",
+    "handle": "amylundydahl",
+    "author": "Amy Lundy",
+    "outlet": "Tennis Connected",
+    "date": "2026-12-03 19:49 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.13159936978388312,
       "detections": []
     }
   },
@@ -27,7 +43,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.11170893995210072,
+      "score": 0.12479224949034859,
       "detections": []
     }
   },
@@ -43,7 +59,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.035792543632431624,
+      "score": 0.03915999164951657,
       "detections": []
     }
   },
@@ -59,23 +75,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03730621090398317,
-      "detections": []
-    }
-  },
-  {
-    "title": "Alcaraz today with Roger Federer and Bjorn Borg in Switzerland 📸🎾\n\nLegends meeting 👀",
-    "description": "",
-    "link": "https://nitter.catsarch.com/alcarazzupdates/status/2127420529631961470#m",
-    "handle": "amylundydahl",
-    "author": "Amy Lundy",
-    "outlet": "Tennis Connected",
-    "date": "2026-11-30 17:12 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.06535971097628071,
+      "score": 0.04334585105566847,
       "detections": []
     }
   },
@@ -91,7 +91,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03937716302516388,
+      "score": 0.039427787981056596,
       "detections": []
     }
   },
@@ -107,7 +107,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0778444872615124,
+      "score": 0.09307176596760183,
       "detections": []
     }
   },
@@ -123,7 +123,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05802558950622253,
+      "score": 0.05412913445811611,
       "detections": []
     }
   },
@@ -139,7 +139,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03737784809793281,
+      "score": 0.04227833258738136,
       "detections": []
     }
   },
@@ -155,7 +155,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.2067450092948178,
+      "score": 0.1983970279557613,
       "detections": []
     }
   },
@@ -171,7 +171,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06147424377533417,
+      "score": 0.07830127598035423,
       "detections": []
     }
   },
@@ -187,7 +187,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.09089576416262182,
+      "score": 0.07330922021295676,
       "detections": []
     }
   },
@@ -203,7 +203,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05258694447134327,
+      "score": 0.06441888410774899,
       "detections": []
     }
   },
@@ -219,7 +219,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04110978562399009,
+      "score": 0.04838077284405698,
       "detections": []
     }
   },
@@ -235,7 +235,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.029767043147506597,
+      "score": 0.031627229987510885,
       "detections": []
     }
   },
@@ -251,7 +251,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03419672292954768,
+      "score": 0.04011619627844751,
       "detections": []
     }
   },
@@ -267,7 +267,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.3805444408157251,
+      "score": 0.5250368602383791,
       "detections": []
     }
   },
@@ -283,7 +283,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05066850152822621,
+      "score": 0.057143928695953146,
       "detections": []
     }
   },
@@ -299,7 +299,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.2797040348766316,
+      "score": 0.2923701160106168,
       "detections": []
     }
   },
@@ -315,7 +315,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.2797040348766316,
+      "score": 0.2923701160106168,
       "detections": []
     }
   },
@@ -331,7 +331,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04946825728992696,
+      "score": 0.050568502715998866,
       "detections": []
     }
   },
@@ -347,7 +347,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.14014470904076168,
+      "score": 0.12956081462992988,
       "detections": []
     }
   },
@@ -363,7 +363,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07269795068233961,
+      "score": 0.07814131045580659,
       "detections": []
     }
   },
@@ -379,7 +379,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07236628939850902,
+      "score": 0.06770853692142656,
       "detections": []
     }
   },
@@ -395,7 +395,23 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07772624301712698,
+      "score": 0.07914131618628042,
+      "detections": []
+    }
+  },
+  {
+    "title": "PPR Coach Developer Lamar Scott encourages you to “elevate” in pickleball and get to a PPR workshop at our headquarters at Saddlebrook or at another location near you!",
+    "description": "",
+    "link": "https://nitter.catsarch.com/pprpickleball/status/2129056424634507440#m",
+    "handle": "tennispublisher",
+    "author": "Randy Walker",
+    "outlet": "World Tennis Magazine",
+    "date": "2026-12-05 05:33 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04577046083572012,
       "detections": []
     }
   },
@@ -411,7 +427,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.048267577978237344,
+      "score": 0.05343768625218977,
       "detections": []
     }
   },
@@ -427,7 +443,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03716731129995745,
+      "score": 0.04263012794332136,
       "detections": []
     }
   },
@@ -443,7 +459,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07156092328690786,
+      "score": 0.07531339816973634,
       "detections": []
     }
   },
@@ -459,30 +475,14 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06797259348831287,
-      "detections": []
-    }
-  },
-  {
-    "title": "Buy or download \"Charlie Pasarell: Serving First: Dreams Realized and Lessons Learned from Family, Friends and a Life in Tennis\" here a.co/d/0hGpKFjs #Amazon via @Amazon",
-    "description": "",
-    "link": "https://nitter.catsarch.com/TennisPublisher/status/2128465145399513224#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-03 14:23 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03896482069287445,
+      "score": 0.07876630185856129,
       "detections": []
     }
   },
   {
     "title": "Had the chance to attend the USA Standing Adaptive Tennis tournament at @SMU. \n\nThe athletes have decreased mobility due to amputations, congenital conditions, etc., and they are SO impressive. \n\nThis is Nico Basaez from Chile (vs. Yusuke Hatano of Japan). Amazing. @USTATexas",
     "description": "",
-    "link": "https://nitter.mie.foundation/BlairHenley/status/1602024208615219207#m",
+    "link": "https://nitter.catsarch.com/BlairHenley/status/1602024208615219207#m",
     "handle": "blairhenley",
     "author": "Blair Henley",
     "outlet": "World Tennis Magazine",
@@ -491,14 +491,30 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07516741505665173,
+      "score": 0.08314474589953268,
+      "detections": []
+    }
+  },
+  {
+    "title": "Alex Eala's Dec. 8 exhibition against Indonesia's Janice Tjen at the Philippine Arena is on track to be the most-attended women's tennis match ever, a source tells @FOS.\n\nThe record is 35,681, set by Serena Williams vs. Kim Clijsters in Brussels in 2010. The arena holds 55,000.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/colincsalao/status/2129002289851764847#m",
+    "handle": "blairhenley",
+    "author": "Blair Henley",
+    "outlet": "World Tennis Magazine",
+    "date": "2026-12-05 01:57 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.048187665386884106,
       "detections": []
     }
   },
   {
     "title": "Full video of Ann Li on The Inside-In Tennis Podcast is live on the YouTube channel.\n\nFull video of Ann Li on The Inside-In Tennis Podcast is live on the YouTube chsa'tannel.ance to talk to. If you don't know her story, you should.\n@BleavNetwork\n\nyoutube.com/watch?v=uDJVuzh5…",
     "description": "",
-    "link": "https://nitter.mie.foundation/MoneyMitchM21/status/2127953281892995092#m",
+    "link": "https://nitter.catsarch.com/MoneyMitchM21/status/2127953281892995092#m",
     "handle": "blairhenley",
     "author": "Blair Henley",
     "outlet": "World Tennis Magazine",
@@ -507,14 +523,14 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05938343506892666,
+      "score": 0.06673577160161373,
       "detections": []
     }
   },
   {
     "title": "NBA Europe vs. EuroLeague: Inside the NBA’s €10 billion plan and what it means for European basketball sportingnews.com/us/nba/news…",
     "description": "",
-    "link": "https://nitter.mie.foundation/sportingnews/status/2128254765817639393#m",
+    "link": "https://nitter.catsarch.com/sportingnews/status/2128254765817639393#m",
     "handle": "blairhenley",
     "author": "Blair Henley",
     "outlet": "World Tennis Magazine",
@@ -523,14 +539,14 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0886500168001732,
+      "score": 0.09855678938431059,
       "detections": []
     }
   },
   {
     "title": "\"If you ask me about some drama or something, I'm the worst person.\" 😂\n\nAnn Li chats about her chill nature, understanding her emotions, & why she's not the one ask about tour drama on The Inside-In Tennis Podcast.\n\nFull episode⬇️\npodcasts.apple.com/us/podcas…\nopen.spotify.com/episode/0o5…",
     "description": "",
-    "link": "https://nitter.mie.foundation/MoneyMitchM21/status/2128242043969589517#m",
+    "link": "https://nitter.catsarch.com/MoneyMitchM21/status/2128242043969589517#m",
     "handle": "blairhenley",
     "author": "Blair Henley",
     "outlet": "World Tennis Magazine",
@@ -539,23 +555,407 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.08077182967600036,
+      "score": 0.05704329372658974,
       "detections": []
     }
   },
   {
-    "title": "Félix Auger-Aliassime is visiting Togo, his father’s homeland, where he is set to deliver more than $500,000, with the support of BNP Paribas, to help thousands of children.\n\nThe Canadian is spending time with young players and local communities during the visit.",
+    "title": "Carlos Alcaraz, Nitto ATP Finals CHAMPION 🏆\n\n#NittoATPFinals",
     "description": "",
-    "link": "https://nitter.mie.foundation/josemorgado/status/2128121342784590176#m",
-    "handle": "blairhenley",
-    "author": "Blair Henley",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-02 15:37 EET",
+    "link": "https://nitter.catsarch.com/TennisTV/status/2124587557044305992#m",
+    "handle": "tennisviewmag",
+    "author": "Tennis View Mag",
+    "outlet": "Tennis View Magazine",
+    "date": "2026-11-22 21:35 EET",
     "is_retweet": true,
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.036273302489789674,
+      "score": 0.07616922580735158,
+      "detections": []
+    }
+  },
+  {
+    "title": "CARLOS ALCARAZ. \n\nNITTO ATP FINALS CHAMPION. \n\n#NittoATPFinals",
+    "description": "",
+    "link": "https://nitter.catsarch.com/TennisTV/status/2124582882777927688#m",
+    "handle": "tennisviewmag",
+    "author": "Tennis View Mag",
+    "outlet": "Tennis View Magazine",
+    "date": "2026-11-22 21:16 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.07235320764650763,
+      "detections": []
+    }
+  },
+  {
+    "title": "Back with a bang. 💥\n\n@carlosalcaraz #NittoATPFinals",
+    "description": "",
+    "link": "https://nitter.catsarch.com/TennisTV/status/2124584133049368695#m",
+    "handle": "tennisviewmag",
+    "author": "Tennis View Mag",
+    "outlet": "Tennis View Magazine",
+    "date": "2026-11-22 21:21 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.20530232100981358,
+      "detections": []
+    }
+  },
+  {
+    "title": "A huge moment for Arribage and Olivetti 🇫🇷\n\nThe French pair defeat Arevalo/Pavic 3-6 7-6 10-6 to claim a maiden Nitto ATP Finals title! 🌟\n\n#NittoATPFinals",
+    "description": "",
+    "link": "https://nitter.catsarch.com/TennisTV/status/2124530248486097014#m",
+    "handle": "tennisviewmag",
+    "author": "Tennis View Mag",
+    "outlet": "Tennis View Magazine",
+    "date": "2026-11-22 17:47 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0637066186843594,
+      "detections": []
+    }
+  },
+  {
+    "title": "It all adds up to this…🏆\n\n@intesasanpaolo | #partner",
+    "description": "",
+    "link": "https://nitter.catsarch.com/atptour/status/2124499026812846106#m",
+    "handle": "tennisviewmag",
+    "author": "Tennis View Mag",
+    "outlet": "Tennis View Magazine",
+    "date": "2026-11-22 15:43 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.24213702644828716,
+      "detections": []
+    }
+  },
+  {
+    "title": "Felix Auger-Aliassime Interview: What clicked at the 2025 US Open?\n\n0:00 Intro \n0:15 NHL Playoffs (@CanadiensMTL ) \n1:30 @uts_tour_  Champion\n4:20 US Open 2025 Run \n9:29 Felix's Change in Mentality  \n12:55 Partnership with  @PolestarCars  \n14:45 Canadian Davis Cup Moments \n17:40 Is Felix the new Father of Canadian Tennis? (Or is it @denis_shapo? 🤔 )\n\n@felixtennis joins The Slice for a mid-clay swing update.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/theslicetennis/status/2047772450298228828#m",
+    "handle": "theslicetennis",
+    "author": "The Slice Tennis",
+    "outlet": "The Slice",
+    "date": "2026-04-24 23:19 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04662039750201252,
+      "detections": []
+    }
+  },
+  {
+    "title": "Alcaraz didn't win, but he still make a statement. How did you like Alcaraz's look this US Open?\n\nPresented by @SIASport\n\n#alcaraz #USOpen #tennis",
+    "description": "",
+    "link": "https://nitter.catsarch.com/theslicetennis/status/2099494620602286223#m",
+    "handle": "theslicetennis",
+    "author": "The Slice Tennis",
+    "outlet": "The Slice",
+    "date": "2026-09-14 16:44 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.12847031732239908,
+      "detections": []
+    }
+  },
+  {
+    "title": "How did Stef beat Arthur? Was it expectations - or the lack thereof? \n\nPresented by @SIASport\n\n#fils #tsitsipas #usopen2026",
+    "description": "",
+    "link": "https://nitter.catsarch.com/theslicetennis/status/2094654232460771681#m",
+    "handle": "theslicetennis",
+    "author": "The Slice Tennis",
+    "outlet": "The Slice",
+    "date": "2026-09-01 08:11 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.09305625184728848,
+      "detections": []
+    }
+  },
+  {
+    "title": "What happened to Sinner? We still don't know - but we miss him at the US Open.\n\nPresented by @SIASport\n\n#sinner #tennis #usopen",
+    "description": "",
+    "link": "https://nitter.catsarch.com/theslicetennis/status/2094288856296145080#m",
+    "handle": "theslicetennis",
+    "author": "The Slice Tennis",
+    "outlet": "The Slice",
+    "date": "2026-08-31 07:59 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.10802246388680846,
+      "detections": []
+    }
+  },
+  {
+    "title": "Djokovic is playing on his own tour. How will he do @usopen?\n\nPresented by @SIASport\n\n#djokovic #cincinnati #usopen2026",
+    "description": "",
+    "link": "https://nitter.catsarch.com/theslicetennis/status/2090301130009915703#m",
+    "handle": "theslicetennis",
+    "author": "The Slice Tennis",
+    "outlet": "The Slice",
+    "date": "2026-08-20 07:53 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.16234388205363884,
+      "detections": []
+    }
+  },
+  {
+    "title": "FIRST TITLE 🏆\n\nIt's third time lucky in tour-level finals for Kimberly Birrell as she claims the all-Aussie battle against Maya Joint 6-4 6-2, scoring her maiden WTA title at the Korea Open!\n\n#GoAussies",
+    "description": "",
+    "link": "https://nitter.catsarch.com/TennisAustralia/status/2104122798918738099#m",
+    "handle": "mattyat",
+    "author": "Matt Trollope",
+    "outlet": "Tennis Australia",
+    "date": "2026-09-27 11:15 EEST",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04606339031995195,
+      "detections": []
+    }
+  },
+  {
+    "title": "Great graphic. And massive fan of the Wikipedia colour scheme 😍",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MattyAT/status/2099245223511736380#m",
+    "handle": "mattyat",
+    "author": "Matt Trollope",
+    "outlet": "Tennis Australia",
+    "date": "2026-09-14 00:13 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.046044345126827674,
+      "detections": []
+    }
+  },
+  {
+    "title": "Outstanding third-set stats for Elena Rybakina:\n\n> 100% first-serve points won\n> 15 winners, 6 unforced errors\n> 4/4 points won at net\n> generated 5 break points to Sabalenka's 0\n\n#USOpen",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MattyAT/status/2098919180179493135#m",
+    "handle": "mattyat",
+    "author": "Matt Trollope",
+    "outlet": "Tennis Australia",
+    "date": "2026-09-13 02:38 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.058084135172919674,
+      "detections": []
+    }
+  },
+  {
+    "title": "Sabalenka v Rybakina.\nThree Grand Slam finals. \nThree three-set battles. \nOne of the best big-stage rivalries.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MattyAT/status/2098898071954600347#m",
+    "handle": "mattyat",
+    "author": "Matt Trollope",
+    "outlet": "Tennis Australia",
+    "date": "2026-09-13 01:14 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0373607233899036,
+      "detections": []
+    }
+  },
+  {
+    "title": "Speaking of match-ups, we're guaranteed a Grand Slam final rematch with Sabalenka through to the #USOpen decider.\n\nSABALENKA v RYBAKINA\nAO 2023 F - Sabalenka won\nAO 2026 F - Rybakina won\n\nSABALENKA v GAUFF\nUS 2023 F - Gauff won\nRG 2025 F - Gauff won",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MattyAT/status/2098216555628917173#m",
+    "handle": "mattyat",
+    "author": "Matt Trollope",
+    "outlet": "Tennis Australia",
+    "date": "2026-09-11 04:06 EEST",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.053163022829473876,
+      "detections": []
+    }
+  },
+  {
+    "title": "Campeoníssimo suíço é fã do carioca!\n\nbolamarela.pt/federer-elogia…",
+    "description": "",
+    "link": "https://nitter.catsarch.com/Bola_Amarela/status/2129033832464560483#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-05 04:03 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.37727574795686514,
+      "detections": []
+    }
+  },
+  {
+    "title": "Interesting lists expected for Brisbane and Hong Kong.\n\nDe Minaur skipping the United Cup this time and playing Brisbane!",
+    "description": "",
+    "link": "https://nitter.catsarch.com/josemorgado/status/2129029741550391426#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-05 03:47 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05342105529869919,
+      "detections": []
+    }
+  },
+  {
+    "title": "Roger Federer with some interesting words about João Fonseca during an event in Brazil.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/josemorgado/status/2128954555916521771#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-04 22:48 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05069956514806841,
+      "detections": []
+    }
+  },
+  {
+    "title": "Sorana Cirstea won’t retire and will keep playing in 2027 after the best season of her career!",
+    "description": "",
+    "link": "https://nitter.catsarch.com/josemorgado/status/2128904362374345162#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-04 19:28 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03852186470556674,
+      "detections": []
+    }
+  },
+  {
+    "title": "A first challenger semifinal for Leo Borg!",
+    "description": "",
+    "link": "https://nitter.catsarch.com/josemorgado/status/2128871289591046249#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-04 17:17 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0597932040241619,
+      "detections": []
+    }
+  },
+  {
+    "title": "Alexander Zverev is the first player confirmed for the ATP500 Hamburg Open, that will take place from 15 to 22 May 2027 at the Rothenbaum.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MichalSamulski/status/2128545558688075880#m",
+    "handle": "MichalSamulski",
+    "author": "Michal Samulski",
+    "outlet": "ITWA / Tennis Hall of Fame",
+    "date": "2026-12-03 19:43 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.06905537135716058,
+      "detections": []
+    }
+  },
+  {
+    "title": "Carlos Alcaraz, Alexander Zverev and Ben Shelton to headline charity matches at Australian Open Opening Week",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MichalSamulski/status/2127472866317000771#m",
+    "handle": "MichalSamulski",
+    "author": "Michal Samulski",
+    "outlet": "ITWA / Tennis Hall of Fame",
+    "date": "2026-11-30 20:40 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0770525820332481,
+      "detections": []
+    }
+  },
+  {
+    "title": "2026 WTA Players Awards - nominees\n\nThe winners will be announced across the week of December 14.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MichalSamulski/status/2123709816908439814#m",
+    "handle": "MichalSamulski",
+    "author": "Michal Samulski",
+    "outlet": "ITWA / Tennis Hall of Fame",
+    "date": "2026-11-20 11:27 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04531668890433945,
+      "detections": []
+    }
+  },
+  {
+    "title": "Alexander Zverev, Ben Shelton and Flavio Cobolli are confirmed for next year's ATP500 Munich, 10-18 April.",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MichalSamulski/status/2122720220535980350#m",
+    "handle": "MichalSamulski",
+    "author": "Michal Samulski",
+    "outlet": "ITWA / Tennis Hall of Fame",
+    "date": "2026-11-17 17:55 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0823984547974273,
+      "detections": []
+    }
+  },
+  {
+    "title": "2026 Tournament of the Year awards:\n\nATP1000: Shanghai\nATP500: Doha \nATP250: Almaty\n\nStandards of Excellence awards:\n\nATP 1000: Monte-Carlo ATP 500: Barcelona, Beijing, London, Vienna ATP 250: Bastad, Stockholm",
+    "description": "",
+    "link": "https://nitter.catsarch.com/MichalSamulski/status/2121644915050566059#m",
+    "handle": "MichalSamulski",
+    "author": "Michal Samulski",
+    "outlet": "ITWA / Tennis Hall of Fame",
+    "date": "2026-11-14 18:42 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04665474196923189,
       "detections": []
     }
   }
