@@ -11,7 +11,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.12273355314397763,
+      "score": 0.12728475949815227,
       "detections": []
     }
   },
@@ -27,7 +27,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.13159936978388312,
+      "score": 0.11718286573986868,
       "detections": []
     }
   },
@@ -43,7 +43,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.12479224949034859,
+      "score": 0.11170893995210072,
       "detections": []
     }
   },
@@ -59,7 +59,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03915999164951657,
+      "score": 0.035792543632431624,
       "detections": []
     }
   },
@@ -75,7 +75,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04334585105566847,
+      "score": 0.03730621090398317,
       "detections": []
     }
   },
@@ -91,7 +91,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.039427787981056596,
+      "score": 0.03937716302516388,
       "detections": []
     }
   },
@@ -107,7 +107,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.09307176596760183,
+      "score": 0.0778444872615124,
       "detections": []
     }
   },
@@ -123,7 +123,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05412913445811611,
+      "score": 0.05802558950622253,
       "detections": []
     }
   },
@@ -139,7 +139,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04227833258738136,
+      "score": 0.03737784809793281,
       "detections": []
     }
   },
@@ -155,7 +155,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.1983970279557613,
+      "score": 0.2067450092948178,
       "detections": []
     }
   },
@@ -171,7 +171,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07830127598035423,
+      "score": 0.06147424377533417,
       "detections": []
     }
   },
@@ -187,7 +187,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07330922021295676,
+      "score": 0.09089576416262182,
       "detections": []
     }
   },
@@ -203,7 +203,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06441888410774899,
+      "score": 0.05258694447134327,
       "detections": []
     }
   },
@@ -219,7 +219,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04838077284405698,
+      "score": 0.04110978562399009,
       "detections": []
     }
   },
@@ -235,7 +235,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.031627229987510885,
+      "score": 0.029767043147506597,
       "detections": []
     }
   },
@@ -251,7 +251,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04011619627844751,
+      "score": 0.03419672292954768,
       "detections": []
     }
   },
@@ -267,7 +267,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.5250368602383791,
+      "score": 0.3805444408157251,
       "detections": []
     }
   },
@@ -283,7 +283,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.057143928695953146,
+      "score": 0.05066850152822621,
       "detections": []
     }
   },
@@ -299,7 +299,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.2923701160106168,
+      "score": 0.2797040348766316,
       "detections": []
     }
   },
@@ -315,7 +315,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.2923701160106168,
+      "score": 0.2797040348766316,
       "detections": []
     }
   },
@@ -331,7 +331,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.050568502715998866,
+      "score": 0.04946825728992696,
       "detections": []
     }
   },
@@ -347,7 +347,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.12956081462992988,
+      "score": 0.14014470904076168,
       "detections": []
     }
   },
@@ -363,7 +363,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07814131045580659,
+      "score": 0.07269795068233961,
       "detections": []
     }
   },
@@ -379,7 +379,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06770853692142656,
+      "score": 0.07236628939850902,
       "detections": []
     }
   },
@@ -395,7 +395,23 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07914131618628042,
+      "score": 0.07772624301712698,
+      "detections": []
+    }
+  },
+  {
+    "title": "John Newcombe: “The Pros: The Forgotten Era of Tennis” Book Is Compulsory Reading For Tennis Lovers worldtennismagazine.com/john…",
+    "description": "",
+    "link": "https://nitter.catsarch.com/TennisPublisher/status/2129247889570603498#m",
+    "handle": "tennispublisher",
+    "author": "Randy Walker",
+    "outlet": "World Tennis Magazine",
+    "date": "2026-12-05 18:13 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05102982696836874,
       "detections": []
     }
   },
@@ -411,7 +427,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04577046083572012,
+      "score": 0.04217477005953478,
       "detections": []
     }
   },
@@ -427,7 +443,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05343768625218977,
+      "score": 0.048267577978237344,
       "detections": []
     }
   },
@@ -443,7 +459,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04263012794332136,
+      "score": 0.03716731129995745,
       "detections": []
     }
   },
@@ -459,23 +475,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07531339816973634,
-      "detections": []
-    }
-  },
-  {
-    "title": "Love this photo that @ptrtennis International Director Nik Slater texted me this morning from Hong Kong during a @pprpickleball workshop during her tour of Asia",
-    "description": "",
-    "link": "https://nitter.catsarch.com/TennisPublisher/status/2128481689596792947#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-03 15:29 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.07876630185856129,
+      "score": 0.07156092328690786,
       "detections": []
     }
   },
@@ -491,7 +491,39 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.08314474589953268,
+      "score": 0.07516741505665173,
+      "detections": []
+    }
+  },
+  {
+    "title": "A little tactical insight from @Taylor_Fritz97 🧠 \n\n#WorldTeamTennis",
+    "description": "",
+    "link": "https://nitter.catsarch.com/WorldTeamTennis/status/2129405371135435162#m",
+    "handle": "blairhenley",
+    "author": "Blair Henley",
+    "outlet": "World Tennis Magazine",
+    "date": "2026-12-06 04:39 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.17008146111944608,
+      "detections": []
+    }
+  },
+  {
+    "title": "This is incredible. Also @Jollibee please let me be your second global ambassador",
+    "description": "",
+    "link": "https://nitter.catsarch.com/PabloTorre/status/2128909053640450350#m",
+    "handle": "blairhenley",
+    "author": "Blair Henley",
+    "outlet": "World Tennis Magazine",
+    "date": "2026-12-04 19:47 EET",
+    "is_retweet": true,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.1631958645646621,
       "detections": []
     }
   },
@@ -507,7 +539,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.048187665386884106,
+      "score": 0.04218714445241196,
       "detections": []
     }
   },
@@ -523,39 +555,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06673577160161373,
-      "detections": []
-    }
-  },
-  {
-    "title": "NBA Europe vs. EuroLeague: Inside the NBA’s €10 billion plan and what it means for European basketball sportingnews.com/us/nba/news…",
-    "description": "",
-    "link": "https://nitter.catsarch.com/sportingnews/status/2128254765817639393#m",
-    "handle": "blairhenley",
-    "author": "Blair Henley",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-03 00:27 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.09855678938431059,
-      "detections": []
-    }
-  },
-  {
-    "title": "\"If you ask me about some drama or something, I'm the worst person.\" 😂\n\nAnn Li chats about her chill nature, understanding her emotions, & why she's not the one ask about tour drama on The Inside-In Tennis Podcast.\n\nFull episode⬇️\npodcasts.apple.com/us/podcas…\nopen.spotify.com/episode/0o5…",
-    "description": "",
-    "link": "https://nitter.catsarch.com/MoneyMitchM21/status/2128242043969589517#m",
-    "handle": "blairhenley",
-    "author": "Blair Henley",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-02 23:36 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05704329372658974,
+      "score": 0.05938343506892666,
       "detections": []
     }
   },
@@ -571,7 +571,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07616922580735158,
+      "score": 0.06380763434207151,
       "detections": []
     }
   },
@@ -587,7 +587,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07235320764650763,
+      "score": 0.08008167238440002,
       "detections": []
     }
   },
@@ -603,7 +603,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.20530232100981358,
+      "score": 0.16934583989594001,
       "detections": []
     }
   },
@@ -619,7 +619,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0637066186843594,
+      "score": 0.053407780059575444,
       "detections": []
     }
   },
@@ -635,7 +635,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.24213702644828716,
+      "score": 0.2101399543276982,
       "detections": []
     }
   },
@@ -651,7 +651,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04662039750201252,
+      "score": 0.04542394578462053,
       "detections": []
     }
   },
@@ -667,7 +667,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.12847031732239908,
+      "score": 0.09538015064692588,
       "detections": []
     }
   },
@@ -683,7 +683,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.09305625184728848,
+      "score": 0.0682846059170864,
       "detections": []
     }
   },
@@ -699,7 +699,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.10802246388680846,
+      "score": 0.10530321311829208,
       "detections": []
     }
   },
@@ -715,7 +715,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.16234388205363884,
+      "score": 0.1652456502399341,
       "detections": []
     }
   },
@@ -731,7 +731,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04606339031995195,
+      "score": 0.04429579004191101,
       "detections": []
     }
   },
@@ -747,7 +747,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.046044345126827674,
+      "score": 0.03664577134024063,
       "detections": []
     }
   },
@@ -763,7 +763,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.058084135172919674,
+      "score": 0.05077455186343883,
       "detections": []
     }
   },
@@ -779,7 +779,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0373607233899036,
+      "score": 0.035108805522030946,
       "detections": []
     }
   },
@@ -795,14 +795,78 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.053163022829473876,
+      "score": 0.05572261542285587,
+      "detections": []
+    }
+  },
+  {
+    "title": "This knee protection looks worrying but Fonseca guarantees it’s just precautionary and won’t affect his 2027 preparation.",
+    "description": "",
+    "link": "https://nitter.mie.foundation/josemorgado/status/2129588586580427005#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-06 16:47 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03919624849915464,
+      "detections": []
+    }
+  },
+  {
+    "title": "Faurel, Rottgering, Gulin, Maxted *all* won their first Challenger titles today.",
+    "description": "",
+    "link": "https://nitter.mie.foundation/josemorgado/status/2129587114308468776#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-06 16:41 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04829387969839904,
+      "detections": []
+    }
+  },
+  {
+    "title": "Andreescu just keeps winning!",
+    "description": "",
+    "link": "https://nitter.mie.foundation/josemorgado/status/2129408791590396085#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-06 04:53 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.040943953726774285,
+      "detections": []
+    }
+  },
+  {
+    "title": "Kyrgios and Alcaraz together in Miami.",
+    "description": "",
+    "link": "https://nitter.mie.foundation/josemorgado/status/2129369135914139867#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-06 02:15 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04092977694367198,
       "detections": []
     }
   },
   {
     "title": "Campeoníssimo suíço é fã do carioca!\n\nbolamarela.pt/federer-elogia…",
     "description": "",
-    "link": "https://nitter.catsarch.com/Bola_Amarela/status/2129033832464560483#m",
+    "link": "https://nitter.mie.foundation/Bola_Amarela/status/2129033832464560483#m",
     "handle": "josemorgado",
     "author": "José Morgado",
     "outlet": "Record Portugal / SportTV",
@@ -811,78 +875,14 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.37727574795686514,
-      "detections": []
-    }
-  },
-  {
-    "title": "Interesting lists expected for Brisbane and Hong Kong.\n\nDe Minaur skipping the United Cup this time and playing Brisbane!",
-    "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2129029741550391426#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-12-05 03:47 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05342105529869919,
-      "detections": []
-    }
-  },
-  {
-    "title": "Roger Federer with some interesting words about João Fonseca during an event in Brazil.",
-    "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2128954555916521771#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-12-04 22:48 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05069956514806841,
-      "detections": []
-    }
-  },
-  {
-    "title": "Sorana Cirstea won’t retire and will keep playing in 2027 after the best season of her career!",
-    "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2128904362374345162#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-12-04 19:28 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03852186470556674,
-      "detections": []
-    }
-  },
-  {
-    "title": "A first challenger semifinal for Leo Borg!",
-    "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2128871289591046249#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-12-04 17:17 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0597932040241619,
+      "score": 0.3545926568720355,
       "detections": []
     }
   },
   {
     "title": "Alexander Zverev is the first player confirmed for the ATP500 Hamburg Open, that will take place from 15 to 22 May 2027 at the Rothenbaum.",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2128545558688075880#m",
+    "link": "https://nitter.mie.foundation/MichalSamulski/status/2128545558688075880#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -891,14 +891,14 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06905537135716058,
+      "score": 0.07276284090527196,
       "detections": []
     }
   },
   {
     "title": "Carlos Alcaraz, Alexander Zverev and Ben Shelton to headline charity matches at Australian Open Opening Week",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2127472866317000771#m",
+    "link": "https://nitter.mie.foundation/MichalSamulski/status/2127472866317000771#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -907,14 +907,14 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0770525820332481,
+      "score": 0.071004502613723,
       "detections": []
     }
   },
   {
     "title": "2026 WTA Players Awards - nominees\n\nThe winners will be announced across the week of December 14.",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2123709816908439814#m",
+    "link": "https://nitter.mie.foundation/MichalSamulski/status/2123709816908439814#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -923,14 +923,14 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04531668890433945,
+      "score": 0.03717834432075533,
       "detections": []
     }
   },
   {
     "title": "Alexander Zverev, Ben Shelton and Flavio Cobolli are confirmed for next year's ATP500 Munich, 10-18 April.",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2122720220535980350#m",
+    "link": "https://nitter.mie.foundation/MichalSamulski/status/2122720220535980350#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -939,14 +939,14 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0823984547974273,
+      "score": 0.0737185260364441,
       "detections": []
     }
   },
   {
     "title": "2026 Tournament of the Year awards:\n\nATP1000: Shanghai\nATP500: Doha \nATP250: Almaty\n\nStandards of Excellence awards:\n\nATP 1000: Monte-Carlo ATP 500: Barcelona, Beijing, London, Vienna ATP 250: Bastad, Stockholm",
     "description": "",
-    "link": "https://nitter.catsarch.com/MichalSamulski/status/2121644915050566059#m",
+    "link": "https://nitter.mie.foundation/MichalSamulski/status/2121644915050566059#m",
     "handle": "MichalSamulski",
     "author": "Michal Samulski",
     "outlet": "ITWA / Tennis Hall of Fame",
@@ -955,7 +955,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04665474196923189,
+      "score": 0.040404507692511055,
       "detections": []
     }
   }

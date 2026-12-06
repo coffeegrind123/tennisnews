@@ -2,6 +2,11 @@
   "browser_ok": true,
   "browser_error": "",
   "sources": {
+    "Lob & Smash": {
+      "type": "rss",
+      "count": 20,
+      "error": ""
+    },
     "Tennis Majors": {
       "type": "rss",
       "count": 20,
@@ -17,22 +22,12 @@
       "count": 10,
       "error": ""
     },
-    "Tennis View Magazine": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
     "Last Word on Tennis": {
       "type": "rss",
       "count": 10,
       "error": ""
     },
-    "Lob & Smash": {
-      "type": "rss",
-      "count": 20,
-      "error": ""
-    },
-    "Tennis Now": {
+    "Tennis View Magazine": {
       "type": "rss",
       "count": 10,
       "error": ""
@@ -47,12 +42,12 @@
       "count": 20,
       "error": ""
     },
-    "BBC Tennis": {
+    "Tennis Now": {
       "type": "rss",
-      "count": 20,
+      "count": 10,
       "error": ""
     },
-    "Ubitennis": {
+    "BBC Tennis": {
       "type": "rss",
       "count": 20,
       "error": ""
@@ -62,7 +57,12 @@
       "count": 10,
       "error": ""
     },
-    "Yahoo Sports Tennis": {
+    "Open Court": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
+    "Ubitennis": {
       "type": "rss",
       "count": 20,
       "error": ""
@@ -72,19 +72,19 @@
       "count": 10,
       "error": ""
     },
-    "World Tennis Magazine": {
-      "type": "rss",
-      "count": 9,
-      "error": ""
-    },
-    "Open Court": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
-    "Women's Tennis Blog": {
+    "Yahoo Sports Tennis": {
       "type": "rss",
       "count": 20,
+      "error": ""
+    },
+    "10sBalls": {
+      "type": "rss",
+      "count": 16,
+      "error": ""
+    },
+    "World Tennis Magazine": {
+      "type": "rss",
+      "count": 10,
       "error": ""
     },
     "ESPN Tennis": {
@@ -97,15 +97,15 @@
       "count": 0,
       "error": "no entries from any user agent (Mozilla:403, feedparser:403, Mozilla:403); last http=403, bozo=<unknown>:15:4: mismatched tag"
     },
-    "10sBalls": {
+    "Women's Tennis Blog": {
       "type": "rss",
-      "count": 16,
+      "count": 20,
       "error": ""
     },
     "ATP Tour": {
       "type": "scrape",
-      "count": 0,
-      "error": "ATP Tour: never got past the Cloudflare challenge"
+      "count": 15,
+      "error": ""
     },
     "Tennis.com": {
       "type": "scrape",
@@ -119,12 +119,12 @@
       "empty_diagnostic": {
         "url": "https://www.tennisworldusa.org/",
         "title": "Just a moment...",
-        "htmlLen": 44246,
+        "htmlLen": 44212,
         "bodyTextLen": 270,
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennisworldusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a653e6659b9cca2b Performance and Se"
+        "bodyHead": "www.tennisworldusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a65c20e8ec635b86 Performance and Se"
       },
       "challenge_retry": "never cleared"
     },
@@ -140,12 +140,12 @@
       "empty_diagnostic": {
         "url": "https://www.tennis.com.au/news-and-events/news-and-features/all-news",
         "title": "Just a moment...",
-        "htmlLen": 44399,
+        "htmlLen": 44362,
         "bodyTextLen": 265,
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a653e8663fa63d1c Performance and Securit"
+        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a65c22e9ea597c0e Performance and Securit"
       },
       "challenge_retry": "never cleared"
     },
@@ -156,7 +156,7 @@
     },
     "Australian Open": {
       "type": "scrape",
-      "count": 11,
+      "count": 14,
       "error": ""
     },
     "US Open": {
@@ -201,12 +201,12 @@
       "empty_diagnostic": {
         "url": "https://www.tennis.com.au/brisbane-international",
         "title": "Just a moment...",
-        "htmlLen": 44316,
+        "htmlLen": 44274,
         "bodyTextLen": 265,
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a653efe06fb03d1c Performance and Securit"
+        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a65c2ae3c9d7881c Performance and Securit"
       },
       "challenge_retry": "never cleared"
     },
@@ -227,7 +227,7 @@
     },
     "DuckDuckGo News": {
       "type": "scrape",
-      "count": 137,
+      "count": 138,
       "error": ""
     }
   },
@@ -236,10 +236,10 @@
     "accounts": 12,
     "instances": {
       "status": "discovered",
-      "candidates": 118,
+      "candidates": 117,
       "tiers": {
         "timeline": 0,
-        "challenged": 13,
+        "challenged": 12,
         "rate-limited": 0,
         "nitter-empty": 0,
         "no-tokens": 1,
@@ -249,30 +249,29 @@
       },
       "verified_good": [
         "https://nitter.catsarch.com",
-        "https://nitter.meowing.monster",
         "https://nitter.mie.foundation",
         "https://nitter.mizuki.st",
         "https://nohup.cz"
       ],
       "verified_bad": [
-        "https://bird.habedieeh.re",
-        "https://nitter.ip6arpa.uk",
-        "https://nitter.netbub.com",
         "https://nitter.freedit.eu",
-        "https://lightbrd.com",
+        "https://bird.habedieeh.re",
+        "https://nitter.netbub.com",
         "https://nuku.trabun.org",
+        "https://lightbrd.com",
         "https://nitter.kareem.one",
+        "https://nitter.ip6arpa.uk",
         "https://nitter.tiekoetter.com"
       ],
       "bases": [
         "https://nitter.catsarch.com",
-        "https://nitter.meowing.monster",
         "https://nitter.mie.foundation",
         "https://nitter.mizuki.st",
         "https://nohup.cz",
         "https://nitter.femboy.delivery",
+        "https://nitter.freedit.eu",
         "https://bird.habedieeh.re",
-        "https://nitter.ip6arpa.uk"
+        "https://nitter.netbub.com"
       ]
     },
     "error": "",
@@ -281,9 +280,9 @@
   "proxy_error": "4 attempts failed: URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>",
   "proxy": "configured but UNREACHABLE - fell back to direct",
   "assets": {
-    "blocked": 5321,
-    "allowed": 7564,
-    "blocked_pct": 41.3
+    "blocked": 7565,
+    "allowed": 8013,
+    "blocked_pct": 48.6
   },
   "navigation": {
     "floored": 2,
@@ -294,7 +293,7 @@
   "defender": {
     "available": true,
     "error": "",
-    "scanned": 588,
+    "scanned": 613,
     "flagged": 0,
     "redacted": 0,
     "by_source": {},
@@ -349,9 +348,8 @@
       "DDG/Women's Tennis Association": 1
     }
   },
-  "generated_at": "2026-12-05 15:06:54 UTC",
+  "generated_at": "2026-12-06 15:05:24 UTC",
   "empty_sources": [
-    "ATP Tour",
     "Brisbane International",
     "ESPN Tennis",
     "Tennis Australia",
