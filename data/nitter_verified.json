@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:01:04+00:00",
+  "updated_at": "2026-12-07T18:08:37+00:00",
   "instances": {
     "https://bird.habedieeh.re": {
       "last_fail": "2026-10-15T18:19:36+00:00",
@@ -20,7 +20,7 @@
       "retired_at": "2026-09-03T19:31:19+00:00",
       "permanent": false,
       "reason": "",
-      "last_ok": "2026-12-07T17:01:04+00:00",
+      "last_ok": "2026-12-07T18:03:10+00:00",
       "fails_since_ok": 0,
       "tweets": 5
     },
@@ -38,8 +38,8 @@
       "permanent": false
     },
     "https://nitter.femboy.delivery": {
-      "last_fail": "2026-12-04T21:54:31+00:00",
-      "fails_since_ok": 1,
+      "last_fail": "2026-12-07T18:05:04+00:00",
+      "fails_since_ok": 2,
       "reason": "interstitial did not clear in the browser",
       "permanent": false
     },
@@ -53,11 +53,11 @@
     },
     "https://nitter.ip6arpa.uk": {
       "last_ok": "2026-11-12T17:27:59+00:00",
-      "fails_since_ok": 4,
+      "fails_since_ok": 5,
       "tweets": 5,
       "reason": "interstitial did not clear in the browser",
       "permanent": false,
-      "last_fail": "2026-12-04T21:58:01+00:00"
+      "last_fail": "2026-12-07T18:08:37+00:00"
     },
     "https://nitter.jaydenha.uk": {
       "last_fail": "2026-11-11T13:29:05+00:00",
@@ -66,8 +66,8 @@
       "permanent": false
     },
     "https://nitter.kareem.one": {
-      "last_fail": "2026-10-15T18:19:31+00:00",
-      "fails_since_ok": 8,
+      "last_fail": "2026-12-07T18:05:06+00:00",
+      "fails_since_ok": 9,
       "reason": "interstitial did not clear in the browser",
       "permanent": true
     },
@@ -80,8 +80,8 @@
       "last_fail": "2026-12-04T21:54:15+00:00"
     },
     "https://nitter.mie.foundation": {
-      "last_fail": "2026-12-07T17:01:01+00:00",
-      "fails_since_ok": 1,
+      "last_fail": "2026-12-07T18:04:57+00:00",
+      "fails_since_ok": 2,
       "reason": "https://nitter.mie.foundation: instance has no X auth tokens",
       "permanent": false,
       "last_ok": "2026-12-06T15:05:14+00:00",
@@ -102,8 +102,8 @@
       "reason": "operator retired the instance: nitter.net Cease and desist On 24 August 2026 cease and desist letters have been sent by X&nbsp;Corp. demanding a perman"
     },
     "https://nitter.netbub.com": {
-      "last_fail": "2026-12-04T21:58:02+00:00",
-      "fails_since_ok": 4,
+      "last_fail": "2026-12-07T18:05:06+00:00",
+      "fails_since_ok": 5,
       "reason": "interstitial did not clear in the browser",
       "permanent": false
     },
@@ -135,11 +135,11 @@
     },
     "https://nohup.cz": {
       "last_ok": "2026-12-03T06:05:12+00:00",
-      "fails_since_ok": 1,
+      "fails_since_ok": 2,
       "tweets": 5,
       "reason": "https://nohup.cz: instance has no X auth tokens",
       "permanent": false,
-      "last_fail": "2026-12-04T21:54:17+00:00"
+      "last_fail": "2026-12-07T18:04:58+00:00"
     },
     "https://nt.vern.cc": {
       "last_fail": "2026-09-03T17:43:23+00:00",
@@ -155,10 +155,11 @@
     },
     "https://twiiit.com": {
       "last_ok": "2026-11-11T19:47:36+00:00",
-      "fails_since_ok": 0,
+      "fails_since_ok": 1,
       "tweets": 5,
-      "reason": "",
-      "permanent": false
+      "reason": "interstitial did not clear in the browser",
+      "permanent": false,
+      "last_fail": "2026-12-07T18:05:06+00:00"
     },
     "https://xcancel.com": {
       "retired": true,

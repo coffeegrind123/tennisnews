@@ -11,12 +11,12 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.12273355314397763,
+      "score": 0.12728475949815227,
       "detections": []
     }
   },
   {
-    "title": "[redacted: this text was flagged as a prompt-injection payload]",
+    "title": "🗣 Ivan Ljubicic à propos de Roger Federer : « Quand j'ai commencé à travailler avec lui, mentalement c’était plus difficile contre Rafa, parce qu'il avait perdu beaucoup de matchs. Mais après, quand il a trouvé la clé tactique, c’est devenu un peu plus simple, et il a gagné sept des huit derniers matchs qu'ils ont joués.\n\nContre Novak c'était l'inverse. C'était plutôt difficile de tenir ce haut niveau pour 3-4 heures, surtout vers la fin de sa carrière. Tactiquement Roger savait quoi faire. Men",
     "description": "",
     "link": "https://nitter.catsarch.com/TennisLegende/status/2129608002789409197#m",
     "handle": "amylundydahl",
@@ -26,10 +26,9 @@
     "is_retweet": true,
     "injection": {
       "scanned": true,
-      "risk": "high",
-      "score": 0.866434971737621,
-      "detections": [],
-      "redacted": true
+      "risk": "medium",
+      "score": 0.8497248399407207,
+      "detections": []
     }
   },
   {
@@ -44,7 +43,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.08680155393727589,
+      "score": 0.08074785804088735,
       "detections": []
     }
   },
@@ -60,7 +59,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.12670497187042334,
+      "score": 0.11533225723401389,
       "detections": []
     }
   },
@@ -76,7 +75,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.13159936978388312,
+      "score": 0.11718286573986868,
       "detections": []
     }
   },
@@ -92,7 +91,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.039427787981056596,
+      "score": 0.03937716302516388,
       "detections": []
     }
   },
@@ -108,7 +107,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.09307176596760183,
+      "score": 0.0778444872615124,
       "detections": []
     }
   },
@@ -124,7 +123,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05412913445811611,
+      "score": 0.05802558950622253,
       "detections": []
     }
   },
@@ -140,7 +139,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04227833258738136,
+      "score": 0.03737784809793281,
       "detections": []
     }
   },
@@ -156,7 +155,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.1983970279557613,
+      "score": 0.2067450092948178,
       "detections": []
     }
   },
@@ -172,7 +171,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07830127598035423,
+      "score": 0.06147424377533417,
       "detections": []
     }
   },
@@ -188,7 +187,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07330922021295676,
+      "score": 0.09089576416262182,
       "detections": []
     }
   },
@@ -204,7 +203,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06441888410774899,
+      "score": 0.05258694447134327,
       "detections": []
     }
   },
@@ -220,7 +219,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04838077284405698,
+      "score": 0.04110978562399009,
       "detections": []
     }
   },
@@ -236,7 +235,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.031627229987510885,
+      "score": 0.029767043147506597,
       "detections": []
     }
   },
@@ -252,7 +251,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04011619627844751,
+      "score": 0.03419672292954768,
       "detections": []
     }
   },
@@ -268,7 +267,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.5250368602383791,
+      "score": 0.3805444408157251,
       "detections": []
     }
   },
@@ -284,7 +283,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.057143928695953146,
+      "score": 0.05066850152822621,
       "detections": []
     }
   },
@@ -300,7 +299,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.2923701160106168,
+      "score": 0.2797040348766316,
       "detections": []
     }
   },
@@ -316,167 +315,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.2923701160106168,
-      "detections": []
-    }
-  },
-  {
-    "title": "No matter how much you dispise Trump, this descends to Trumpian depths. It's like the firing squad and the Fort Hood shooter - civilized conduct should have been maintained. Sadly, while well intentioned, this is simply hateful. vulgar and embarrassing.\nIt exacerbates everything.",
-    "description": "",
-    "link": "https://nitter.catsarch.com/tomtebbutt/status/2129980347945189545#m",
-    "handle": "tomtebbutt",
-    "author": "Tom Tebbutt",
-    "outlet": "Tennis Canada",
-    "date": "2026-12-07 18:44 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.5167043698015132,
-      "detections": []
-    }
-  },
-  {
-    "title": "A welcome sight",
-    "description": "",
-    "link": "https://nitter.catsarch.com/tomtebbutt/status/2129642879471722578#m",
-    "handle": "tomtebbutt",
-    "author": "Tom Tebbutt",
-    "outlet": "Tennis Canada",
-    "date": "2026-12-06 20:23 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.033118592496539534,
-      "detections": []
-    }
-  },
-  {
-    "title": "Viva Italia",
-    "description": "",
-    "link": "https://nitter.catsarch.com/tomtebbutt/status/2129634853893374128#m",
-    "handle": "tomtebbutt",
-    "author": "Tom Tebbutt",
-    "outlet": "Tennis Canada",
-    "date": "2026-12-06 19:51 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.09665174085423367,
-      "detections": []
-    }
-  },
-  {
-    "title": "There are so many out there. MuZetti is the one that really bugs me - almost hard to mispronounce!",
-    "description": "",
-    "link": "https://nitter.catsarch.com/tomtebbutt/status/2129632893605695845#m",
-    "handle": "tomtebbutt",
-    "author": "Tom Tebbutt",
-    "outlet": "Tennis Canada",
-    "date": "2026-12-06 19:43 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.054379457636762406,
-      "detections": []
-    }
-  },
-  {
-    "title": "HEADS UP TO WTT COMMENTATORS:\nBianca Andreescu does not like \"An-dray-ess-koo.\"\nThe proper pronunciation is \"An-dress-koo.\"\nCheck out the WTATennis.com site. No extra syllable.",
-    "description": "",
-    "link": "https://nitter.catsarch.com/tomtebbutt/status/2129625173594648900#m",
-    "handle": "tomtebbutt",
-    "author": "Tom Tebbutt",
-    "outlet": "Tennis Canada",
-    "date": "2026-12-06 19:13 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.053193836015591515,
-      "detections": []
-    }
-  },
-  {
-    "title": "\"Pete Sampras: Greatness Revisited\" by Steve Flink for sale and download here a.co/d/0fg1zUOA #Amazon via @Amazon",
-    "description": "",
-    "link": "https://nitter.catsarch.com/NewChapterMedia/status/2129244944409764339#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-05 18:02 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04976062611816978,
-      "detections": []
-    }
-  },
-  {
-    "title": "John Newcombe: “The Pros: The Forgotten Era of Tennis” Book Is Compulsory Reading For Tennis Lovers worldtennismagazine.com/john…",
-    "description": "",
-    "link": "https://nitter.catsarch.com/TennisPublisher/status/2129247889570603498#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-05 18:13 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05253461546647579,
-      "detections": []
-    }
-  },
-  {
-    "title": "PPR Coach Developer Lamar Scott encourages you to “elevate” in pickleball and get to a PPR workshop at our headquarters at Saddlebrook or at another location near you!",
-    "description": "",
-    "link": "https://nitter.catsarch.com/pprpickleball/status/2129056424634507440#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-05 05:33 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04577046083572012,
-      "detections": []
-    }
-  },
-  {
-    "title": "This is a pretty fascinating book about one of the \"Big Four\" in ATP men's tennis... \"Andy Murray: Wimbledon Champion: The Full Extraordinary Story\" here a.co/d/0cBPMTcE #Amazon via @Amazon",
-    "description": "",
-    "link": "https://nitter.catsarch.com/NewChapterMedia/status/2128602667861647798#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-03 23:29 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05343768625218977,
-      "detections": []
-    }
-  },
-  {
-    "title": "Here is our International Director and former Wimbledon competitor Nik Slater from one of our pickleball workshops this week on a rooftop in Hong Kong!",
-    "description": "",
-    "link": "https://nitter.catsarch.com/pprpickleball/status/2128611346505941128#m",
-    "handle": "tennispublisher",
-    "author": "Randy Walker",
-    "outlet": "World Tennis Magazine",
-    "date": "2026-12-04 00:04 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04263012794332136,
+      "score": 0.2797040348766316,
       "detections": []
     }
   },
@@ -492,7 +331,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.08314474589953268,
+      "score": 0.07516741505665173,
       "detections": []
     }
   },
@@ -508,7 +347,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.18907476496239148,
+      "score": 0.17008146111944608,
       "detections": []
     }
   },
@@ -524,7 +363,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.1656425769157743,
+      "score": 0.1631958645646621,
       "detections": []
     }
   },
@@ -540,7 +379,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.048187665386884106,
+      "score": 0.04218714445241196,
       "detections": []
     }
   },
@@ -556,7 +395,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06673577160161373,
+      "score": 0.05938343506892666,
       "detections": []
     }
   },
@@ -572,7 +411,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07616922580735158,
+      "score": 0.06380763434207151,
       "detections": []
     }
   },
@@ -588,7 +427,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07235320764650763,
+      "score": 0.08008167238440002,
       "detections": []
     }
   },
@@ -604,7 +443,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.20530232100981358,
+      "score": 0.16934583989594001,
       "detections": []
     }
   },
@@ -620,7 +459,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0637066186843594,
+      "score": 0.053407780059575444,
       "detections": []
     }
   },
@@ -636,7 +475,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.24213702644828716,
+      "score": 0.2101399543276982,
       "detections": []
     }
   },
@@ -652,7 +491,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04662039750201252,
+      "score": 0.04542394578462053,
       "detections": []
     }
   },
@@ -668,7 +507,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.12847031732239908,
+      "score": 0.09538015064692588,
       "detections": []
     }
   },
@@ -684,7 +523,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.09305625184728848,
+      "score": 0.0682846059170864,
       "detections": []
     }
   },
@@ -700,7 +539,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.10802246388680846,
+      "score": 0.10530321311829208,
       "detections": []
     }
   },
@@ -716,7 +555,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.16234388205363884,
+      "score": 0.1652456502399341,
       "detections": []
     }
   },
@@ -732,7 +571,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04606339031995195,
+      "score": 0.04429579004191101,
       "detections": []
     }
   },
@@ -748,7 +587,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.046044345126827674,
+      "score": 0.03664577134024063,
       "detections": []
     }
   },
@@ -764,7 +603,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.058084135172919674,
+      "score": 0.05077455186343883,
       "detections": []
     }
   },
@@ -780,7 +619,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0373607233899036,
+      "score": 0.035108805522030946,
       "detections": []
     }
   },
@@ -796,7 +635,55 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.053163022829473876,
+      "score": 0.05572261542285587,
+      "detections": []
+    }
+  },
+  {
+    "title": "Wednesday schedule at the NextGen Finals:",
+    "description": "",
+    "link": "https://nitter.catsarch.com/josemorgado/status/2129989302234808556#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-07 19:19 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.053584413987771855,
+      "detections": []
+    }
+  },
+  {
+    "title": "ATP NextGen Finals groups:\n\nRed Group:\nMartin Landaluce\nFederico Cinà\nDarwin Blanch\nJoel Schwaertzler \n\nBlue Group: \nMoise Kouamé \nRei Sakamoto\nJan Kumstat\nPierluigi Basile",
+    "description": "",
+    "link": "https://nitter.catsarch.com/josemorgado/status/2129986965827207624#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-07 19:10 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.12514805759715228,
+      "detections": []
+    }
+  },
+  {
+    "title": "ATP NextGen Finals 2026 official photo!",
+    "description": "",
+    "link": "https://nitter.catsarch.com/josemorgado/status/2129986118821007683#m",
+    "handle": "josemorgado",
+    "author": "José Morgado",
+    "outlet": "Record Portugal / SportTV",
+    "date": "2026-12-07 19:07 EET",
+    "is_retweet": false,
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.06436022750910061,
       "detections": []
     }
   },
@@ -812,7 +699,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.053454141893111526,
+      "score": 0.04597524218594501,
       "detections": []
     }
   },
@@ -828,55 +715,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.2623579230516613,
-      "detections": []
-    }
-  },
-  {
-    "title": "Interviewed Jaime Faria earlier today for @Record_Portugal. \n\nHe will leave Portugal and move to Andorra but will keep Pedro Sousa and Alberto Cammarata as his coaches. \n\nHe is also adding fitness trainer Marcos Borderias, who has worked with Rublev and Basilashvili.\n\nBorges and Rocha will also leave the structure of the Portuguese Tennis Federation full time.",
-    "description": "",
-    "link": "https://nitter.catsarch.com/josemorgado/status/2129792810991636974#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-12-07 06:19 EET",
-    "is_retweet": false,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0839489574977023,
-      "detections": []
-    }
-  },
-  {
-    "title": "I agreed to go to Necker Island because I wanted to support a great charity, give up my time and help others. It was an unpaid event. Throughout my time on the island, I went above and beyond to do everything that was asked of me, and I think you’ll struggle to find anyone who was there who would say otherwise.\n\nI didn’t drink for the first couple of nights. On one evening, I had my first drink in a long time, which unfortunately turned into several more. I regret that, and I take full responsib",
-    "description": "",
-    "link": "https://nitter.catsarch.com/NickKyrgios/status/2129756024886251588#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-12-07 03:52 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.2069154020398484,
-      "detections": []
-    }
-  },
-  {
-    "title": "🇨🇦Kayla Cross & 🇨🇦Bianca Andreescu save Toronto North RC today ending the day with back-to-back Singles wins.\n\nAvoiding the sweep as Toronto will play in their final match-up against the Florida Flamingos on Dec 14 in Sunrise, Florida.\n\n#WTT #CdnTennis",
-    "description": "",
-    "link": "https://nitter.catsarch.com/JacobPacheco6/status/2129739043562745904#m",
-    "handle": "josemorgado",
-    "author": "José Morgado",
-    "outlet": "Record Portugal / SportTV",
-    "date": "2026-12-07 02:45 EET",
-    "is_retweet": true,
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.1328356354749027,
+      "score": 0.19528430942811686,
       "detections": []
     }
   },
@@ -892,7 +731,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06905537135716058,
+      "score": 0.07276284090527196,
       "detections": []
     }
   },
@@ -908,7 +747,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0770525820332481,
+      "score": 0.071004502613723,
       "detections": []
     }
   },
@@ -924,7 +763,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04531668890433945,
+      "score": 0.03717834432075533,
       "detections": []
     }
   },
@@ -940,7 +779,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0823984547974273,
+      "score": 0.0737185260364441,
       "detections": []
     }
   },
@@ -956,7 +795,7 @@
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04665474196923189,
+      "score": 0.040404507692511055,
       "detections": []
     }
   }

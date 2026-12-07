@@ -12,7 +12,7 @@
       "count": 10,
       "error": ""
     },
-    "Tennis View Magazine": {
+    "Perfect Tennis": {
       "type": "rss",
       "count": 10,
       "error": ""
@@ -22,17 +22,17 @@
       "count": 20,
       "error": ""
     },
-    "Last Word on Tennis": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
-    "Perfect Tennis": {
+    "Tennis View Magazine": {
       "type": "rss",
       "count": 10,
       "error": ""
     },
     "Tennis365": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
+    "Last Word on Tennis": {
       "type": "rss",
       "count": 10,
       "error": ""
@@ -47,6 +47,21 @@
       "count": 20,
       "error": ""
     },
+    "BBC Tennis": {
+      "type": "rss",
+      "count": 20,
+      "error": ""
+    },
+    "Open Court": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
+    "Yahoo Sports Tennis": {
+      "type": "rss",
+      "count": 20,
+      "error": ""
+    },
     "Racquet Magazine": {
       "type": "rss",
       "count": 10,
@@ -55,26 +70,6 @@
     "Ubitennis": {
       "type": "rss",
       "count": 20,
-      "error": ""
-    },
-    "Yahoo Sports Tennis": {
-      "type": "rss",
-      "count": 20,
-      "error": ""
-    },
-    "BBC Tennis": {
-      "type": "rss",
-      "count": 20,
-      "error": ""
-    },
-    "World Tennis Magazine": {
-      "type": "rss",
-      "count": 10,
-      "error": ""
-    },
-    "Open Court": {
-      "type": "rss",
-      "count": 10,
       "error": ""
     },
     "Tennis Nerd": {
@@ -102,6 +97,11 @@
       "count": 16,
       "error": ""
     },
+    "World Tennis Magazine": {
+      "type": "rss",
+      "count": 10,
+      "error": ""
+    },
     "ATP Tour": {
       "type": "scrape",
       "count": 15,
@@ -119,12 +119,12 @@
       "empty_diagnostic": {
         "url": "https://www.tennisworldusa.org/",
         "title": "Just a moment...",
-        "htmlLen": 44254,
+        "htmlLen": 44219,
         "bodyTextLen": 270,
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennisworldusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6650a22d809f989 Performance and Se"
+        "bodyHead": "www.tennisworldusa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a66566dbf93cf0a2 Performance and Se"
       },
       "challenge_retry": "never cleared"
     },
@@ -135,19 +135,8 @@
     },
     "Tennis Australia": {
       "type": "scrape",
-      "count": 0,
-      "error": "",
-      "empty_diagnostic": {
-        "url": "https://www.tennis.com.au/news-and-events/news-and-features/all-news",
-        "title": "Just a moment...",
-        "htmlLen": 44410,
-        "bodyTextLen": 265,
-        "markers": [
-          "cloudflare-challenge"
-        ],
-        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6650c2538ecc707 Performance and Securit"
-      },
-      "challenge_retry": "never cleared"
+      "count": 11,
+      "error": ""
     },
     "Tennis Infinity": {
       "type": "scrape",
@@ -201,12 +190,12 @@
       "empty_diagnostic": {
         "url": "https://www.tennis.com.au/brisbane-international",
         "title": "Just a moment...",
-        "htmlLen": 44325,
+        "htmlLen": 44287,
         "bodyTextLen": 265,
         "markers": [
           "cloudflare-challenge"
         ],
-        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a665132bbecac707 Performance and Securit"
+        "bodyHead": "www.tennis.com.au Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6656e271f70de8f Performance and Securit"
       },
       "challenge_retry": "never cleared"
     },
@@ -227,50 +216,49 @@
     },
     "DuckDuckGo News": {
       "type": "scrape",
-      "count": 132,
+      "count": 133,
       "error": ""
     }
   },
   "twitter": {
-    "tweets": 60,
-    "accounts": 12,
+    "tweets": 50,
+    "accounts": 10,
     "instances": {
       "status": "discovered",
       "candidates": 117,
       "tiers": {
         "timeline": 1,
-        "challenged": 12,
+        "challenged": 13,
         "rate-limited": 0,
         "nitter-empty": 0,
         "no-tokens": 0,
-        "dead": 102,
+        "dead": 101,
         "retired": 2,
         "retired_skipped": 0
       },
       "verified_good": [
-        "https://nitter.mie.foundation",
         "https://nitter.catsarch.com",
+        "https://nitter.mie.foundation",
         "https://nohup.cz"
       ],
       "verified_bad": [
-        "https://nitter.freedit.eu",
+        "https://nitter.kareem.one",
         "https://nitter.netbub.com",
         "https://nitter.ip6arpa.uk",
-        "https://nitter.kareem.one",
         "https://lightbrd.com",
-        "https://bird.habedieeh.re",
         "https://nuku.trabun.org",
-        "https://nitter.tiekoetter.com"
+        "https://bird.habedieeh.re",
+        "https://nitter.freedit.eu"
       ],
       "bases": [
-        "https://nitter.mie.foundation",
         "https://nitter.catsarch.com",
+        "https://nitter.mie.foundation",
         "https://nohup.cz",
         "https://nitter.femboy.delivery",
-        "https://nitter.freedit.eu",
+        "https://twiiit.com",
+        "https://nitter.kareem.one",
         "https://nitter.netbub.com",
-        "https://nitter.ip6arpa.uk",
-        "https://nitter.kareem.one"
+        "https://nitter.ip6arpa.uk"
       ]
     },
     "error": "",
@@ -279,9 +267,9 @@
   "proxy_error": "4 attempts failed: URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>; URLError: <urlopen error Tunnel connection failed: 403 Forbidden>",
   "proxy": "configured but UNREACHABLE - fell back to direct",
   "assets": {
-    "blocked": 7228,
-    "allowed": 7976,
-    "blocked_pct": 47.5
+    "blocked": 6498,
+    "allowed": 8208,
+    "blocked_pct": 44.2
   },
   "navigation": {
     "floored": 2,
@@ -292,19 +280,18 @@
   "defender": {
     "available": true,
     "error": "",
-    "scanned": 606,
-    "flagged": 2,
-    "redacted": 2,
+    "scanned": 607,
+    "flagged": 1,
+    "redacted": 1,
     "by_source": {
-      "Tennis Nerd": 1,
-      "amylundydahl": 1
+      "Tennis Nerd": 1
     },
-    "captured": 2
+    "captured": 1
   },
   "injections": {
     "total_recorded": 78,
-    "new_this_run": 2,
-    "repeat_this_run": 0,
+    "new_this_run": 0,
+    "repeat_this_run": 1,
     "by_source": {
       "DuckDuckGo News": 25,
       "amylundydahl": 5,
@@ -350,11 +337,10 @@
       "DDG/Women's Tennis Association": 1
     }
   },
-  "generated_at": "2026-12-07 17:02:06 UTC",
+  "generated_at": "2026-12-07 18:08:39 UTC",
   "empty_sources": [
     "Brisbane International",
     "ESPN Tennis",
-    "Tennis Australia",
     "Tennis Ireland",
     "Tennis World USA"
   ]
