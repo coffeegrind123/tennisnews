@@ -12,7 +12,7 @@ feedparser
 # Since upstream moved the launchers into camoucore (daijro/camoufox dfb6f588)
 # the launcher is the fork's `camoufox` wrapper at the repository root (no
 # #subdirectory), which pins coffeegrind123/camoucore by commit.
-camoufox[geoip] @ git+https://github.com/coffeegrind123/camoufox-free.git@0cb254b0bc8ea04944f628966b705c29548595fc
-# playwright: the launcher's own bound. cg.20's Juggler sends pageError's
+camoufox[geoip] @ git+https://github.com/coffeegrind123/camoufox-free.git@6091f800230b87764f7418eaf33e35ac6106727a
+# playwright: the launcher's own bound. cg.21's Juggler sends pageError's
 # location.url (the reason for the old <1.60 pin), and its CI ran on 1.62.
 playwright<1.63
