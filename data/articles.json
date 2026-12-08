@@ -1,5 +1,131 @@
 [
   {
+    "title": "The Championships 2026 sets new records for attendance and digital audience",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/THE_CHAMPIONSHIPS_2026_SETS_NEW_RECORDS_FOR_ATTENDANCE_AND_DIGITAL_AUDIENCE",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.055440490775770575,
+      "detections": []
+    }
+  },
+  {
+    "title": "'Like clockwork': 24 hours with the Champions’ Dinner dresser",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/wimbledon_2026_meet_elisabeth_piner_champions_dinner_dresser",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03684695713374342,
+      "detections": []
+    }
+  },
+  {
+    "title": "Sinner: ‘We made it happen, now it’s time to enjoy’",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/wimbledon_2026_sinner_quotes_final",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.037661110043557364,
+      "detections": []
+    }
+  },
+  {
+    "title": "“I Had Nothing to Do With This” – Eugenie Bouchard Distances Herself From Alleged Nick Kyrgios Incident at Charity Event",
+    "description": "Eugenie Bouchard has come out with a brief message to distance herself from the Nick Kyrgios controversy that reportedly unfolded during a charity tournament on Necker Island in the British Virgin Islands. A report claimed that Kyrgios allegedly engaged in drunken behavior with a former female tennis player, who reportedly slapped the Australian in return.",
+    "link": "https://sports.yahoo.com/tennis/articles/had-nothing-eugenie-bouchard-distances-094906045.html",
+    "source_name": "Yahoo Sports Tennis",
+    "source_url": "https://sports.yahoo.com/tennis/",
+    "date": "2026-12-08 11:49 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0806370296177094,
+      "detections": []
+    }
+  },
+  {
+    "title": "Cruz Hewitt ‘Dreaming’ Of Australian Open Wildcard After Banking Junior Award",
+    "description": "Cruz Hewitt is hoping to follow in his father’s footsteps next month by playing in the main draw of the Australian Open. The 17-year-old is the son of former world No.1 Lleyton Hewitt, who was a finalist at Melbourne Park in 2005 and won two major titles elsewhere during his career. His chances of receiving […]",
+    "link": "https://www.ubitennis.net/2026/12/cruz-hewitt-dreaming-of-australian-open-wildcard-after-banking-junior-award/",
+    "source_name": "Ubitennis",
+    "source_url": "https://www.ubitennis.net/",
+    "date": "2026-12-08 11:20 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03622425408278547,
+      "detections": []
+    }
+  },
+  {
+    "title": "Vote for the SJ-R's girls tennis player of the year for 2026",
+    "description": "Here are nominees for The State Journal-Register's girls tennis player of the year, according to the fans.",
+    "link": "https://sports.yahoo.com/womens-college-basketball/articles/vote-sj-rs-girls-tennis-090053044.html",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-08 11:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.06586673036932716,
+      "detections": []
+    }
+  },
+  {
+    "title": "Looking back at Roger Federer and Rafael Nadal’s record-breaking ‘Match in Africa’ as Alex Eala’s exhibition begins",
+    "description": "Alexandra Eala and Janice Tjen are set to compete in a potentially record-breaking exhibition event on Tuesday. The Southeast Asian duo – who are from...",
+    "link": "https://sports.yahoo.com/tennis/articles/looking-back-roger-federer-rafael-090000020.html",
+    "source_name": "Yahoo Sports Tennis",
+    "source_url": "https://sports.yahoo.com/tennis/",
+    "date": "2026-12-08 11:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03680876341487392,
+      "detections": []
+    }
+  },
+  {
+    "title": "Stefanos Tsitsipas withdraws from event because of shoulder injury",
+    "description": "Stefanos Tsitsipas is among the many players to have committed to exhibition events in the tennis offseason. The two-time Grand Slam champion was in the...",
+    "link": "https://sports.yahoo.com/tennis/articles/stefanos-tsitsipas-withdraws-event-because-090000290.html",
+    "source_name": "Yahoo Sports Tennis",
+    "source_url": "https://sports.yahoo.com/tennis/",
+    "date": "2026-12-08 11:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.036235142067760864,
+      "detections": []
+    }
+  },
+  {
+    "title": "Proud Alexandra Eala reflects on her ‘absolutely incredible’ year in tennis",
+    "description": "It has been a transformative campaign for Alexandra Eala. The Filipina star – who first made a name for herself at the 2025 Miami Open...",
+    "link": "https://sports.yahoo.com/tennis/articles/proud-alexandra-eala-reflects-her-080010555.html",
+    "source_name": "Yahoo Sports Tennis",
+    "source_url": "https://sports.yahoo.com/tennis/",
+    "date": "2026-12-08 10:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.029064606738271024,
+      "detections": []
+    }
+  },
+  {
     "title": "December 8, 1985: The day a teenager named Edberg reached his first Grand Slam final beating then world No 1 Lendl",
     "description": "Every day, Tennis Majors takes you back to one of the biggest moments in tennis history. On December 8, 1985, a 19-year-old Stefan Edberg served-and-volleyed his way to a five-set thrilling win over world No 1 Ivan Lendl",
     "link": "https://www.tennismajors.com/australian-open-news/december-8-1995-the-day-stefan-edberg-beat-ivan-lendl-to-reach-his-first-slam-final-311498.html",
@@ -10,6 +136,34 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.048192284704308946,
+      "detections": []
+    }
+  },
+  {
+    "title": "Klay Thompson suffers ankle injury Monday",
+    "description": "Thompson suffered an ankle sprain early in the second half. He will continue to be further evaluated later in the week.",
+    "link": "https://www.fantasypros.com/nba/news/625071/klay-thompson-suffers-ankle-injury-monday.php",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-08 09:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03837697644811604,
+      "detections": []
+    }
+  },
+  {
+    "title": "Alex Eala stunned when told how her title run resulted in ticket sale frenzy at WTA 1000 event",
+    "description": "Alex Eala: \"Wow! I did not know that.\" The post Alex Eala stunned when told how her title run resulted in ticket sale frenzy at WTA 1000 event appeared first on Tennis365 .",
+    "link": "https://www.tennis365.com/wta-tour/alex-eala-stunned-told-title-run-ticket-sale-frenzy-wta-1000-event",
+    "source_name": "Tennis365",
+    "source_url": "https://www.tennis365.com/tennis-news",
+    "date": "2026-12-08 08:53 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05024469401695537,
       "detections": []
     }
   },
@@ -28,26 +182,12 @@
     }
   },
   {
-    "title": "How Trevin Jirak got back on the court for Iowa vs. Indiana",
-    "description": "Days after suffering an ankle injury in the Hawkeyes win over Purdue, Trevin Jirak's ankle was swollen and purple hours before tipoff. The Iowa center still took the court against Indiana in Monday's Big Ten home opener.",
-    "link": "https://qctimes.com/sports/college/basketball/iowa/men/article_14a8c4ab-0b45-48cf-89f3-7bbec1ca0b3f.html",
-    "source_name": "DuckDuckGo News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-08 08:35 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.037761077867071016,
-      "detections": []
-    }
-  },
-  {
     "title": "Max Dahlin making strides on the professional stage",
     "description": "Not many college tennis players can say they've taken a set off a top ATP player. Max Dahlin can say he's done it twice.",
     "link": "https://www.michigandaily.com/sports/mens-tennis/remember-the-name-max-dahlin-making-strides-on-the-professional-stage/",
     "source_name": "DDG/The Michigan Daily",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-08 07:32 EET",
+    "date": "2026-12-08 08:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -56,30 +196,30 @@
     }
   },
   {
-    "title": "\"Wrong move\" - Serena Williams' childhood coach warns Elena Rybakina of challenging 2027 after her team's surprise decision",
-    "description": "Rick Macci has questioned Elena Rybakina's decision to play a lighter schedule in 2027, warning that the move could affect her progress after reaching the top of the WTA rankings.",
-    "link": "https://www.sportskeeda.com/tennis/news-wrong-move-serena-williams-childhood-coach-warns-elena-rybakina-challenging-2027-team-s-surprise-decision",
-    "source_name": "DDG/sportskeeda.com",
+    "title": "How Trevin Jirak got back on the court for Iowa vs. Indiana",
+    "description": "Days after suffering an ankle injury in the Hawkeyes win over Purdue, Trevin Jirak's ankle was swollen and purple hours before tipoff. The Iowa center still took the court against Indiana in Monday's Big Ten home opener.",
+    "link": "https://qctimes.com/sports/college/basketball/iowa/men/article_14a8c4ab-0b45-48cf-89f3-7bbec1ca0b3f.html",
+    "source_name": "DDG/Quad-City Times",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-08 07:32 EET",
+    "date": "2026-12-08 08:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.054342292695753185,
+      "score": 0.037761077867071016,
       "detections": []
     }
   },
   {
-    "title": "Pacers' Tyrese Haliburton sets up Pascal Siakam for epic slam dunk vs. Heat",
-    "description": "Coach Rick Carlisle's Indiana Pacers welcomed Erik Spoelstra's Miami Heat to Gainbridge Fieldhouse on a night when Klay Thompson suffered a concerning injury . Star Pacers guard Tyrese Haliburton also suffered an injury scare but returned to the court to lead his team to a huge lead in the fourth quarter. The action hit a fever pitch early in the […] The post Pacers' Tyrese Haliburton sets up Pascal Siakam for epic slam dunk vs. Heat appeared first on ClutchPoints.",
-    "link": "https://sports.yahoo.com/nba/articles/pacers-tyrese-haliburton-sets-pascal-033932568.html",
-    "source_name": "DuckDuckGo News",
+    "title": "Tyrese Haliburton proves hamstring injury is behind him with explosive performance | Sporting News",
+    "description": "Tyrese Haliburton looked like a superstar in his second game back from a hamstring injury.",
+    "link": "https://www.sportingnews.com/us/nba/indiana-pacers/news/tyrese-haliburton-hamstring-injury-performance/7a03599f117d7147c9376c7d",
+    "source_name": "DDG/Sporting News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-08 05:32 EET",
+    "date": "2026-12-08 05:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.040559976951082016,
+      "score": 0.06459564285265518,
       "detections": []
     }
   },
@@ -98,30 +238,16 @@
     }
   },
   {
-    "title": "Tyrese Haliburton proves hamstring injury is behind him with explosive performance | Sporting News",
-    "description": "Tyrese Haliburton looked like a superstar in his second game back from a hamstring injury.",
-    "link": "https://www.sportingnews.com/us/nba/indiana-pacers/news/tyrese-haliburton-hamstring-injury-performance/7a03599f117d7147c9376c7d",
-    "source_name": "DDG/Sporting News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-08 04:32 EET",
+    "title": "Carlos Alcaraz has just been sent a warning about his Australian Open preparation",
+    "description": "Carlos Alcaraz has been warned. The post Carlos Alcaraz has just been sent a warning about his Australian Open preparation appeared first on Tennis365 .",
+    "link": "https://www.tennis365.com/tennis-news/carlos-alcaraz-warning-australian-open",
+    "source_name": "Tennis365",
+    "source_url": "https://www.tennis365.com/tennis-news",
+    "date": "2026-12-08 04:00 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.06459564285265518,
-      "detections": []
-    }
-  },
-  {
-    "title": "Santino Marella Discusses First Match, Mike Bailey Keeps Hopes Alive",
-    "description": "Santino Marella Discusses First Match, Mike Bailey Keeps Hopes Alive Wrestling News and Rumors",
-    "link": "https://www.ewrestlingnews.com/news/wwe/santino-marella-discusses-first-match-mike-bailey-keeps-hopes-alive",
-    "source_name": "DDG/Wrestling News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-08 04:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04057054213000731,
+      "score": 0.05388998498322663,
       "detections": []
     }
   },
@@ -238,6 +364,20 @@
     }
   },
   {
+    "title": "AO 1 Point Slam powered by Haier India launch: Bengaluru teen wins ticket to Melbourne",
+    "description": "The Australian Open's global sensation, the AO 1 Point Slam powered by Haier, has landed in India, with 18-year-old Arzan Khorakiwala crowned as champion after a thrilling night of sudden-death tennis where every match was decided by a single point.",
+    "link": "https://ausopen.com/articles/news/ao-1-point-slam-powered-haier-india-launch-bengaluru-teen-wins-ticket-melbourne",
+    "source_name": "Australian Open",
+    "source_url": "https://ausopen.com/news",
+    "date": "2026-12-08 02:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03619194029642014,
+      "detections": []
+    }
+  },
+  {
     "title": "Iga Swiatek: Ready to rebound in 2027?",
     "description": "In 2026, Iga Swiatek faced her most demanding season yet, but curtailing her season could have a silver lining.",
     "link": "https://ausopen.com/articles/news/iga-swiatek-ready-rebound-2027",
@@ -294,6 +434,20 @@
     }
   },
   {
+    "title": "Leaders eye economic boost from women's tennis expanding in Charlotte",
+    "description": "CHARLOTTE (QUEEN CITY NEWS) — The Women's Tennis Association's decision to relocate its headquarters to Charlotte is expected to bring more than just tennis to the Queen City. City leaders say the move, along with plans to host the WTA Finals in Charlotte beginning in 2027, could generate tourism, create jobs and spur additional development […]",
+    "link": "https://sports.yahoo.com/womens-college-basketball/articles/leaders-eye-economic-boost-women-214916368.html",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-08 00:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03293373386006359,
+      "detections": []
+    }
+  },
+  {
     "title": "Joao Fonseca says what he found ‘unusual’ about playing Roger Federer in Brazil",
     "description": "The pair played an exhibition in Sao Paulo... The post Joao Fonseca says what he found ‘unusual’ about playing Roger Federer in Brazil appeared first on Tennis365 .",
     "link": "https://www.tennis365.com/tennis-news/joao-fonseca-unusual-roger-federer-brazil",
@@ -336,16 +490,16 @@
     }
   },
   {
-    "title": "Leaders eye economic boost from women's tennis expanding in Charlotte",
-    "description": "CHARLOTTE (QUEEN CITY NEWS) — The Women's Tennis Association's decision to relocate its headquarters to Charlotte is expected to bring more than just tennis to the Queen City. City leaders say the move, along with plans to host the WTA Finals in Charlotte beginning in 2027, could generate tourism, create jobs and spur additional development […]",
-    "link": "https://sports.yahoo.com/womens-college-basketball/articles/leaders-eye-economic-boost-women-214916368.html",
-    "source_name": "DuckDuckGo News",
+    "title": "Tennis ball-sized hail shatters windshields, leaves cars dented",
+    "description": "Tennis ball-sized hail pounded parts of Oklahoma City Saturday, leaving dozens of vehicles with cracked or shattered windshields and some with severe dents at a shopping mall parking lot. No serious injuries were reported.",
+    "link": "https://www.nbcboston.com/video/news/national-international/tennis-ball-sized-hail-shatters-windshields-dents-cars/4060651/",
+    "source_name": "DDG/nbcboston.com",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 23:32 EET",
+    "date": "2026-12-07 23:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03293373386006359,
+      "score": 0.038214492568939155,
       "detections": []
     }
   },
@@ -355,7 +509,7 @@
     "link": "https://www.wfmz.com/news/pr_newswire/pr_newswire_entertainment/break-sports-debuts-artist-designed-table-tennis-at-miami-art-week/article_b6065e5b-67a1-57b9-b6b8-704a97e0402e.html",
     "source_name": "DDG/WFMZ-TV",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 23:32 EET",
+    "date": "2026-12-07 23:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -364,16 +518,16 @@
     }
   },
   {
-    "title": "What Pat Cash said about coaching Nick Kyrgios in 2017 as their feud reignites",
-    "description": "Cash and Kyrgios were involved in controversy at a charity event recently. The post What Pat Cash said about coaching Nick Kyrgios in 2017 as their feud reignites appeared first on Tennis365 .",
-    "link": "https://www.tennis365.com/tennis-news/pat-cash-coaching-nick-kyrgios-feud",
-    "source_name": "Tennis365",
-    "source_url": "https://www.tennis365.com/tennis-news",
-    "date": "2026-12-07 23:00 EET",
+    "title": "Pastrnak Misses Practice: Injury Update on Bruins' Top Star",
+    "description": "David Pastrnak is back, but he missed Monday's practice. Is there still a lingering issue with the team's most important player?",
+    "link": "https://heavy.com/sports/nhl/boston-bruins/pastrnak-misses-bruins-practice-injury-update/",
+    "source_name": "DDG/Heavy.com",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 23:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.0489003689985486,
+      "score": 0.03877515512695686,
       "detections": []
     }
   },
@@ -406,20 +560,6 @@
     }
   },
   {
-    "title": "Lakeland Courts Bring Fun Energy to 2026 JTT Rescheduled State Championship",
-    "description": "Junior Team Tennis came home to Lakeland, where Safety Harbor and MiraBay captured 2026 state championship titles.",
-    "link": "https://www.ustaflorida.com/news/lakeland-courts-bring-fun-energy-to-2026-jtt-rescheduled-state-championship/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-12-07 22:40 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03311811098281271,
-      "detections": []
-    }
-  },
-  {
     "title": "Carrington Siblings, Grand-Children of 10sBalls Coach of the Year Arthur Carrington, Reunite at Hampton Tennis",
     "description": "10sBalls.com Coach of the Year Arthur Carrington receives his 2026 Coach of the Year Award. Arthur Carrington has devoted a lifetime teaching generations of tennis players. Now, the Carrington Family Tennis Tree reinforces its roots Hampton University. Legendary coach Arthur Carrington, the 2026 10sBalls.com Coach of the Year recipient, announced his grand-daughter, Noor Carrington, has […]",
     "link": "https://10sballs.com/2026/12/07/carrington-siblings-grand-children-of-10sballs-coach-of-the-year-arthur-carrington-reunite-at-hampton-tennis/",
@@ -430,20 +570,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.037153294416377325,
-      "detections": []
-    }
-  },
-  {
-    "title": "Tennis ball-sized hail shatters windshields, leaves cars dented",
-    "description": "Tennis ball-sized hail pounded parts of Oklahoma City Saturday, leaving dozens of vehicles with cracked or shattered windshields and some with severe dents at a shopping mall parking lot. No serious injuries were reported.",
-    "link": "https://www.nbcwashington.com/video/news/national-international/tennis-ball-sized-hail-shatters-windshields-dents-cars/4192847/",
-    "source_name": "DuckDuckGo News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 22:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.038214492568939155,
       "detections": []
     }
   },
@@ -518,48 +644,6 @@
     }
   },
   {
-    "title": "Charlotte evaluates locations for a potential tennis stadium",
-    "description": "City of Charlotte staff is still evaluating locations for a potential tennis stadium.",
-    "link": "https://sports.yahoo.com/tennis/articles/charlotte-evaluates-locations-potential-tennis-192115960.html",
-    "source_name": "DuckDuckGo News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 21:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.024440792196187087,
-      "detections": []
-    }
-  },
-  {
-    "title": "PICTURE: Taylor Townsend poses in green bikini in latest update from off-season vacation with friends",
-    "description": "Taylor Townsend is enjoying some time away from tennis after a successful 2026 season, and her latest Instagram update has caught attention.",
-    "link": "https://www.sportskeeda.com/tennis/news-picture-taylor-townsend-poses-green-bikini-latest-update-off-season-vacation-friends",
-    "source_name": "DDG/sportskeeda.com",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 21:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.13055563228099443,
-      "detections": []
-    }
-  },
-  {
-    "title": "\"It's ridiculous that people judge Aryna Sabalenka\" - Paula Badosa defends close friend amid criticism over social media presence",
-    "description": "Paula Badosa has defended her close friend Aryna Sabalenka against critics who tie the Belarusian's 2026 results to her social media activity. The former World No.",
-    "link": "https://www.sportskeeda.com/tennis/news-it-s-ridiculous-people-judge-aryna-sabalenka-paula-badosa-defends-close-friend-amid-criticism-social-media-presence",
-    "source_name": "DDG/sportskeeda.com",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 21:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.12523373686446923,
-      "detections": []
-    }
-  },
-  {
     "title": "“Not the Best Way to Treat Someone Like Roger Federer” – Insider Slams Brazil Exhibition Organizers Over Treatment of Tennis Legend",
     "description": "Roger Federer returned to Brazil after 14 years to play an exhibition event that also featured local hero João Fonseca. The event consisted of several celebrities as well, with a number of doubles matches being played.",
     "link": "https://sports.yahoo.com/tennis/articles/not-best-way-treat-someone-191522669.html",
@@ -584,6 +668,48 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.05377173555039403,
+      "detections": []
+    }
+  },
+  {
+    "title": "Charlotte evaluates locations for a potential tennis stadium",
+    "description": "City of Charlotte staff is still evaluating locations for a potential tennis stadium.",
+    "link": "https://sports.yahoo.com/tennis/articles/charlotte-evaluates-locations-potential-tennis-192115960.html",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 21:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.024440792196187087,
+      "detections": []
+    }
+  },
+  {
+    "title": "PICTURE: Taylor Townsend poses in green bikini in latest update from off-season vacation with friends",
+    "description": "Taylor Townsend is enjoying some time away from tennis after a successful 2026 season, and her latest Instagram update has caught attention.",
+    "link": "https://www.sportskeeda.com/tennis/news-picture-taylor-townsend-poses-green-bikini-latest-update-off-season-vacation-friends",
+    "source_name": "DDG/sportskeeda.com",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 21:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.13055563228099443,
+      "detections": []
+    }
+  },
+  {
+    "title": "Dereck Lively II (foot) to be re-evaluated in two weeks",
+    "description": "Lively has progressed to non-contact portions of team practices in addition to individual on-court work. There should be an update on his return later in December.",
+    "link": "https://www.fantasypros.com/nba/news/624979/dereck-lively-ii-foot-to-be-re-evaluated-two-weeks.php",
+    "source_name": "DDG/fantasypros.com",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 21:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.02998583156970622,
       "detections": []
     }
   },
@@ -616,26 +742,12 @@
     }
   },
   {
-    "title": "Dereck Lively II (foot) to be re-evaluated in two weeks",
-    "description": "Lively has progressed to non-contact portions of team practices in addition to individual on-court work. There should be an update on his return later in December.",
-    "link": "https://www.fantasypros.com/nba/news/624979/dereck-lively-ii-foot-to-be-re-evaluated-two-weeks.php",
-    "source_name": "DDG/fantasypros.com",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 20:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.02998583156970622,
-      "detections": []
-    }
-  },
-  {
     "title": "Identity Revealed of Female Tennis Star Who Slapped Nick Kyrgios: Report",
     "description": "A report has identified the woman who slapped Nick Kyrgios at Richard Branson's closed-door charity event in Necker Island. The post Identity Revealed of Female Tennis Star Who Slapped Nick Kyrgios: Report appeared first on HEAVY.",
     "link": "https://sports.yahoo.com/tennis/articles/identity-revealed-female-tennis-star-180504217.html",
-    "source_name": "Yahoo Sports Tennis",
-    "source_url": "https://sports.yahoo.com/tennis/",
-    "date": "2026-12-07 20:05 EET",
+    "source_name": "DDG/HEAVY on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 20:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -658,16 +770,16 @@
     }
   },
   {
-    "title": "How Jannik Sinner made history by winning the Next Gen ATP Finals in 2019 which has not been matched since",
-    "description": "Jannik Sinner is one of eight players who have won the Next Gen ATP Finals. Sinner won the Next Gen ATP Finals in 2019, when...",
-    "link": "https://sports.yahoo.com/tennis/articles/jannik-sinner-made-history-winning-180000297.html",
-    "source_name": "Yahoo Sports Tennis",
-    "source_url": "https://sports.yahoo.com/tennis/",
-    "date": "2026-12-07 20:00 EET",
+    "title": "Alexander Zverev set to surpass six former world number ones on all-time list ahead of the 2027 Australian Open",
+    "description": "Alexander Zverev buried his Grand Slam demons this year. The German superstar claimed his first two Grand Slam titles at Roland Garros and the US...",
+    "link": "https://sports.yahoo.com/tennis/articles/alexander-zverev-set-surpass-six-170000994.html",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 19:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05033520473335125,
+      "score": 0.08523403682955781,
       "detections": []
     }
   },
@@ -686,34 +798,6 @@
     }
   },
   {
-    "title": "Lleyton Hewitt speaks on the chances of Cruz Hewitt receiving an Australian Open wildcard",
-    "description": "He will be hoping for one of the final remaining spots at the Grand Slam... The post Lleyton Hewitt speaks on the chances of Cruz Hewitt receiving an Australian Open wildcard appeared first on Tennis365 .",
-    "link": "https://www.tennis365.com/australian-open/lleyton-hewitt-cruz-hewitts-australian-open-wildcard",
-    "source_name": "Tennis365",
-    "source_url": "https://www.tennis365.com/tennis-news",
-    "date": "2026-12-07 19:00 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03097474595695117,
-      "detections": []
-    }
-  },
-  {
-    "title": "Alexander Zverev set to surpass six former world number ones on all-time list ahead of the 2027 Australian Open",
-    "description": "Alexander Zverev buried his Grand Slam demons this year. The German superstar claimed his first two Grand Slam titles at Roland Garros and the US...",
-    "link": "https://sports.yahoo.com/tennis/articles/alexander-zverev-set-surpass-six-170000994.html",
-    "source_name": "DuckDuckGo News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 18:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.08523403682955781,
-      "detections": []
-    }
-  },
-  {
     "title": "From Santa Fe to the World: María Florencia Urrutia Is Building Her Own Path in Professional Tennis",
     "description": "By Chloe Wellington-HuntX/Instagram: @chloemwhuntBUENOS AIRES, Argentina — At 14 years old, María Florencia Urrutia was already rearranging her life around tennis. While most teenagers were finishing their school days and heading home, the young Argentine was preparing to spend her evenings in the classroom, having made the decision that her days would be dedicated to […]",
     "link": "https://worldtennismagazine.com/from-santa-fe-to-the-world-maria-florencia-urrutia-is-building-her-own-path-in-professional-tennis/",
@@ -724,6 +808,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.05163343497931085,
+      "detections": []
+    }
+  },
+  {
+    "title": "Five tennis players who have won the BBC Sports Personality of the Year Award as nominees for 2026 announced",
+    "description": "The BBC Sports Personality of the Year (SPOTY) Award will not crown a new tennis champion this year. It has been a mixed year for...",
+    "link": "https://sports.yahoo.com/tennis/articles/five-tennis-players-won-bbc-160000104.html",
+    "source_name": "DDG/Tennishead on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 18:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04491247847692342,
       "detections": []
     }
   },
@@ -742,34 +840,6 @@
     }
   },
   {
-    "title": "Five tennis players who have won the BBC Sports Personality of the Year Award as nominees for 2026 announced",
-    "description": "The BBC Sports Personality of the Year (SPOTY) Award will not crown a new tennis champion this year. It has been a mixed year for...",
-    "link": "https://sports.yahoo.com/tennis/articles/five-tennis-players-won-bbc-160000104.html",
-    "source_name": "Yahoo Sports Tennis",
-    "source_url": "https://sports.yahoo.com/tennis/",
-    "date": "2026-12-07 18:00 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04491247847692342,
-      "detections": []
-    }
-  },
-  {
-    "title": "Alex de Minaur reacts to winning prestigious award and equalling all-time record",
-    "description": "Alex de Minaur has shared his delight at being awarded a record-equalling fifth Newcombe Medal. De Minaur has just accepted Australian tennis’ highest honour for...",
-    "link": "https://sports.yahoo.com/tennis/articles/alex-minaur-reacts-winning-prestigious-160000567.html",
-    "source_name": "Yahoo Sports Tennis",
-    "source_url": "https://sports.yahoo.com/tennis/",
-    "date": "2026-12-07 18:00 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.030069542088068564,
-      "detections": []
-    }
-  },
-  {
     "title": "Fonseca Withdraws from Exhibition vs. Alcaraz, Aims to Play Australian Open",
     "description": "A left knee injury has knocked Joao Fonseca out of the exhibition match vs. Carlos Alcaraz.",
     "link": "https://tennisnow.com/fonseca-withdraws-from-exhibition-vs-alcaraz-aims-to-play-australian-open/",
@@ -780,20 +850,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.0963408066685549,
-      "detections": []
-    }
-  },
-  {
-    "title": "\"Frequent guest\" - Burnham warmly welcomed Zelenskyy at Downing Street, then played a short game of tennis",
-    "description": "УНН Politics ✎ Zelenskyy met with Britain's Prime Minister Andy Burnham in London. He thanked him for the decision to provide Ukraine with Storm Shadow missiles.",
-    "link": "https://unn.ua/en/news/frequent-guest-burnham-warmly-welcomed-zelenskyy-at-downing-street-then-played-a-short-game-of-tennis",
-    "source_name": "DDG/unn.ua",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 17:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0414204660409776,
       "detections": []
     }
   },
@@ -813,16 +869,16 @@
     }
   },
   {
-    "title": "Venus Williams set to join Carlos Alcaraz at tennis event after Joao Fonseca's withdrawal",
-    "description": "Venus Williams is set to participate in the Sao Paulo Super Match exhibition tennis event on December 12. Carlos Alcaraz and Joao Fonseca were due...",
-    "link": "https://sports.yahoo.com/tennis/articles/venus-williams-set-join-carlos-140629293.html",
-    "source_name": "DDG/Tennishead on Yahoo",
+    "title": "\"Frequent guest\" - Burnham warmly welcomed Zelenskyy at Downing Street, then played a short game of tennis",
+    "description": "УНН Politics ✎ Zelenskyy met with Britain's Prime Minister Andy Burnham in London. He thanked him for the decision to provide Ukraine with Storm Shadow missiles.",
+    "link": "https://unn.ua/en/news/frequent-guest-burnham-warmly-welcomed-zelenskyy-at-downing-street-then-played-a-short-game-of-tennis",
+    "source_name": "DDG/unn.ua",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 16:32 EET",
+    "date": "2026-12-07 17:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.038630160743991525,
+      "score": 0.0414204660409776,
       "detections": []
     }
   },
@@ -832,7 +888,7 @@
     "link": "https://sports.yahoo.com/tennis/articles/roger-federer-ex-coach-picks-150000350.html",
     "source_name": "DDG/Tennishead on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 16:32 EET",
+    "date": "2026-12-07 17:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -846,7 +902,7 @@
     "link": "https://sports.yahoo.com/tennis/articles/joao-fonseca-provides-injury-issue-150000965.html",
     "source_name": "DDG/The Tennis Gazette on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 16:32 EET",
+    "date": "2026-12-07 17:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -855,16 +911,16 @@
     }
   },
   {
-    "title": "Rory McIlroy Is Already Thinking About Disappearing From Golf in 2027",
-    "description": "The reigning Masters champion is contemplating a significant change to his playing schedule and has already begun thinking about the logistics.",
-    "link": "https://www.si.com/onsi/athlete-lifestyle/rory-mcilroy-is-already-thinking-about-disappearing-from-golf-in-2027",
-    "source_name": "DDG/Sports Illustrated",
+    "title": "Venus Williams set to join Carlos Alcaraz at tennis event after Joao Fonseca's withdrawal",
+    "description": "Venus Williams is set to participate in the Sao Paulo Super Match exhibition tennis event on December 12. Carlos Alcaraz and Joao Fonseca were due...",
+    "link": "https://sports.yahoo.com/tennis/articles/venus-williams-set-join-carlos-140629293.html",
+    "source_name": "DDG/Tennishead on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 16:32 EET",
+    "date": "2026-12-07 16:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03232572511839468,
+      "score": 0.038630160743991525,
       "detections": []
     }
   },
@@ -893,20 +949,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.04883526783849017,
-      "detections": []
-    }
-  },
-  {
-    "title": "Wesley to miss 5 games with injury: return set for 2027",
-    "description": "The instrumental tests Wesley underwent yesterday revealed a moderate tear in the left adductor longus muscle. This is a blow for Gasperini, who will lose the Brazilian winger for the rest of 2026. Th...",
-    "link": "https://sports.yahoo.com/soccer/articles/wesley-miss-5-games-injury-135700044.html",
-    "source_name": "DDG/RomaPress on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 15:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.058476911227581606,
       "detections": []
     }
   },
@@ -958,39 +1000,11 @@
     "link": "https://www.yahoo.com/news/articles/residents-concerned-visual-impact-tennis-115522829.html",
     "source_name": "DDG/BBC on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 13:32 EET",
+    "date": "2026-12-07 14:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.03227403624835621,
-      "detections": []
-    }
-  },
-  {
-    "title": "Kyrgios in spat with Pat Cash over claims of drunken fight with female tennis player",
-    "description": "Nick Kyrgios has hit back at Pat Cash after denying accusations he had subjected a female ex-tennis player to a \"drunken tirade of abuse\" during a charity tournament on Necker Island.",
-    "link": "https://sports.yahoo.com/tennis/articles/kyrgios-spat-pat-cash-over-112102658.html",
-    "source_name": "DDG/The Telegraph on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 13:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.07048976958069582,
-      "detections": []
-    }
-  },
-  {
-    "title": "Residents concerned about visual impact of tennis courts canopy - AOL",
-    "description": "Bellfield Park Tennis Club in Inverness wants to offer tennis year-round.",
-    "link": "https://www.aol.com/articles/residents-concerned-visual-impact-tennis-115522000.html",
-    "source_name": "DDG/AOL",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 13:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03329039074388581,
       "detections": []
     }
   },
@@ -1000,25 +1014,11 @@
     "link": "https://sports.yahoo.com/tennis/articles/greg-rusedski-discusses-whether-carlos-120000030.html",
     "source_name": "DDG/Tennishead on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 13:32 EET",
+    "date": "2026-12-07 14:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.05695835043414327,
-      "detections": []
-    }
-  },
-  {
-    "title": "The ATP player who once beat prime Roger Federer but never actually won a singles title",
-    "description": "Arguably no player in tennis history had a more dominant stint than Roger Federer did in the noughties. From 2003 to 2009, Federer captured 15...",
-    "link": "https://sports.yahoo.com/tennis/articles/atp-player-once-beat-prime-120000916.html",
-    "source_name": "DDG/The Tennis Gazette on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 13:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.06808305759273282,
       "detections": []
     }
   },
@@ -1037,12 +1037,26 @@
     }
   },
   {
+    "title": "Kyrgios in spat with Pat Cash over claims of drunken fight with female tennis player",
+    "description": "Nick Kyrgios has hit back at Pat Cash after denying accusations he had subjected a female ex-tennis player to a \"drunken tirade of abuse\" during a charity tournament on Necker Island.",
+    "link": "https://sports.yahoo.com/tennis/articles/kyrgios-spat-pat-cash-over-112102658.html",
+    "source_name": "DDG/The Telegraph on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 13:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.07048976958069582,
+      "detections": []
+    }
+  },
+  {
     "title": "Kim Clijsters predicts what Bianca Andreescu could do on the WTA Tour in 2027",
     "description": "Bianca Andreescu can \"do some damage\" on the WTA Tour in the 2027 season, according to Kim Clijsters. The tennis legend made the comment after...",
     "link": "https://sports.yahoo.com/tennis/articles/kim-clijsters-predicts-bianca-andreescu-110000514.html",
     "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 12:32 EET",
+    "date": "2026-12-07 13:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -1056,7 +1070,7 @@
     "link": "https://sports.yahoo.com/tennis/articles/emma-raducanu-joins-aryna-sabalenka-110000362.html",
     "source_name": "DDG/Tennishead on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 12:32 EET",
+    "date": "2026-12-07 13:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -1075,6 +1089,132 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.04136888350660746,
+      "detections": []
+    }
+  },
+  {
+    "title": "Southeast Tennis and Learning Center expansion project complete",
+    "description": "D.C. leaders celebrated the expansion of the Southeast Tennis and Learning Center in Ward 8.",
+    "link": "https://www.nbcwashington.com/video/news/local/southeast-tennis-and-learning-center-expansion-project-complete/4192468/",
+    "source_name": "DDG/NBC Washington",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.027776889549779187,
+      "detections": []
+    }
+  },
+  {
+    "title": "Kyrgios denies Cash claims he verbally abused female tennis player",
+    "description": "Nick Kyrgios has denied claims made by Pat Cash that he verbally abused a female tennis player during a charity event in the Caribbean. Australians Kyrgios and Cash were taking part in the Necker Cup when former Wimbledon champion Cash told a reporter from The First Serve that his compatriot had delivered a \"drunken tirade of abuse.",
+    "link": "https://sports.yahoo.com/tennis/articles/kyrgios-denies-cash-claims-verbally-083436617.html",
+    "source_name": "DDG/dpa international on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04399160111824006,
+      "detections": []
+    }
+  },
+  {
+    "title": "Australian tennis player Nick Kyrgios claps back at 'misogynistic abuse' claim",
+    "description": "Nick Kyrgios has hit out at \"completely false\" allegations he verbally abused a female ex-player ahead of his low-key comeback to tennis.",
+    "link": "https://www.espn.com/tennis/story/_/id/50711409/tennis-news-nick-kyrgios-claps-back-abuse-claim",
+    "source_name": "DDG/ESPN",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.2759898663581615,
+      "detections": []
+    }
+  },
+  {
+    "title": "All the latest high school girls tennis news from 2026-27 school year",
+    "description": "A collection of the latest high school girls tennis stories, videos and photo galleries from the State Journal sports staff.",
+    "link": "https://madison.com/sports/high-school/collection_2402f9f7-db47-4b2c-a874-4abb8465ec7d.html",
+    "source_name": "DDG/Madison.com",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.11692937523711379,
+      "detections": []
+    }
+  },
+  {
+    "title": "The five players who hit the most aces on the ATP Tour this year",
+    "description": "The ATP Tour season came to an end following Carlos Alcaraz's triumphant campaign in Turin, Italy. The seven-time major champion clinched his first ATP Finals...",
+    "link": "https://sports.yahoo.com/tennis/articles/five-players-hit-most-aces-010000303.html",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05184280835065146,
+      "detections": []
+    }
+  },
+  {
+    "title": "Where Carlos Alcaraz has been ranked at the end of every year since his ATP debut in 2020",
+    "description": "Carlos Alcaraz made his ATP Tour debut at the 2020 Rio Open. The Spaniard, then only 16 years old, defeated compatriot and seventh seed Albert...",
+    "link": "https://sports.yahoo.com/tennis/articles/where-carlos-alcaraz-ranked-end-020000708.html",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0644063166088934,
+      "detections": []
+    }
+  },
+  {
+    "title": "Karen Khachanov explains what he thinks makes Carlos Alcaraz so difficult to beat",
+    "description": "He was out for four months of the campaign with a wrist injury, but Carlos Alcaraz still finished 2026 with the joint most titles on...",
+    "link": "https://sports.yahoo.com/tennis/articles/karen-khachanov-explains-thinks-makes-030000316.html",
+    "source_name": "DDG/The Tennis Gazette on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.056346643797970344,
+      "detections": []
+    }
+  },
+  {
+    "title": "The complete list of American number ones on the WTA Tour since 2000",
+    "description": "Coco Gauff is one of 10 American women who have been the top-ranked WTA ranked player for their nation this century. Gauff is the current...",
+    "link": "https://sports.yahoo.com/womens-college-basketball/articles/complete-list-american-number-ones-030000358.html",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.06407226960397666,
+      "detections": []
+    }
+  },
+  {
+    "title": "How the career of the first person to ever beat Serena Williams in a WTA match went after that win",
+    "description": "Serena Williams lost her first ever main draw match on the WTA Tour in 1997. Williams has won 858 WTA singles matches in her career,...",
+    "link": "https://sports.yahoo.com/tennis/articles/career-first-person-ever-beat-230000887.html",
+    "source_name": "DDG/Tennishead on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-07 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05047489213475485,
       "detections": []
     }
   },
@@ -1149,20 +1289,6 @@
     }
   },
   {
-    "title": "Kyrgios denies Cash claims he verbally abused female tennis player",
-    "description": "Nick Kyrgios has denied claims made by Pat Cash that he verbally abused a female tennis player during a charity event in the Caribbean. Australians Kyrgios and Cash were taking part in the Necker Cup when former Wimbledon champion Cash told a reporter from The First Serve that his compatriot had delivered a \"drunken tirade of abuse.",
-    "link": "https://sports.yahoo.com/tennis/articles/kyrgios-denies-cash-claims-verbally-083436617.html",
-    "source_name": "DDG/dpa international on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 10:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04399160111824006,
-      "detections": []
-    }
-  },
-  {
     "title": "Eugenie Bouchard responds after being dragged into Nick Kyrgios charity event drama",
     "description": "\"Sorry to Genie.\" The post Eugenie Bouchard responds after being dragged into Nick Kyrgios charity event drama appeared first on Tennis365 .",
     "link": "https://www.tennis365.com/tennis-news/eugenie-bouchard-responds-dragged-nick-kyrgios-charity-event-drama",
@@ -1173,160 +1299,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.049740636994589485,
-      "detections": []
-    }
-  },
-  {
-    "title": "All the latest high school girls tennis news from 2026-27 school year",
-    "description": "A collection of the latest high school girls tennis stories, videos and photo galleries from the State Journal sports staff.",
-    "link": "https://madison.com/sports/high-school/collection_2402f9f7-db47-4b2c-a874-4abb8465ec7d.html",
-    "source_name": "DDG/Madison.com",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.11692937523711379,
-      "detections": []
-    }
-  },
-  {
-    "title": "Southeast Tennis and Learning Center expansion project complete",
-    "description": "D.C. leaders celebrated the expansion of the Southeast Tennis and Learning Center in Ward 8.",
-    "link": "https://www.nbcwashington.com/video/news/local/southeast-tennis-and-learning-center-expansion-project-complete/4192468/",
-    "source_name": "DDG/NBC Washington",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.027776889549779187,
-      "detections": []
-    }
-  },
-  {
-    "title": "All the latest high school boys tennis news from 2025-26 school year",
-    "description": "A collection of the latest high school boys tennis stories, videos and photo galleries from the State Journal sports staff.",
-    "link": "https://madison.com/sports/high-school/collection_5fe7e1ae-4e24-4d2d-a965-4bf783eaf867.html",
-    "source_name": "DDG/Madison.com",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.1525635272765862,
-      "detections": []
-    }
-  },
-  {
-    "title": "The five players who hit the most aces on the ATP Tour this year",
-    "description": "The ATP Tour season came to an end following Carlos Alcaraz's triumphant campaign in Turin, Italy. The seven-time major champion clinched his first ATP Finals...",
-    "link": "https://sports.yahoo.com/tennis/articles/five-players-hit-most-aces-010000303.html",
-    "source_name": "DuckDuckGo News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05184280835065146,
-      "detections": []
-    }
-  },
-  {
-    "title": "Where Carlos Alcaraz has been ranked at the end of every year since his ATP debut in 2020",
-    "description": "Carlos Alcaraz made his ATP Tour debut at the 2020 Rio Open. The Spaniard, then only 16 years old, defeated compatriot and seventh seed Albert...",
-    "link": "https://sports.yahoo.com/tennis/articles/where-carlos-alcaraz-ranked-end-020000708.html",
-    "source_name": "DuckDuckGo News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0644063166088934,
-      "detections": []
-    }
-  },
-  {
-    "title": "Karen Khachanov explains what he thinks makes Carlos Alcaraz so difficult to beat",
-    "description": "He was out for four months of the campaign with a wrist injury, but Carlos Alcaraz still finished 2026 with the joint most titles on...",
-    "link": "https://sports.yahoo.com/tennis/articles/karen-khachanov-explains-thinks-makes-030000316.html",
-    "source_name": "DDG/The Tennis Gazette on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.056346643797970344,
-      "detections": []
-    }
-  },
-  {
-    "title": "The complete list of American number ones on the WTA Tour since 2000",
-    "description": "Coco Gauff is one of 10 American women who have been the top-ranked WTA ranked player for their nation this century. Gauff is the current...",
-    "link": "https://sports.yahoo.com/womens-college-basketball/articles/complete-list-american-number-ones-030000358.html",
-    "source_name": "DuckDuckGo News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.06407226960397666,
-      "detections": []
-    }
-  },
-  {
-    "title": "How the career of the first person to ever beat Serena Williams in a WTA match went after that win",
-    "description": "Serena Williams lost her first ever main draw match on the WTA Tour in 1997. Williams has won 858 WTA singles matches in her career,...",
-    "link": "https://sports.yahoo.com/tennis/articles/career-first-person-ever-beat-230000887.html",
-    "source_name": "DDG/Tennishead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05047489213475485,
-      "detections": []
-    }
-  },
-  {
-    "title": "Carlos Alcaraz criticised again for his comments after losing the Davis Cup, 'he has a short memory'",
-    "description": "Carlos Alcaraz is currently enjoying some much-deserved downtime after what has arguably been the toughest season of his career. After all, whilst he won the...",
-    "link": "https://sports.yahoo.com/tennis/articles/carlos-alcaraz-criticised-again-comments-000000312.html",
-    "source_name": "DDG/Tennishead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.08568344132830931,
-      "detections": []
-    }
-  },
-  {
-    "title": "How tennis star Daniil Medvedev fared in 2026: Key stats",
-    "description": "Daniil Medvedev rates his overall 2026 tennis season a seven out of ten, but he harshly critiques his Grand Slam performances, giving them a mere one or two.",
-    "link": "https://www.newsbytesapp.com/news/sports/how-daniil-medvedev-fared-in-2026/story",
-    "source_name": "DDG/newsbytesapp.com",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-07 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.2558280076815319,
-      "detections": []
-    }
-  },
-  {
-    "title": "Australian tennis player Nick Kyrgios claps back at 'misogynistic abuse' claim",
-    "description": "Nick Kyrgios has hit out at \"completely false\" allegations he verbally abused a female ex-player ahead of his low-key comeback to tennis.",
-    "link": "https://www.espn.com/tennis/story/_/id/50711409/tennis-news-nick-kyrgios-claps-back-abuse-claim",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-12-07 07:06 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.2759898663581615,
       "detections": []
     }
   },
@@ -1560,11 +1532,25 @@
     "link": "https://www.si.com/onsi/serve/news/ranking-five-best-mens-tennis-matches-of-2026-atp-tour-season-01m90n3bqzxj",
     "source_name": "DDG/Sports Illustrated",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.04843947105379527,
+      "detections": []
+    }
+  },
+  {
+    "title": "\"Absolutely Wrong\"; \"Watch More Tennis\" - Fans Call Out Coco Gauff's Ex-Coach Over Bold USA Claim in Tennis Power Rankings",
+    "description": "Coco Gauff's former coach, Brad Gilbert, faced backlash from fans over his bold assessment of the United States in the global tennis rankings. Some disagreed, arguing that Italy deserved the top spot instead.",
+    "link": "https://sports.yahoo.com/tennis/articles/absolutely-wrong-watch-more-tennis-090605625.html",
+    "source_name": "DDG/College Sports Network on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-06 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0625766504603338,
       "detections": []
     }
   },
@@ -1574,7 +1560,7 @@
     "link": "https://sports.yahoo.com/tennis/articles/roger-federer-suggests-tennis-changed-170000402.html",
     "source_name": "DDG/The Tennis Gazette on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -1588,39 +1574,11 @@
     "link": "https://www.sportskeeda.com/tennis/news-coco-gauff-s-ex-coach-faces-massive-fan-criticism-bold-claim-usa-tennis-absolutely-wrong",
     "source_name": "DDG/sportskeeda.com",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.1220279693445581,
-      "detections": []
-    }
-  },
-  {
-    "title": "\"Absolutely Wrong\"; \"Watch More Tennis\" - Fans Call Out Coco Gauff's Ex-Coach Over Bold USA Claim in Tennis Power Rankings",
-    "description": "Coco Gauff's former coach, Brad Gilbert, faced backlash from fans over his bold assessment of the United States in the global tennis rankings. Some disagreed, arguing that Italy deserved the top spot instead.",
-    "link": "https://sports.yahoo.com/tennis/articles/absolutely-wrong-watch-more-tennis-090605625.html",
-    "source_name": "DDG/College Sports Network on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0625766504603338,
-      "detections": []
-    }
-  },
-  {
-    "title": "Meet the WTA player who could make tennis history with Alexandra Eala this week",
-    "description": "Alexandra Eala returns to tennis this week, playing in an exhibition event at home in the Philippines. And her appearance could create tennis history, with...",
-    "link": "https://sports.yahoo.com/tennis/articles/meet-wta-player-could-tennis-190000764.html",
-    "source_name": "DDG/The Tennis Gazette on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03193806173405612,
       "detections": []
     }
   },
@@ -1630,11 +1588,25 @@
     "link": "https://www.yahoo.com/news/politics/articles/not-agree-anything-else-she-113008531.html",
     "source_name": "DDG/The Comeback on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.06125754845902777,
+      "detections": []
+    }
+  },
+  {
+    "title": "Meet the WTA player who could make tennis history with Alexandra Eala this week",
+    "description": "Alexandra Eala returns to tennis this week, playing in an exhibition event at home in the Philippines. And her appearance could create tennis history, with...",
+    "link": "https://sports.yahoo.com/tennis/articles/meet-wta-player-could-tennis-190000764.html",
+    "source_name": "DDG/The Tennis Gazette on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-06 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03193806173405612,
       "detections": []
     }
   },
@@ -1644,7 +1616,7 @@
     "link": "https://sports.yahoo.com/tennis/articles/only-player-atp-greater-break-190000517.html",
     "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -1658,7 +1630,7 @@
     "link": "https://sports.yahoo.com/womens-college-basketball/articles/seven-players-join-mirra-andreeva-180000343.html",
     "source_name": "DDG/Tennishead on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -1672,39 +1644,11 @@
     "link": "https://sports.yahoo.com/tennis/articles/qinwen-zheng-picks-grand-slam-100000908.html",
     "source_name": "DDG/The Tennis Gazette on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.03649307999002477,
-      "detections": []
-    }
-  },
-  {
-    "title": "Elena Rybakina has overtaken Venus Williams in key area ahead of the 2027 WTA season",
-    "description": "Elena Rybakina enjoyed a career-defining year on the WTA Tour. The Kazakhstani began the year as one of the sport's greatest 'what if's' - an...",
-    "link": "https://sports.yahoo.com/tennis/articles/elena-rybakina-overtaken-venus-williams-160000802.html",
-    "source_name": "DDG/Tennishead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04392842017380058,
-      "detections": []
-    }
-  },
-  {
-    "title": "Tiger Woods Gets Special Treatment at Hero World Challenge Following Justin Thomas' Withdrawal",
-    "description": "Tiger Woods benefited from an unusual rules adjustment at the Hero World Challenge after Justin Thomas withdrew with a back injury.",
-    "link": "https://heavy.com/sports/golf/tiger-woods-benefits-justin-thomas-withdrawal/",
-    "source_name": "DDG/Heavy.com",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.026940932797454648,
       "detections": []
     }
   },
@@ -1714,25 +1658,11 @@
     "link": "https://www.aol.com/articles/tiger-woods-gives-damning-insight-154232000.html",
     "source_name": "DDG/AOL",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.030843531576150742,
-      "detections": []
-    }
-  },
-  {
-    "title": "Sonay Kartal already makes move which should strengthen her chances of success in 2027",
-    "description": "Sonay Kartal ended her 2026 WTA Tour campaign on a high. After an excellent 2025 season, Kartal suffered a debilitating back injury following her participation...",
-    "link": "https://sports.yahoo.com/tennis/articles/sonay-kartal-already-makes-move-150000145.html",
-    "source_name": "DDG/Tennishead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03763611305898555,
       "detections": []
     }
   },
@@ -1742,7 +1672,7 @@
     "link": "https://sports.yahoo.com/tennis/articles/five-grand-slam-champions-roger-180000902.html",
     "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -1756,11 +1686,25 @@
     "link": "https://www.sportskeeda.com/tennis/news-that-match-massive-confidence-rinky-hijikata-stunning-novak-djokovic-paris-2027-goals-exclusive",
     "source_name": "DDG/sportskeeda.com",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-06 09:32 EET",
+    "date": "2026-12-06 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.041157373359148514,
+      "detections": []
+    }
+  },
+  {
+    "title": "Where to watch Grand Slam of Curling Open: Schedule, times, channels, live streams, scores for 2026 | Sporting News",
+    "description": "The GSOC returns this week in Thunder Bay. Here's when and where to watch all the action.",
+    "link": "https://www.sportingnews.com/us/tsn/news/watch-grand-slam-curling-open-schedule-channels-streams-scores/87993da3e0435fb925771a84",
+    "source_name": "DDG/Sporting News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-06 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.07150939628342484,
       "detections": []
     }
   },
@@ -1947,26 +1891,12 @@
     }
   },
   {
-    "title": "Tommy Paul was blissfully unaware that he had equity in World Team Tennis",
-    "description": "Paul and other players looked confused when asked about their equity in WTT",
-    "link": "https://sports.yahoo.com/tennis/articles/tommy-paul-blissfully-unaware-had-013422663.html",
-    "source_name": "DDG/The Big Lead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.035295172164633716,
-      "detections": []
-    }
-  },
-  {
     "title": "Fabian Marozsan gives his opinion on Carlos Alcaraz and Jannik Sinner having played them both",
     "description": "Carlos Alcaraz and Jannik Sinner have dominated the ATP Tour for the best part of three years. While both saw their 2026 seasons derailed due...",
     "link": "https://sports.yahoo.com/tennis/articles/fabian-marozsan-gives-opinion-carlos-180000741.html",
     "source_name": "DDG/The Tennis Gazette on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
+    "date": "2026-12-05 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -1978,27 +1908,13 @@
     "title": "Every player who beat Elena Rybakina in her incredible 2026 season on the WTA Tour",
     "description": "Elena Rybakina enjoyed her best-ever season on the WTA Tour in 2026. The Kazakh star added two Grand Slam titles to her tally by emerging...",
     "link": "https://sports.yahoo.com/tennis/articles/every-player-beat-elena-rybakina-120000573.html",
-    "source_name": "DDG/The Tennis Gazette on Yahoo",
+    "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
+    "date": "2026-12-05 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.05082483039354645,
-      "detections": []
-    }
-  },
-  {
-    "title": "Alex Eala's worst head-to-head records on the WTA Tour, including one player who she has lost to four straight times",
-    "description": "Alex Eala has struggled against some players, despite all of the success she has achieved in the past two years. Eala had the best season...",
-    "link": "https://sports.yahoo.com/tennis/articles/alex-eala-worst-head-head-000000214.html",
-    "source_name": "DDG/Tennishead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.035508475888915064,
       "detections": []
     }
   },
@@ -2008,7 +1924,7 @@
     "link": "https://sports.yahoo.com/tennis/articles/ons-jabeur-discloses-two-things-110000813.html",
     "source_name": "DDG/Tennishead on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
+    "date": "2026-12-05 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -2017,16 +1933,16 @@
     }
   },
   {
-    "title": "Justin Thomas withdraws from Hero World Challenge after accompanying Tiger Woods on golf return - AOL",
-    "description": "Justin Thomas has withdrawn from the Hero World Challenge citing a back injury after playing the first two rounds alongside Tiger Woods, who sits at 8 over in his return to competitive golf",
-    "link": "https://www.aol.com/articles/justin-thomas-withdraws-hero-world-031702000.html",
-    "source_name": "DDG/AOL",
+    "title": "Alex Eala's worst head-to-head records on the WTA Tour, including one player who she has lost to four straight times",
+    "description": "Alex Eala has struggled against some players, despite all of the success she has achieved in the past two years. Eala had the best season...",
+    "link": "https://sports.yahoo.com/tennis/articles/alex-eala-worst-head-head-000000214.html",
+    "source_name": "DDG/Tennishead on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
+    "date": "2026-12-05 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03134849970746211,
+      "score": 0.035508475888915064,
       "detections": []
     }
   },
@@ -2036,25 +1952,11 @@
     "link": "https://sports.yahoo.com/golf/articles/justin-thomas-withdraws-hero-world-111924310.html",
     "source_name": "DDG/Last Word on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
+    "date": "2026-12-05 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.03178850139073059,
-      "detections": []
-    }
-  },
-  {
-    "title": "Justin Thomas withdraws from Hero World Challenge following second round",
-    "description": "Justin Thomas withdrew from the Hero World Challenge following the second round on Friday due to a back injury.",
-    "link": "https://www.nbcsports.com/golf/news/justin-thomas-withdraws-hero-world-challenge",
-    "source_name": "DDG/NBC Sports",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04244084587448814,
       "detections": []
     }
   },
@@ -2064,53 +1966,11 @@
     "link": "https://sports.yahoo.com/golf/articles/justin-thomas-withdraws-hero-world-153815343.html",
     "source_name": "DDG/Golf Monthly on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
+    "date": "2026-12-05 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.03243580028415395,
-      "detections": []
-    }
-  },
-  {
-    "title": "Jannik Sinner defended after criticism over his injury recovery, 'spouting nonsense'",
-    "description": "Jannik Sinner will miss the 2027 Australian Open due to a knee injury that has hampered him since the Wimbledon final. Sinner called an early...",
-    "link": "https://sports.yahoo.com/tennis/articles/jannik-sinner-defended-criticism-over-210000277.html",
-    "source_name": "DDG/The Tennis Gazette on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05037130837779947,
-      "detections": []
-    }
-  },
-  {
-    "title": "\"I don't think Novak Djokovic will win another Slam\" - Ex-rival raises doubts about Serb's future amid retirement talks",
-    "description": "Former German tennis player Philipp Kohlschreiber does not see Novak Djokovic winning a 25th Grand Slam title.",
-    "link": "https://www.sportskeeda.com/tennis/news-i-think-novak-djokovic-will-win-another-slam-ex-rival-raises-doubts-serb-s-future-amid-retirement-talks",
-    "source_name": "DDG/sportskeeda.com",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.09195116605606078,
-      "detections": []
-    }
-  },
-  {
-    "title": "The best tennis player of all time from each continent and when they last produced a Grand Slam winner",
-    "description": "Top-50 player Thiago Agustin Tirante has claimed Europeans 'shape' tennis. \"I always say that tennis and the circus, if you want to call it that,...",
-    "link": "https://sports.yahoo.com/tennis/articles/best-tennis-player-time-continent-220000117.html",
-    "source_name": "DDG/Tennishead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.060695384300388164,
       "detections": []
     }
   },
@@ -2120,11 +1980,25 @@
     "link": "https://www.newsbytesapp.com/news/sports/what-lies-ahead-for-novak-djokovic/story",
     "source_name": "DDG/newsbytesapp.com",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
+    "date": "2026-12-05 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.05513395793962657,
+      "detections": []
+    }
+  },
+  {
+    "title": "\"I don't think Novak Djokovic will win another Slam\" - Ex-rival raises doubts about Serb's future amid retirement talks",
+    "description": "Former German tennis player Philipp Kohlschreiber does not see Novak Djokovic winning a 25th Grand Slam title.",
+    "link": "https://www.sportskeeda.com/tennis/news-i-think-novak-djokovic-will-win-another-slam-ex-rival-raises-doubts-serb-s-future-amid-retirement-talks",
+    "source_name": "DDG/sportskeeda.com",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-05 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.09195116605606078,
       "detections": []
     }
   },
@@ -2134,7 +2008,7 @@
     "link": "https://sports.yahoo.com/olympics/articles/japan-leads-way-day-one-150020440.html",
     "source_name": "DDG/Euronews on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-05 09:32 EET",
+    "date": "2026-12-05 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -2381,6 +2255,90 @@
     }
   },
   {
+    "title": "Why Samuel Lopez deserves the ATP Coach of the Year award over Alexander Zverev's Father",
+    "description": "There is no denying that Carlos Alcaraz and Alexander Zverev were two of the three best players on the ATP Tour in 2026. They are...",
+    "link": "https://sports.yahoo.com/tennis/articles/why-samuel-lopez-deserves-atp-020000594.html",
+    "source_name": "DDG/The Tennis Gazette on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-04 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.07011190583325373,
+      "detections": []
+    }
+  },
+  {
+    "title": "He was the lowest-ranked player to win an ATP title in 2026 while 127th in the world",
+    "description": "Arthur Gea has enjoyed a breakout year on the ATP Tour. The Frenchman began the year ranked 241st on the professional circuit. Since then, Gea...",
+    "link": "https://sports.yahoo.com/tennis/articles/lowest-ranked-player-win-atp-010000278.html",
+    "source_name": "DDG/Tennishead on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-04 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04893528472406125,
+      "detections": []
+    }
+  },
+  {
+    "title": "Where Coco Gauff now ranks in all-time prize money on the WTA Tour after her 2026 season",
+    "description": "Though opportunities to add to her title tally went begging, Coco Gauff recorded arguably her most consistent season yet in 2026. The American clinched one...",
+    "link": "https://sports.yahoo.com/tennis/articles/where-coco-gauff-now-ranks-230000448.html",
+    "source_name": "DDG/The Tennis Gazette on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-04 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05259470292802968,
+      "detections": []
+    }
+  },
+  {
+    "title": "The best tennis player of all time from each continent and when they last produced a Grand Slam winner",
+    "description": "Top-50 player Thiago Agustin Tirante has claimed Europeans 'shape' tennis. \"I always say that tennis and the circus, if you want to call it that,...",
+    "link": "https://sports.yahoo.com/tennis/articles/best-tennis-player-time-continent-220000117.html",
+    "source_name": "DDG/Tennishead on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-04 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.060695384300388164,
+      "detections": []
+    }
+  },
+  {
+    "title": "\"Looks like A Police Lineup\"; \"I'm Crying\" - Fans React Hilariously To Jessica Pegula, Frances Tiafoe & Co.'s Press Conference At World Team Tennis",
+    "description": "Tennis fans were amused by the expressions of Jessica Pegula, Frances Tiafoe, and their New York Empire teammates during a World Team Tennis press conference. Pegula and Tiafoe are competing in North America alongside Taylor Fritz and Camila Osorio.",
+    "link": "https://sports.yahoo.com/tennis/articles/looks-police-lineup-m-crying-130804071.html",
+    "source_name": "DDG/College Sports Network on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-04 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04290319682396687,
+      "detections": []
+    }
+  },
+  {
+    "title": "The feat nobody has ever achieved that Carlos Alcaraz can now manage at the Australian Open",
+    "description": "With the Australian Open set to kick off in just over a month, Carlos Alcaraz will be setting his sights on an eighth Grand Slam...",
+    "link": "https://sports.yahoo.com/tennis/articles/feat-nobody-ever-achieved-carlos-100000763.html",
+    "source_name": "DDG/The Tennis Gazette on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-12-04 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04635352894753769,
+      "detections": []
+    }
+  },
+  {
     "title": "Darderi, Fritz and Alcaraz: The Surprising Surface Leaders of 2026",
     "description": "2026 was a season of two halves. Jannik Sinner was close to untouchable until Wimbledon, then a right knee injury ended his year. Carlos Alcaraz lost more than four months to a wrist injury, missing Roland Garros and Wimbledon. And Alexander Zverev finally became a major champion, twice over. The ATP’s season numbers are now […] The post Darderi, Fritz and Alcaraz: The Surprising Surface Leaders of 2026 appeared first on Tennisnerd.net .",
     "link": "https://www.tennisnerd.net/news/darderi-fritz-and-alcaraz-the-surprising-surface-leaders-of-2026/71009",
@@ -2433,62 +2391,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.038603378794831424,
-      "detections": []
-    }
-  },
-  {
-    "title": "Why Samuel Lopez deserves the ATP Coach of the Year award over Alexander Zverev's Father",
-    "description": "There is no denying that Carlos Alcaraz and Alexander Zverev were two of the three best players on the ATP Tour in 2026. They are...",
-    "link": "https://sports.yahoo.com/tennis/articles/why-samuel-lopez-deserves-atp-020000594.html",
-    "source_name": "DDG/The Tennis Gazette on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-04 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.07011190583325373,
-      "detections": []
-    }
-  },
-  {
-    "title": "He was the lowest-ranked player to win an ATP title in 2026 while 127th in the world",
-    "description": "Arthur Gea has enjoyed a breakout year on the ATP Tour. The Frenchman began the year ranked 241st on the professional circuit. Since then, Gea...",
-    "link": "https://sports.yahoo.com/tennis/articles/lowest-ranked-player-win-atp-010000278.html",
-    "source_name": "DDG/Tennishead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-04 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04893528472406125,
-      "detections": []
-    }
-  },
-  {
-    "title": "Where Coco Gauff now ranks in all-time prize money on the WTA Tour after her 2026 season",
-    "description": "Though opportunities to add to her title tally went begging, Coco Gauff recorded arguably her most consistent season yet in 2026. The American clinched one...",
-    "link": "https://sports.yahoo.com/tennis/articles/where-coco-gauff-now-ranks-230000448.html",
-    "source_name": "DDG/The Tennis Gazette on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-04 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05259470292802968,
-      "detections": []
-    }
-  },
-  {
-    "title": "\"Looks like A Police Lineup\"; \"I'm Crying\" - Fans React Hilariously To Jessica Pegula, Frances Tiafoe & Co.'s Press Conference At World Team Tennis",
-    "description": "Tennis fans were amused by the expressions of Jessica Pegula, Frances Tiafoe, and their New York Empire teammates during a World Team Tennis press conference. Pegula and Tiafoe are competing in North America alongside Taylor Fritz and Camila Osorio.",
-    "link": "https://sports.yahoo.com/tennis/articles/looks-police-lineup-m-crying-130804071.html",
-    "source_name": "DDG/College Sports Network on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-04 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04290319682396687,
       "detections": []
     }
   },
@@ -2577,20 +2479,6 @@
     }
   },
   {
-    "title": "USTA Florida Caps 2026 Adult League National Championships with Strong Finishes",
-    "description": "Florida closed out the 2026 USTA Adult League National Championships with four top finishes, including two second-place runs.",
-    "link": "https://www.ustaflorida.com/news/usta-florida-caps-2026-adult-league-national-championships-with-strong-finishes/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-12-03 18:33 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03675546685186454,
-      "detections": []
-    }
-  },
-  {
     "title": "Dimitrov, the first big name of the Open Occitanie 2027 in Montpellier",
     "description": "The former world No. 3, now outside the top 100, will play the ATP 250 in Montpellier from January 31 to February 7, the first European indoor event after the Australian Open. Felix Auger-Aliassime has won the last two editions.",
     "link": "https://www.tennismajors.com/atp/dimitrov-the-first-big-name-of-the-open-occitanie-2027-in-montpellier-868133.html",
@@ -2675,26 +2563,12 @@
     }
   },
   {
-    "title": "How to Plan a Tennis Holiday on a Budget",
-    "description": "A week at the Australian Open or session at Wimbledon on a warm June afternoon? These things sound expensive, and they can be. But the tennis calendar is long, the tour visits plenty of cities, and there are ways to structure a tennis trip that cost a fraction of what most people assume. Some of […] The post How to Plan a Tennis Holiday on a Budget appeared first on Tennisnerd.net .",
-    "link": "https://www.tennisnerd.net/tennis-travel/how-to-plan-a-tennis-holiday-on-a-budget/70976",
-    "source_name": "Tennis Nerd",
-    "source_url": "https://tennisnerd.net/",
-    "date": "2026-12-03 10:44 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.10096884135624604,
-      "detections": []
-    }
-  },
-  {
     "title": "Elina Svitolina reveals painful divorce details in candid tennis interview",
     "description": "Elina Svitolina faced questions from journalist Dmitry Gordon on if Aryna Sabalenka \"looks like a man\" and opened up on separation from Gael Monfils.",
     "link": "https://www.usatoday.com/story/sports/tennis/2026/12/03/elina-svitolina-interview-monfils-sabalenka-revelations/93066051007/",
     "source_name": "DDG/USA Today",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-03 09:32 EET",
+    "date": "2026-12-03 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -2708,7 +2582,7 @@
     "link": "https://people.com/elina-svitolina-candidly-details-breakdown-of-marriage-to-fellow-tennis-star-gael-monfils-12324765",
     "source_name": "DDG/People",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-03 09:32 EET",
+    "date": "2026-12-03 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -2722,7 +2596,7 @@
     "link": "https://sports.yahoo.com/tennis/articles/elina-svitolina-reveals-amount-money-160000767.html",
     "source_name": "DDG/The Tennis Gazette on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-03 09:32 EET",
+    "date": "2026-12-03 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -2736,7 +2610,7 @@
     "link": "https://www.aol.com/articles/where-watch-jessica-pegula-frances-223000000.html",
     "source_name": "DDG/AOL",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-03 09:32 EET",
+    "date": "2026-12-03 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -2750,11 +2624,39 @@
     "link": "https://sports.yahoo.com/tennis/articles/zverev-admits-pursuit-first-grand-101832240.html",
     "source_name": "DDG/dpa international on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-03 09:32 EET",
+    "date": "2026-12-03 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.06248174173997645,
+      "detections": []
+    }
+  },
+  {
+    "title": "Wimbledon Announces Official Gin Partner",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/wimbledon_announces_official_gin_partner",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-12-03 12:03 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.030012062576172945,
+      "detections": []
+    }
+  },
+  {
+    "title": "How to Plan a Tennis Holiday on a Budget",
+    "description": "A week at the Australian Open or session at Wimbledon on a warm June afternoon? These things sound expensive, and they can be. But the tennis calendar is long, the tour visits plenty of cities, and there are ways to structure a tennis trip that cost a fraction of what most people assume. Some of […] The post How to Plan a Tennis Holiday on a Budget appeared first on Tennisnerd.net .",
+    "link": "https://www.tennisnerd.net/tennis-travel/how-to-plan-a-tennis-holiday-on-a-budget/70976",
+    "source_name": "Tennis Nerd",
+    "source_url": "https://tennisnerd.net/",
+    "date": "2026-12-03 10:44 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.10096884135624604,
       "detections": []
     }
   },
@@ -2825,20 +2727,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.1250373817207493,
-      "detections": []
-    }
-  },
-  {
-    "title": "Yellow Tape and Cones: How 50 Clermont Kids Found Tennis with Help from Foundation",
-    "description": "Fifty Clermont kids met tennis this summer on a taped-off court, thanks to a USTA Florida Foundation grant.",
-    "link": "https://www.ustaflorida.com/news/yellow-tape-and-cones-how-50-clermont-kids-found-tennis-with-help-from-foundation/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-12-02 22:56 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.037570989440936856,
       "detections": []
     }
   },
@@ -2941,26 +2829,12 @@
     }
   },
   {
-    "title": "Humbert replaces Darderi at UTS Gothenburg and will face Tsitsipas in the quarterfinals",
-    "description": "The Frenchman, a finalist at UTS Frankfurt in 2024, steps in for the Italian, who would have played the format for the first time at the season-ending Super Stage on Dec. 12-13. The UTS Year-End World No. 1 title and $1 million are at stake.",
-    "link": "https://www.tennismajors.com/uts-news/humbert-replaces-darderi-at-uts-gothenburg-and-will-face-tsitsipas-in-the-quarterfinals-868104.html",
-    "source_name": "Tennis Majors",
-    "source_url": "https://www.tennismajors.com/",
-    "date": "2026-12-02 10:13 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05648974496643213,
-      "detections": []
-    }
-  },
-  {
     "title": "Rafael Jodar leads the entire ATP Tour in one impressive statistic over the 2026 season",
     "description": "Rafael Jodar jumped 158 places, from 168th to 10th in the ATP rankings this year. The talented Spaniard won his first ATP title at the...",
     "link": "https://sports.yahoo.com/tennis/articles/rafael-jodar-leads-entire-atp-110000691.html",
-    "source_name": "DDG/Tennishead on Yahoo",
+    "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-02 09:32 EET",
+    "date": "2026-12-02 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -2974,7 +2848,7 @@
     "link": "https://www.aol.com/articles/ben-shelton-drops-2-word-182507000.html",
     "source_name": "DDG/AOL",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-02 09:32 EET",
+    "date": "2026-12-02 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -2988,11 +2862,25 @@
     "link": "https://sports.yahoo.com/tennis/articles/tennis-gazette-readers-predict-more-020000242.html",
     "source_name": "DDG/The Tennis Gazette on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-12-02 09:32 EET",
+    "date": "2026-12-02 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.04094989772163725,
+      "detections": []
+    }
+  },
+  {
+    "title": "Humbert replaces Darderi at UTS Gothenburg and will face Tsitsipas in the quarterfinals",
+    "description": "The Frenchman, a finalist at UTS Frankfurt in 2024, steps in for the Italian, who would have played the format for the first time at the season-ending Super Stage on Dec. 12-13. The UTS Year-End World No. 1 title and $1 million are at stake.",
+    "link": "https://www.tennismajors.com/uts-news/humbert-replaces-darderi-at-uts-gothenburg-and-will-face-tsitsipas-in-the-quarterfinals-868104.html",
+    "source_name": "Tennis Majors",
+    "source_url": "https://www.tennismajors.com/",
+    "date": "2026-12-02 10:13 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05648974496643213,
       "detections": []
     }
   },
@@ -3165,20 +3053,6 @@
     }
   },
   {
-    "title": "2026 End-of-Year USTA League NTRP Ratings Now Available",
-    "description": "The 2026 End-of-Year USTA League NTRP ratings are out. Find your rating, see when it takes effect, and learn why you should wait to appeal.",
-    "link": "https://www.ustaflorida.com/news/2026-end-of-year-usta-league-ntrp-ratings-now-available/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-12-01 16:00 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.049030753784153655,
-      "detections": []
-    }
-  },
-  {
     "title": "Anastasia Potapova Faces BJK Cup And Olympic Uncertainty After Austria Demands Meeting",
     "description": "The Austrian Tennis Federation has warned Anastasia Potapova that she must show more commitment to the country after participating in a Russian exhibition without their knowledge. Potapova, who is currently ranked 28th in the world, switched her allegiance to Austria at the end of last season after previously playing for her native Russia. At the […]",
     "link": "https://www.ubitennis.net/2026/12/anastasia-potapova-faces-bjk-cup-and-olympic-uncertainty-after-austria-demands-meeting/",
@@ -3189,6 +3063,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.06124660390869286,
+      "detections": []
+    }
+  },
+  {
+    "title": "Wimbledon Announces Record Community Impact",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/record_community_impact_announced",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-12-01 12:03 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.02919832794999847,
       "detections": []
     }
   },
@@ -3240,7 +3128,7 @@
     "link": "https://kelo.com/2026/11/30/tennis-from-injury-setbacks-to-davis-cup-hero-musetti-ends-year-on-a-high/",
     "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-30 09:32 EET",
+    "date": "2026-11-30 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -3329,20 +3217,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.06092524007078169,
-      "detections": []
-    }
-  },
-  {
-    "title": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
-    "description": "Carlos Alcaraz and partner Marcel Granollers were beaten by Lorenzo Musetti and Andrea Vavassori 6-2, 7-5 in a decisive doubles match in the final of the men's tennis team event as host Italy claimed its fourth-straight Davis title Sunday.",
-    "link": "https://www.espn.com/tennis/story/_/id/50638016/alcaraz-bid-first-davis-cup-ends-loss-champions-italy",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-30 01:29 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05174524897366096,
       "detections": []
     }
   },
@@ -3445,20 +3319,6 @@
     }
   },
   {
-    "title": "Alcaraz, Spain through to Davis Cup final with 2-0 win over Britain",
-    "description": "Carlos Alcaraz powered Spain to the Davis Cup final, and it will play Italy for the title.",
-    "link": "https://www.espn.com/tennis/story/_/id/50621213/carlos-alcaraz-leads-spain-davis-cup-final-italy",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-28 19:10 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.1032685185860698,
-      "detections": []
-    }
-  },
-  {
     "title": "Spain Cruise Into Davis Cup Final As Leon Smith Bids Farewell After 17 Years",
     "description": "Carlos Alcaraz led Spain to another Davis Cup final.",
     "link": "https://www.ubitennis.net/2026/11/spain-cruise-into-davis-cup-final-as-leon-smith-bids-farewell-after-17-years/",
@@ -3557,20 +3417,6 @@
     }
   },
   {
-    "title": "Italy advances to Davis Cup final with win over Czech Republic",
-    "description": "Defending champion Italy has reached the Davis Cup final after Lorenzo Musetti and Andrea Vavassori won the deciding doubles to clinch a ‌2-1 win over Czech Republic on Friday.",
-    "link": "https://www.espn.com/tennis/story/_/id/50618699/italy-advances-davis-cup-final-win-czech-republic",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-28 06:36 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0824678051333424,
-      "detections": []
-    }
-  },
-  {
     "title": "Davis Cup Finals 2026 Schedule of Play: Saturday November 28",
     "description": "Davis Cup Finals 2026 Schedule of Play: Complete Match Dates and Start Times LINK: Schedule of Play The Davis Cup Finals 2026 will take place from November 24–29 in Bologna, Italy, bringing together eight nations competing for the prestigious men’s international team championship. The six-day tournament features four quarterfinal ties, two semifinals and the championship […] The post Davis Cup Finals 2026 Schedule of Play: Saturday November 28 appeared first on Tennis Connected .",
     "link": "https://tennisconnected.com/davis-cup-finals-2026-schedule-of-play-saturday-november-28/",
@@ -3585,20 +3431,6 @@
     }
   },
   {
-    "title": "Posh Rock Tennis Foundation: Free Tennis Programs for All",
-    "description": "Posh Rock Tennis Foundation runs eight free programs a week across Central Florida, serving players of all abilities.",
-    "link": "https://www.ustaflorida.com/news/posh-rock-tennis-foundation-free-tennis-programs-for-all/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-27 16:30 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.037775566767831704,
-      "detections": []
-    }
-  },
-  {
     "title": "Great Britain Look To Topple Alcaraz-Led Spain At Davis Cup",
     "description": "After reaching their first Davis Cup semi-final in seven years, Great Britain sees no reason why they can’t continue their winning streak against a strong Spanish team. Britain, captained by Leon Smith, moved into the last four of the competition after beating Germany 2-1. Cameron Norrie won his singles match against Jan-Lennard Struff (6-3, 3-6, […]",
     "link": "https://www.ubitennis.net/2026/11/great-britain-look-to-topple-alcaraz-led-spain-at-davis-cup/",
@@ -3609,6 +3441,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.0746652719972781,
+      "detections": []
+    }
+  },
+  {
+    "title": "How the Tennis Grand Slams Have Embraced Sustainability",
+    "description": "How the four Grand Slams are going green, from renewable power and reusable cups to Wimbledon's net-zero goal, and why travel is the hardest problem.",
+    "link": "https://www.si.com/onsi/serve/news/how-tennis-grand-slams-have-embraced-sustainability-01m4gctr7zt9",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-11-27 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03528366053983033,
       "detections": []
     }
   },
@@ -3641,20 +3487,6 @@
     }
   },
   {
-    "title": "How the Tennis Grand Slams Have Embraced Sustainability",
-    "description": "How the four Grand Slams are going green, from renewable power and reusable cups to Wimbledon's net-zero goal, and why travel is the hardest problem.",
-    "link": "https://www.si.com/onsi/serve/news/how-tennis-grand-slams-have-embraced-sustainability-01m4gctr7zt9",
-    "source_name": "DDG/Sports Illustrated",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-27 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03528366053983033,
-      "detections": []
-    }
-  },
-  {
     "title": "Wheelchair Update: Government of Ontario Grant Supports Birmingham Classic",
     "description": "The Government of Ontario provided Tennis Canada with $11,000 in funding support for the 2026 Birmingham Classic...",
     "link": "https://www.tenniscanada.com/news/change-the-game/2026/wheelchair-update-government-of-ontario-grant-supports-birmingham-classic",
@@ -3679,34 +3511,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.07300930286554941,
-      "detections": []
-    }
-  },
-  {
-    "title": "Spain beats Austria without Alcaraz to set up Davis Cup semi vs. Britain",
-    "description": "Daniel Merida gave Spain the lead in its Davis Cup quarterfinal by defeating Austria's Joel Schwaerzler 6-4, 6-4 before Rafael Jodar clinched victory by coming from a set down to overcome Jurij Rodionov 2-6, 6-0, 6-1.",
-    "link": "https://www.espn.com/tennis/story/_/id/50606263/spain-beats-austria-set-davis-cup-semifinal-vs-britain",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-26 23:46 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.09263410590547426,
-      "detections": []
-    }
-  },
-  {
-    "title": "Zverev, Germany out of Davis Cup after loss to Britain in quarterfinals",
-    "description": "Alexander Zverev and Germany exited the Davis Cup, losing their quarterfinal match 2-1 to Britain. Zverev won his singles match against Arthur Fery but wasn't selected for the decisive doubles.",
-    "link": "https://www.espn.com/tennis/story/_/id/50604939/alexander-zverev-germany-davis-cup-loss-britain-quarterfinals",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-26 23:46 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.16703977269377326,
       "detections": []
     }
   },
@@ -3772,7 +3576,7 @@
     "link": "https://kelo.com/2026/11/25/tennis-sinner-to-miss-australian-open-after-undergoing-surgery-on-knee-injury/",
     "source_name": "DDG/KELO",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-26 09:32 EET",
+    "date": "2026-11-26 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -3782,15 +3586,29 @@
   },
   {
     "title": "Australian Open says Jannik Sinner won't play the first Grand Slam tennis tournament of 2027",
-    "description": "Australian Open officials say Jannik Sinner won't compete in the first Grand Slam tournament of 2027 while he recovers from recent right knee surgery",
-    "link": "https://www.wsbtv.com/sports/australian-open-says/VRQZWA2CUU5QPB4A3SAAQMIXAA/",
+    "description": "Australian Open officials say Jannik Sinner won't compete in the first Grand Slam tournament of 2027 while he recovers from recent right knee surgery.",
+    "link": "https://www.clickondetroit.com/sports/2026/11/26/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027/",
     "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-26 09:32 EET",
+    "date": "2026-11-26 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.07149590583757225,
+      "score": 0.06459839259564071,
+      "detections": []
+    }
+  },
+  {
+    "title": "Australian Open says Jannik Sinner won't play first Grand Slam event of 2027",
+    "description": "Sinner hasn't played since defending his Wimbledon title in July for his fifth Grand Slam singles trophy.",
+    "link": "https://www.nbcchicago.com/news/sports/tennis/jannik-sinner-australian-open-2027/4021601/",
+    "source_name": "DDG/NBC Chicago",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-11-26 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05570937436506167,
       "detections": []
     }
   },
@@ -3805,20 +3623,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.04660465846439393,
-      "detections": []
-    }
-  },
-  {
-    "title": "No. 2 Sinner missing Australian Open to rehab knee",
-    "description": "Jannik Sinner will miss the Australian Open next year while he recovers from recent right knee surgery.",
-    "link": "https://www.espn.com/tennis/story/_/id/50599895/jannik-sinner-missing-2027-australian-open-rehab-knee",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-26 03:55 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03701585911454003,
       "detections": []
     }
   },
@@ -3879,20 +3683,6 @@
     }
   },
   {
-    "title": "Zverev: 'Not too concerned' with ex-partner's lawsuit in alleged abuse case",
-    "description": "Top-ranked tennis player Alexander Zverev said he isn't overly concerned about a lawsuit filed by a former partner, accusing him of violating terms of an out-of-court settlement in an alleged abuse case.",
-    "link": "https://www.espn.com/tennis/story/_/id/50595041/alexander-zverev-not-too-concerned-ex-partner-lawsuit",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-25 19:48 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.15740248453030986,
-      "detections": []
-    }
-  },
-  {
     "title": "'It was ruthless'- GB's Patten on ending top-ranked partnership with Heliovaara",
     "description": "Britain's Henry Patten agrees he was \"ruthless\" in splitting with doubles partner and close friend Harri Heliovaara, just days after they received the year-end world number one trophy.",
     "link": "https://www.bbc.co.uk/sport/tennis/articles/cwm25m10ng20o?at_medium=RSS&at_campaign=rss",
@@ -3945,34 +3735,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.22916746289717854,
-      "detections": []
-    }
-  },
-  {
-    "title": "Treasure Coast Tennis Foundation Builds Community One Player at a Time",
-    "description": "The Treasure Coast Tennis Foundation is growing the game and strengthening its community one player at a time.",
-    "link": "https://www.ustaflorida.com/news/treasure-coast-tennis-foundation-builds-community-one-player-at-a-time/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-25 16:00 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.025168780826335092,
-      "detections": []
-    }
-  },
-  {
-    "title": "Rinderknech charged with refusing to give doping sample",
-    "description": "French tennis player Arthur Rinderknech has been charged with refusing to give a doping test sample, the sport's investigators said, though he can continue playing until his case is judged.",
-    "link": "https://www.espn.com/tennis/story/_/id/50592114/arthur-rinderknech-charged-refusing-give-doping-sample",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-25 14:26 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0597029478012518,
       "detections": []
     }
   },
@@ -4075,16 +3837,16 @@
     }
   },
   {
-    "title": "Lehecka, Czechs beat Canada, reach Davis Cup semifinals",
-    "description": "Jiri Lehecka led the Czech Republic into the Davis Cup semifinals, beating Felix Auger-Aliassime 7-6 (4), 6-2 on Tuesday to complete a 2-0 victory over Canada.",
-    "link": "https://www.espn.com/tennis/story/_/id/50585560/lehecka-czechs-beat-canada-reach-davis-cup-semifinals",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-24 23:01 EET",
+    "title": "Alcaraz, Andreeva close 2026 season with ATP and WTA Finals titles",
+    "description": "Carlos Alcaraz and Mirra Andreeva capped their 2026 campaigns in style by winning their first titles at the ATP Finals and WTA Finals, respectively. (By Arthur Kapetanakis)",
+    "link": "https://www.usopen.org/en_US/news/articles/2026-11-24/alcaraz_andreeva_close_2026_season_with_atp_and_wta_finals_titles.html",
+    "source_name": "US Open",
+    "source_url": "https://www.usopen.org/en_US/news/index.html",
+    "date": "2026-11-24 20:53 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05355081008476104,
+      "score": 0.05865276234464047,
       "detections": []
     }
   },
@@ -4117,20 +3879,6 @@
     }
   },
   {
-    "title": "Sinner abandons treatment on right knee to have it surgically repaired",
-    "description": "Jannik Sinner has undergone a \"minor\" operation on his bothersome right knee after it didn't respond well enough to other treatments, the Italian tennis star said Tuesday.",
-    "link": "https://www.espn.com/tennis/story/_/id/50584090/sinner-undergoes-minor-surgery-troublesome-right-knee",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-24 19:48 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.07694070966333098,
-      "detections": []
-    }
-  },
-  {
     "title": "Davis Cup Finals 2026 Schedule of Play: Wednesday November 25",
     "description": "Davis Cup Finals 2026 Schedule of Play: Complete Match Dates and Start Times LINK: Schedule of Play The Davis Cup Finals 2026 will take place from November 24–29 in Bologna, Italy, bringing together eight nations competing for the prestigious men’s international team championship. The six-day tournament features four quarterfinal ties, two semifinals and the championship […] The post Davis Cup Finals 2026 Schedule of Play: Wednesday November 25 appeared first on Tennis Connected .",
     "link": "https://tennisconnected.com/davis-cup-finals-2026-schedule-of-play-wednesday-november-25/",
@@ -4141,20 +3889,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.1060800784435026,
-      "detections": []
-    }
-  },
-  {
-    "title": "Meet Karrabi Blankenship, Play Tennis Gainesville’s New Director of Operations",
-    "description": "Meet Karrabi Blankenship the new Director of Operations at Play Tennis Gainesville, USTA Florida's Gainesville-area facility.",
-    "link": "https://www.ustaflorida.com/news/meet-karrabi-blankenship-play-tennis-gainesvilles-new-director-of-operations/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-24 16:52 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.02944484643351541,
       "detections": []
     }
   },
@@ -4257,48 +3991,6 @@
     }
   },
   {
-    "title": "'My mouth was open in horror': Patten drops Heliovaara to team up with Skupski",
-    "description": "Henry Patten has ended his world No. 1 doubles partnership with Harri Heliovaara in shock fashion and agreed to team up with British compatriot Neal Skupski.",
-    "link": "https://www.espn.com/tennis/story/_/id/50577214/henry-patten-neal-skupski-harri-heliovaara",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-24 01:46 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03567328013686358,
-      "detections": []
-    }
-  },
-  {
-    "title": "The best tennis players of 2026: Zverev, Rybakina and many more",
-    "description": "As the 2026 tennis season comes to a close, we name the top players and moments of the year.",
-    "link": "https://www.espn.com/tennis/story/_/id/50574609/zverev-rybakina-alcaraz-andreeva-top-tennis-players-2026",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-24 00:53 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.07332962696650805,
-      "detections": []
-    }
-  },
-  {
-    "title": "REPORT: Jannik Sinner To Have Knee Surgery And Will Miss Australian Open",
-    "description": "Jannik Sinner could miss the first four months of the 2027 season.",
-    "link": "https://www.ubitennis.net/2026/11/report-jannik-sinner-to-have-knee-surgery-and-will-miss-australian-open/",
-    "source_name": "Ubitennis",
-    "source_url": "https://www.ubitennis.net/",
-    "date": "2026-11-23 22:54 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.056641169175452956,
-      "detections": []
-    }
-  },
-  {
     "title": "Lehecka on Czechia Davis Cup Quest",
     "description": "Photo credit: Davis Cup/World Tennis Czechia continues its quest for the Davis Cup—and to seal its status as the capital of team tennis—in Bologna tomorrow. Jiri Lehecka and Jakub Mensik lead Czechia against Felix Auger-Aliassime and Canada in the Davis Cup quarterfinals on Tuesday. It’s the first Davis Cup clash between the two nations and […]",
     "link": "https://10sballs.com/2026/11/23/lehecka-on-czechia-davis-cup-quest/",
@@ -4309,20 +4001,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.049430824141891594,
-      "detections": []
-    }
-  },
-  {
-    "title": "Wellington Tennis Center Hosted Over 160 Players at 2026 USTA National Family Clay Court Championships",
-    "description": "Families from across the country gathered at Wellington Tennis Center for the National Family Clay Court Championships.",
-    "link": "https://www.ustaflorida.com/news/wellington-tennis-center-hosted-over-160-players-at-2026-usta-national-family-clay-court-championships/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-23 21:43 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03830170765669961,
       "detections": []
     }
   },
@@ -4397,26 +4075,12 @@
     }
   },
   {
-    "title": "Consistent Zverev earns final No. 1 ATP ranking despite loss to Alcaraz",
-    "description": "Alexander Zverev ends the year No. 1 in the ATP rankings with 10,350 points -- far more than No. 2 Jannik Sinner (7,950) and No. 3 Carlos Alcaraz (7,600) in the final list released Monday.",
-    "link": "https://www.espn.com/tennis/story/_/id/50572011/zverev-earns-final-no-1-atp-ranking-loss-alcaraz",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-23 13:25 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.12741198253085104,
-      "detections": []
-    }
-  },
-  {
     "title": "Carlos Alcaraz has become even more vital to the ATP Tour as bad news about Jannik Sinner breaks",
     "description": "Jannik Sinner is set to remain on the sidelines for an extended period. Sinner has not made a competitive appearance on the ATP circuit since...",
     "link": "https://sports.yahoo.com/articles/carlos-alcaraz-become-even-more-150000790.html",
     "source_name": "DDG/Tennishead on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-23 09:32 EET",
+    "date": "2026-11-23 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -4430,7 +4094,7 @@
     "link": "https://sports.yahoo.com/articles/iga-swiatek-2026-season-review-121552531.html",
     "source_name": "DDG/Last Word on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-23 09:32 EET",
+    "date": "2026-11-23 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -4495,20 +4159,6 @@
     }
   },
   {
-    "title": "AO 2027 Asia-Pacific Wildcard Play-Off field set for Chengdu",
-    "description": "Many of the world’s best players from the Asia-Pacific region will head to China this week, competing for a coveted wildcard into the main draw of Australian Open 2027.",
-    "link": "https://ausopen.com/articles/news/ao-2027-asia-pacific-wildcard-play-field-set-chengdu",
-    "source_name": "Australian Open",
-    "source_url": "https://ausopen.com/news",
-    "date": "2026-11-23 02:00 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.039970852276609146,
-      "detections": []
-    }
-  },
-  {
     "title": "Gauff, Townsend Clinch USA BJK Cup Victory over Hungary",
     "description": "Photo credit: Manuela Davies/USTA Coco Gauff created a happy homecoming weekend in Delray Beach. Delray Beach native Coco Gauff and Taylor Townsend clinched Billie Jean King Cup Qualifying victory for the U.S. on Sunday, defeating Hungarian doubles pair Anna Bondar and Dalma Galfi 6-4, 6-3 at the Delray Beach Tennis Center. Ashlyn Krueger, ranked No. […]",
     "link": "https://10sballs.com/2026/11/22/gauff-townsend-clinch-usa-bjk-cup-victory-over-hungary/",
@@ -4519,20 +4169,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.04513261358804603,
-      "detections": []
-    }
-  },
-  {
-    "title": "Alcaraz adds ATP Finals trophy to career Grand Slam",
-    "description": "Carlos Alcaraz dominated at times as he defeated top-ranked Alexander Zverev 6-2, 7-6 (7) in the championship match at the ATP Finals on Sunday.",
-    "link": "https://www.espn.com/tennis/story/_/id/50563835/carlos-alcaraz-wins-season-ending-atp-finals",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-23 00:45 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.047250120374787076,
       "detections": []
     }
   },
@@ -4626,7 +4262,7 @@
     "link": "https://www.aol.com/articles/coco-gauff-stirs-tennis-world-172245000.html",
     "source_name": "DDG/AOL",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-22 09:32 EET",
+    "date": "2026-11-22 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -4724,39 +4360,11 @@
     "link": "https://sports.yahoo.com/articles/felix-auger-aliassime-names-player-151348268.html",
     "source_name": "DDG/The Tennis Gazette on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-21 09:32 EET",
+    "date": "2026-11-21 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.2408606765130403,
-      "detections": []
-    }
-  },
-  {
-    "title": "Brad Gilbert agrees with Rafael Nadal's call for major tennis rule change after Jannik Sinner's injury",
-    "description": "Rafael Nadal has called for tennis to introduce a two-year ranking system. During a recent interview with 'AP News', Nadal suggested that a two-year ranking...",
-    "link": "https://sports.yahoo.com/articles/brad-gilbert-agrees-rafael-nadal-140000685.html",
-    "source_name": "DDG/Tennishead on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-21 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0530188346774241,
-      "detections": []
-    }
-  },
-  {
-    "title": "Tennis-Alcaraz eases injury concerns with Cobolli win, Medvedev books last four spot",
-    "description": "TURIN, Italy, Nov 20 (Reuters) - Seven-times Grand Slam champion Carlos Alcaraz eased concerns about a hamstring injury by cruising past Italian fifth seed Flavio Cobolli 6-4 6-1 in his final ATP Finals round-robin match on Friday, completing an unbeat...",
-    "link": "https://kelo.com/2026/11/20/tennis-alcaraz-eases-injury-concerns-with-cobolli-win-to-complete-perfect-atp-finals-group-stage/",
-    "source_name": "DDG/KELO",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-21 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04318672410577017,
       "detections": []
     }
   },
@@ -4775,34 +4383,6 @@
     }
   },
   {
-    "title": "'Still no Maldives': Holiday postponed, Medvedev to face Zverev at ATP Finals",
-    "description": "Daniil Medvedev defeated Frances Tiafoe 6-3, 6-4 on Friday to reach the semifinals of the ATP Finals, where he will face top-ranked Alexander Zverev.",
-    "link": "https://www.espn.com/tennis/story/_/id/50544020/daniil-medvedev-defeats-frances-tiafoe-faces-alexander-zverev-atp-finals-semis",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-21 00:58 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05831170144831443,
-      "detections": []
-    }
-  },
-  {
-    "title": "Alcaraz limits movement before ATP Finals semifinal vs. Shelton",
-    "description": "Carlos Alcaraz completed ATP Finals group play with a perfect three wins and will face Ben Shelton in the semifinals.",
-    "link": "https://www.espn.com/tennis/story/_/id/50543676/carlos-alcaraz-wins-set-atp-finals-semi-vs-ben-shelton",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-21 00:51 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.06497284542865923,
-      "detections": []
-    }
-  },
-  {
     "title": "ATP Finals 2026 Day 6 Recap",
     "description": "Day 6 of the 2026 ATP Finals saw Carlos Alcaraz complete a perfect round-robin campaign, while Daniil Medvedev claimed the final semi-final spot with a straight-sets victory over Frances Tiafoe. Alcaraz brushed aside home favourite Flavio Cobolli 6-4, 6-1 in just 65 minutes, finishing top of the Ivan Lendl Group without dropping a set. The …",
     "link": "https://www.perfect-tennis.com/atp-finals-2026-day-6-recap/",
@@ -4813,20 +4393,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.05670281501324031,
-      "detections": []
-    }
-  },
-  {
-    "title": "Where to watch Billie Jean King documentary 'Give Me the Ball!'",
-    "description": "The documentary chronicles the life of the sports trailblazer.",
-    "link": "https://www.espn.com/tennis/story/_/id/50542057/watch-billie-jean-king-documentary",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-20 21:35 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.045037396732242614,
       "detections": []
     }
   },
@@ -4855,6 +4421,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.14010420522261927,
+      "detections": []
+    }
+  },
+  {
+    "title": "Give the gift of spectacular: Shop the 2026 US Open holiday gift guide",
+    "description": "The USOpen.org’s annual gift guide is here to make your holiday shopping easier, helping you ace the gift game for everyone on your list. This year’s merchandise has something for everyone, from match-ready clothing for your friend always on the court, to drinkware and home goods for the perennial holiday host.",
+    "link": "https://www.usopen.org/en_US/news/articles/2026-11-20/give_the_gift_of_spectacular_shop_the_2026_us_open_holiday_gift_guide.html",
+    "source_name": "US Open",
+    "source_url": "https://www.usopen.org/en_US/news/index.html",
+    "date": "2026-11-20 18:41 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04469113668064718,
       "detections": []
     }
   },
@@ -4915,26 +4495,12 @@
     }
   },
   {
-    "title": "Sports quiz of the week: England’s world beaters, Beckham’s dismay and rugby drama",
-    "description": "Have you followed the big stories in football, rugby union, rugby league, tennis, surfing, motor sport and golf? Continue reading...",
-    "link": "https://www.theguardian.com/sport/2026/nov/20/sports-quiz-week-football-rugby-tennis-surfing-f1-golf",
-    "source_name": "Guardian Tennis",
-    "source_url": "https://www.theguardian.com/sport/tennis",
-    "date": "2026-11-20 10:00 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.049484792225486594,
-      "detections": []
-    }
-  },
-  {
     "title": "ATP Tour unveils expanded compensation plan that will benefit the top 250 players",
     "description": "The ATP Tour has unveiled a new player compensation plan that is projected to exceed $350 million starting in 2028 and provide better pay for up to 250 players in men's tennis",
     "link": "https://www.wsbradio.com/sports/atp-tour-unveils/KWG6OZJBL432NKD6EMRKKTT5AA/",
     "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-20 09:32 EET",
+    "date": "2026-11-20 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -4948,7 +4514,7 @@
     "link": "https://www.bbc.com/sport/tennis/articles/cqd01n33x0geo",
     "source_name": "DDG/BBC",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-20 09:32 EET",
+    "date": "2026-11-20 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -4962,11 +4528,25 @@
     "link": "https://www.espn.com/tennis/story/_/id/50539880/atp-tour-unveils-expanded-compensation-top-250-players",
     "source_name": "DDG/ESPN",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-20 09:32 EET",
+    "date": "2026-11-20 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.03781740240433829,
+      "detections": []
+    }
+  },
+  {
+    "title": "Sports quiz of the week: England’s world beaters, Beckham’s dismay and rugby drama",
+    "description": "Have you followed the big stories in football, rugby union, rugby league, tennis, surfing, motor sport and golf? Continue reading...",
+    "link": "https://www.theguardian.com/sport/2026/nov/20/sports-quiz-week-football-rugby-tennis-surfing-f1-golf",
+    "source_name": "Guardian Tennis",
+    "source_url": "https://www.theguardian.com/sport/tennis",
+    "date": "2026-11-20 10:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.049484792225486594,
       "detections": []
     }
   },
@@ -5027,6 +4607,20 @@
     }
   },
   {
+    "title": "Ben Shelton & Frances Tiafoe's US Open trilogy",
+    "description": "Revisit the historic US Open battles between friends and rivals Ben Shelton and Frances Tiafoe, as both Americans compete at the ATP Finals in Turin. (By Arthur Kapetanakis)",
+    "link": "https://www.usopen.org/en_US/news/articles/2026-11-19/ben_shelton_frances_tiafoes_us_open_trilogy.html",
+    "source_name": "US Open",
+    "source_url": "https://www.usopen.org/en_US/news/index.html",
+    "date": "2026-11-19 22:51 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04722056659700418,
+      "detections": []
+    }
+  },
+  {
     "title": "Ash Barty elected into International Tennis Hall of Fame",
     "description": "Former world No. 1 Ash Barty has been elected to the International Tennis Hall of Fame as part of the Class of 2027, earning the sport’s highest honor. The three-time Grand Slam singles champion received the surprise news during a video call led by Hall of Fame Co-Presidents Kim Clijsters and Patrick McEnroe. Nearly 20 […]",
     "link": "https://womenstennisblog.com/2026/11/19/ash-barty-elected-into-international-tennis-hall-of-fame/",
@@ -5051,20 +4645,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.3505903696546302,
-      "detections": []
-    }
-  },
-  {
-    "title": "Why Arthur Fils' ideal plans for 2027 should concern the ATP Tour",
-    "description": "Arthur Fils still has a lot to play for this season, but he has already cast one eye towards his 2027 campaign. The Frenchman is...",
-    "link": "https://sports.yahoo.com/articles/why-arthur-fils-ideal-plans-220000064.html",
-    "source_name": "DDG/The Tennis Gazette on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-19 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.04444010685400011,
       "detections": []
     }
   },
@@ -5111,20 +4691,6 @@
     }
   },
   {
-    "title": "FAQ: Why Zverev's rise to world No. 1 provokes mixed feelings",
-    "description": "Alexander Zverev's climb to No. 1 presents a complicated scenario for fans, sponsors and media due to his history of domestic violence allegations.",
-    "link": "https://www.espn.com/tennis/story/_/id/50354131/alexander-sasha-zverev-world-no-1-ranking-domestic-abuse-charges",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-18 20:11 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.0798515443973706,
-      "detections": []
-    }
-  },
-  {
     "title": "Alexander Zverev notified of abuse lawsuit by ex-partner during ATP Finals",
     "description": "Men’s world No 1 allegedly violated terms of settlement Lawyers say Zverev will ‘defend himself against lawsuit’ Alexander Zverev was officially notified of a lawsuit filed by his former partner during the middle of the season-ending ATP Finals on Wednesday. The latest legal case against the men’s world No 1 brought by the mother of the former couple’s daughter alleges that Zverev violated the terms of an out-of-court settlement between the pair after the woman accused him of assaulting her. The",
     "link": "https://www.theguardian.com/sport/2026/nov/18/alexander-zverev-abuse-lawsuit-atp-finals-finals-brenda-patea",
@@ -5139,16 +4705,30 @@
     }
   },
   {
-    "title": "Jannik Sinner set to take significant step about his knee injury as he looks to return to tennis",
-    "description": "Jannik Sinner remains sidelined with the knee injury that has kept him away from tennis since Wimbledon. Sinner won Wimbledon this summer, but that match...",
-    "link": "https://sports.yahoo.com/articles/jannik-sinner-set-significant-step-170000456.html",
+    "title": "Why Arthur Fils' ideal plans for 2027 should concern the ATP Tour",
+    "description": "Arthur Fils still has a lot to play for this season, but he has already cast one eye towards his 2027 campaign. The Frenchman is...",
+    "link": "https://sports.yahoo.com/articles/why-arthur-fils-ideal-plans-220000064.html",
     "source_name": "DDG/The Tennis Gazette on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-18 09:32 EET",
+    "date": "2026-11-18 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.04106082484890354,
+      "score": 0.04444010685400011,
+      "detections": []
+    }
+  },
+  {
+    "title": "Harvey announced as Official Partner",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/wimbledon_names_harvey_its_first_official_legal_assistant_partner",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-11-18 02:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.02884370378453923,
       "detections": []
     }
   },
@@ -5238,15 +4818,15 @@
   },
   {
     "title": "Doubles players at ATP Finals take issue with tour leaders as contentious reforms are voted on",
-    "description": "TURIN, Italy (AP) — From Carlos Alcaraz to Ben Shelton and Alexander Zverev, the singles players are grabbing the spotlight at the ATP Finals.For doubles players, the biggest match is being played off the court.",
-    "link": "https://sports.yahoo.com/articles/doubles-players-atp-finals-issue-171747291.html",
-    "source_name": "DDG/Associated Press on Yahoo",
+    "description": "From Carlos Alcaraz to Ben Shelton and Alexander Zverev the singles players are grabbing the spotlight at the ATP Finals.",
+    "link": "https://apnews.com/article/henry-patten-atp-finals-gaudenzi-heliovaara-f1cf1da9069c39ad2301bb623defceec",
+    "source_name": "DDG/Associated Press",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-17 09:32 EET",
+    "date": "2026-11-17 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.05055490128837895,
+      "score": 0.034975993617461176,
       "detections": []
     }
   },
@@ -5256,11 +4836,25 @@
     "link": "https://www.aol.com/articles/iga-swiatek-reveals-one-thing-160538000.html",
     "source_name": "DDG/AOL",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-17 09:32 EET",
+    "date": "2026-11-17 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.13538229586268283,
+      "detections": []
+    }
+  },
+  {
+    "title": "Madison Keys claims there's been 'dramatic' change on the WTA Tour from when she started playing",
+    "description": "The WTA Tour players are getting \"better and better\" every year, according to world number 19 Madison Keys. Keys made the observation while carrying out...",
+    "link": "https://sports.yahoo.com/articles/madison-keys-claims-dramatic-change-020000958.html",
+    "source_name": "DDG/The Tennis Gazette on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-11-17 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03429964993664847,
       "detections": []
     }
   },
@@ -5275,20 +4869,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.030706647823668404,
-      "detections": []
-    }
-  },
-  {
-    "title": "What does the future hold for the WTA Finals?",
-    "description": "After six host cities in seven years, the WTA Finals will enter a new era of stability for the marquee year-end event.",
-    "link": "https://www.espn.com/tennis/story/_/id/50504216/wta-finals-indian-wells-charlotte-north-carolina-andreeva",
-    "source_name": "ESPN Tennis",
-    "source_url": "https://www.espn.com/tennis/",
-    "date": "2026-11-17 01:29 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.039977799929937524,
       "detections": []
     }
   },
@@ -5317,20 +4897,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.10781933018501463,
-      "detections": []
-    }
-  },
-  {
-    "title": "USTA Florida Tennis Summit Brings Tennis Advocates, Providers, Volunteers and more Together",
-    "description": "The State of Florida Tennis report, a definition of best in class and three award winners. Everything from the Florida Tennis Summit.",
-    "link": "https://www.ustaflorida.com/news/usta-florida-tennis-summit-brings-tennis-advocates-providers-volunteers-and-more-together/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-16 21:50 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.044541057604972484,
       "detections": []
     }
   },
@@ -5447,20 +5013,6 @@
     }
   },
   {
-    "title": "Public Tennis Courts Build Communities and Champions: Summit Closes With a Call To Advocate",
-    "description": "MaliVai Washington, Dana Andrews and Jim Barnes on why public tennis courts build both communities and champions.",
-    "link": "https://www.ustaflorida.com/news/public-tennis-courts-build-communities-and-champions-summit-closes-with-a-call-to-advocate/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-15 21:40 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.030582727176142358,
-      "detections": []
-    }
-  },
-  {
     "title": "Anna Kalinskaya announces engagement to Tomas Ferrari with romantic kiss",
     "description": "Russian tennis player Anna Kalinskaya is engaged! The 27-year-old announced the happy news on social media, sharing a photo of herself kissing her partner and captioning it: “Can’t wait for our next chapter.” She accompanied the message with a teary-eyed emoji, an engagement ring and a red heart. View this post on Instagram […]",
     "link": "https://womenstennisblog.com/2026/11/15/anna-kalinskaya-announces-engagement-to-tomas-ferrari-with-romantic-kiss/",
@@ -5489,6 +5041,20 @@
     }
   },
   {
+    "title": "WTA Tour Facing Pressure To Discipline Aryna Sabalenka For Disrespectful Antics",
+    "description": "We'll see what happens.",
+    "link": "https://sports.yahoo.com/articles/wta-tour-facing-pressure-discipline-224728091.html",
+    "source_name": "DDG/The Spun on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-11-15 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.05984385673626909,
+      "detections": []
+    }
+  },
+  {
     "title": "Svitolina addresses Sabalenka’s comments against Ukrainian fans",
     "description": "Elina Svitolina, Saturday, responded to incendiary comments made by Aryna Sabalenka and the subsequent clarification. The Belarusian was caught shouting either “Those f–ing Ukrainians, for f–s sake!” or “That f–ing Ukrainian, for f–’s sake!” during a frustrating loss to the Ukrainian on Friday. After the clip circulated online, Sabalenka posted a note on Instagram, explaining: […]",
     "link": "https://womenstennisblog.com/2026/11/14/svitolina-addresses-sabalenkas-comments-against-ukrainian-fans/",
@@ -5499,20 +5065,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.08691033427239209,
-      "detections": []
-    }
-  },
-  {
-    "title": "WTA Tour Facing Pressure To Discipline Aryna Sabalenka For Disrespectful Antics",
-    "description": "We'll see what happens.",
-    "link": "https://sports.yahoo.com/articles/wta-tour-facing-pressure-discipline-224728091.html",
-    "source_name": "DDG/The Spun on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-15 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.05984385673626909,
       "detections": []
     }
   },
@@ -5531,76 +5083,6 @@
     }
   },
   {
-    "title": "Jim Thompson Named 2026 USTA Florida Excellence in Service Award",
-    "description": "Jim Thompson, a tournament director named USTA Florida’s 2026 Excellence in Service Award for the way he runs events and treats people.",
-    "link": "https://www.ustaflorida.com/news/jim-thompson-named-2026-usta-florida-excellence-in-service-award/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-15 05:28 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.030412394614510174,
-      "detections": []
-    }
-  },
-  {
-    "title": "St. Petersburg Tennis Center Named 2026 USTA Florida Public Park of the Year",
-    "description": "Florida’s oldest public clay court facility wins USTA Florida’s 2026 Public Park of the Year for keeping tennis open to everyone.",
-    "link": "https://www.ustaflorida.com/news/st-petersburg-tennis-center-named-2026-usta-florida-public-park-of-the-year/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-15 05:23 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.042492296977581674,
-      "detections": []
-    }
-  },
-  {
-    "title": "Linda Williams Named 2026 USTA Florida Community Coach of the Year",
-    "description": "Linda Williams wins USTA Florida’s 2026 Community Coach of the Year for building youth tennis where she learned to play.",
-    "link": "https://www.ustaflorida.com/news/linda-williams-named-2026-usta-florida-community-coach-of-the-year/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-15 05:17 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03538142554884266,
-      "detections": []
-    }
-  },
-  {
-    "title": "USTA Florida Releases 2026 State of Florida Tennis Report",
-    "description": "USTA Florida released the 2026 State of Florida Tennis Report showing how many Floridians play, where the game is growing and much more.",
-    "link": "https://www.ustaflorida.com/news/usta-florida-releases-2026-state-of-florida-tennis-report/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-14 19:44 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.06859317943181663,
-      "detections": []
-    }
-  },
-  {
-    "title": "Florida as the Home for American Tennis: Summit Opens with a Call to Be Bold",
-    "description": "The USTA CEO delivered a State of Tennis in America keynote as the Summit opened with a call to turn Bold Moves into action.",
-    "link": "https://www.ustaflorida.com/news/florida-as-the-home-for-american-tennis-summit-opens-with-a-call-to-be-bold/",
-    "source_name": "USTA Florida",
-    "source_url": "https://www.ustaflorida.com/news/",
-    "date": "2026-11-14 18:29 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.03410218741989873,
-      "detections": []
-    }
-  },
-  {
     "title": "Taylor Fritz shows Thiago Agustin Tirante why experience matters in Stockholm",
     "description": "Taylor Fritz was trying to win his first Stockholm Open title. Thiago Agustin Tirante was trying to win his first ATP-sanctioned event. This is what happened.",
     "link": "https://lobandsmash.com/taylor-fritz-shows-thiago-agustin-tirante-why-experience-matters-stockholm?utm_source=RSS",
@@ -5615,6 +5097,20 @@
     }
   },
   {
+    "title": "Seventeen Tournaments, Fifteen Champions: Is the WTA Tour Becoming Impossible to Predict?",
+    "description": "There were 17 WTA 500 tournaments in 2026 and fifteen different women won them. Apparently, the WTA Tour has decided that allowing somebody to win more than one of these tournaments is becoming rather excessive. Elena Rybakina managed it twice, winning Stuttgart and Ningbo. Mirra Andreeva also collected two, triumphing in Adelaide and Linz. Everybody …",
+    "link": "https://sports.yahoo.com/articles/seventeen-tournaments-fifteen-champions-wta-153031089.html",
+    "source_name": "DDG/Last Word on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-11-14 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.15013322621134967,
+      "detections": []
+    }
+  },
+  {
     "title": "WTA Finals Day 6: Svitolina sends Sabalenka home as world No. 3",
     "description": "The Fage WTA Finals round robin concluded Friday, with Elina Svitolina eliminating Aryna Sabalenka 6-3 3-6 6-1 to make the semifinals. Mirra Andreeva, who had already secured a semifinal spot, recorded a 6-2 6-1 victory over second alternate Diana Shnaider. With these combined results, Andreeva is projected to overtake Sabalenka in the WTA live rankings […]",
     "link": "https://womenstennisblog.com/2026/11/14/wta-finals-day-6-svitolina-sends-sabalenka-home-as-world-no-3/",
@@ -5625,20 +5121,6 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.04969812112675865,
-      "detections": []
-    }
-  },
-  {
-    "title": "Seventeen Tournaments, Fifteen Champions: Is the WTA Tour Becoming Impossible to Predict?",
-    "description": "There were 17 WTA 500 tournaments in 2026 and fifteen different women won them. Apparently, the WTA Tour has decided that allowing somebody to win more than one of these tournaments is becoming rather excessive. Elena Rybakina managed it twice, winning Stuttgart and Ningbo. Mirra Andreeva also collected two, triumphing in Adelaide and Linz. Everybody …",
-    "link": "https://sports.yahoo.com/articles/seventeen-tournaments-fifteen-champions-wta-153031089.html",
-    "source_name": "DDG/Last Word on Yahoo",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-14 09:32 EET",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.15013322621134967,
       "detections": []
     }
   },
@@ -5802,7 +5284,7 @@
     "link": "https://sports.yahoo.com/articles/american-player-beat-carlos-alcaraz-020000729.html",
     "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-11 09:32 EET",
+    "date": "2026-11-11 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -5835,6 +5317,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.04726440045861343,
+      "detections": []
+    }
+  },
+  {
+    "title": "Zverev, Alcaraz first players confirmed for Laver Cup 2027 in L.A.",
+    "description": "Alexander Zverev and Carlos Alcaraz will lead Team Europe's title defense at Laver Cup 2027 in Los Angeles.",
+    "link": "https://www.usopen.org/en_US/news/articles/2026-11-10/zverev_alcaraz_first_players_confirmed_for_laver_cup_2027_in_la.html",
+    "source_name": "US Open",
+    "source_url": "https://www.usopen.org/en_US/news/index.html",
+    "date": "2026-11-10 17:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.15436703516360625,
       "detections": []
     }
   },
@@ -5877,6 +5373,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.038878463354316835,
+      "detections": []
+    }
+  },
+  {
+    "title": "Wimbledon celebrates 150 years by serving up a new vision for the English garden at RHS Chelsea Flower Show 2027",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/rhs_chelsea_flower_show",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-11-09 02:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03671842107517293,
       "detections": []
     }
   },
@@ -5998,7 +5508,7 @@
     "link": "https://www.si.com/onsi/serve/news/are-tennis-balls-really-behind-tours-injury-crisis-01m6pmayrqy1",
     "source_name": "DuckDuckGo News",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-08 09:32 EET",
+    "date": "2026-11-08 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6217,6 +5727,20 @@
     }
   },
   {
+    "title": "Elena Rybakina clinches year-end No. 1 ranking, joining fellow US Open champ Zverev",
+    "description": "Elena Rybakina clinched the 2026 WTA year-end No. 1 ranking, joining fellow US Open champion Alexander Zverev in earning the honor for the first time. (By Arthur Kapetanakis)",
+    "link": "https://www.usopen.org/en_US/news/articles/2026-11-02/elena_rybakina_clinches_year-end_no_1_ranking_joining_fellow_us_open_champ_zverev.html",
+    "source_name": "US Open",
+    "source_url": "https://www.usopen.org/en_US/news/index.html",
+    "date": "2026-11-02 23:48 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04922952844662496,
+      "detections": []
+    }
+  },
+  {
     "title": "The Mediterranean Pop Art of Dieciottantanove",
     "description": "Dieciottantanove is the work of Italian artist and architect Paola Edvige Fiori. An Italian native now working and living near Dubrovnik, Croatia, she talked to Racquet about how she combines her lifelong love of tennis, the Mediterranean Sea and geometrical shapes in her evolving art practice. The post The Mediterranean Pop Art of Dieciottantanove appeared first on Racquet .",
     "link": "https://racquetmag.com/the-mediterranean-pop-art-of-dieciottantanove/",
@@ -6250,7 +5774,7 @@
     "link": "https://sports.yahoo.com/articles/alexander-zverev-breaks-silence-world-164329792.html",
     "source_name": "DDG/Athlon Sports on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-11-01 09:32 EET",
+    "date": "2026-11-01 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6274,15 +5798,15 @@
   },
   {
     "title": "Venus Williams loses her doubles match at Guangzhou on the WTA Tour",
-    "description": "Venus Williams has lost in her first WTA Tour semifinal in eight years.",
-    "link": "https://www.clickondetroit.com/sports/2026/10/31/venus-williams-loses-her-doubles-match-at-guangzhou-on-the-wta-tour/",
-    "source_name": "DDG/clickondetroit.com",
+    "description": "Venus Williams has lost in her first WTA Tour semifinal in eight years",
+    "link": "https://www.wsbtv.com/sports/venus-williams-loses/RFD2Q46MYI63RN56S2VWB2SZEU/",
+    "source_name": "DDG/WSB-TV",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-31 09:32 EET",
+    "date": "2026-10-31 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.03791617363148701,
+      "score": 0.03764784610704133,
       "detections": []
     }
   },
@@ -6306,7 +5830,7 @@
     "link": "https://www.bbc.com/sport/tennis/articles/cq5ynegm2p53o",
     "source_name": "DDG/BBC",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-30 09:32 EET",
+    "date": "2026-10-30 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6371,6 +5895,48 @@
     }
   },
   {
+    "title": "Former US Open champ Stan Wawrinka ends career with Basel farewell",
+    "description": "Stan Wawrinka, the 2016 US Open champion, played the final match of his tennis career Tuesday in his native Switzerland at the Swiss Indoors Basel. (By Arthur Kapetanakis)",
+    "link": "https://www.usopen.org/en_US/news/articles/2026-10-28/former_us_open_champ_stan_wawrinka_ends_career_with_basel_farewell.html",
+    "source_name": "US Open",
+    "source_url": "https://www.usopen.org/en_US/news/index.html",
+    "date": "2026-10-28 20:14 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0534391474478106,
+      "detections": []
+    }
+  },
+  {
+    "title": "USTA and IBM announce five-year renewal of longstanding US Open partnership",
+    "description": "The USTA and IBM announced a five-year renewal of their longstanding and trailblazing partnership that will see IBM serve as the Official AI and Cloud Partner of the US Open through 2031.",
+    "link": "https://www.usopen.org/en_US/news/articles/2026-10-28/usta_and_ibm_announce_five-year_renewal_of_longstanding_us_open_partnership.html",
+    "source_name": "US Open",
+    "source_url": "https://www.usopen.org/en_US/news/index.html",
+    "date": "2026-10-28 16:00 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0702054854657792,
+      "detections": []
+    }
+  },
+  {
+    "title": "Hailey Baptiste, Victoria Mboko eyeing 2027 return to WTA Tour",
+    "description": "Long-term injuries curtailed the 2026 season for the rising stars.",
+    "link": "https://www.thebiglead.com/hailey-baptiste-victoria-mboko-eyeing-2027-return-wta-tour/",
+    "source_name": "DDG/The Big Lead",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-10-28 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.043446706748801085,
+      "detections": []
+    }
+  },
+  {
     "title": "Djokovic caps return with a win",
     "description": "Djokovic caps return with a winFive top-notch matches on Center Court on Thursday",
     "link": "https://www.swissindoorsbasel.ch/en/tournament/tournament-news/articles/2026-10-28Djokovic-caps-return-with-a-win.php",
@@ -6418,7 +5984,7 @@
     "link": "https://kelo.com/2026/10/26/tennis-top-doubles-players-call-on-atp-to-rethink-proposed-changes/",
     "source_name": "DDG/KELO",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-27 09:32 EET",
+    "date": "2026-10-27 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6502,7 +6068,7 @@
     "link": "https://www.si.com/onsi/serve/news/why-grass-courts-are-disappearing-from-professional-tennis-01m3wfswbvfx",
     "source_name": "DDG/Sports Illustrated",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-25 09:32 EET",
+    "date": "2026-10-25 12:07 EET",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6558,7 +6124,7 @@
     "link": "https://www.sportskeeda.com/tennis/news-pictures-amanda-anisimova-lets-loose-friends-attends-concert-latest-photodump-abrupt-end-2026-season",
     "source_name": "DDG/sportskeeda.com",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-22 09:32 EEST",
+    "date": "2026-10-22 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6567,16 +6133,16 @@
     }
   },
   {
-    "title": "Two-time defending Charleston Open champion to defend title in 2027",
-    "description": "Jessica Pegula will go for a three-peat next year at the Credit One Charleston Open on Daniel Island. The world's No. 4 player committed to play in the 2027 WTA Tour tournament.",
-    "link": "https://www.postandcourier.com/sports/defending-champion-jessica-pegula-charleston-open-2027/article_eb7a7a80-a832-45e2-98d8-40963e4035b9.html",
-    "source_name": "DDG/Post and Courier",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-21 09:32 EEST",
+    "title": "Black History Month 2026",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/black-history-month-2026",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-10-21 03:00 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
-      "score": 0.050912620504459175,
+      "score": 0.09627091164444065,
       "detections": []
     }
   },
@@ -6595,12 +6161,26 @@
     }
   },
   {
+    "title": "Two-time defending Charleston Open champion to defend title in 2027",
+    "description": "Jessica Pegula will go for a three-peat next year at the Credit One Charleston Open on Daniel Island. The world's No. 4 player committed to play in the 2027 WTA Tour tournament.",
+    "link": "https://www.postandcourier.com/sports/defending-champion-jessica-pegula-charleston-open-2027/article_eb7a7a80-a832-45e2-98d8-40963e4035b9.html",
+    "source_name": "DDG/Post and Courier",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-10-20 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.050912620504459175,
+      "detections": []
+    }
+  },
+  {
     "title": "Tennis-Thigh injury ends Swiatek's season and WTA Finals bid",
     "description": "Iga Swiatek ended her season on Tuesday after withdrawing from the Ningbo Open with a thigh injury, a decision that also ended the six-time Grand Slam champion's hopes of qualifying for the WTA Finals.",
     "link": "https://www.ksl.com/article/sports/tennis/tennis-thigh-injury-ends-swiateks-season-and-wta-finals-bid/51638544",
     "source_name": "DDG/KSL",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-20 09:32 EEST",
+    "date": "2026-10-20 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6614,7 +6194,7 @@
     "link": "https://sports.yahoo.com/articles/8-players-withdraw-atp-almaty-101516731.html",
     "source_name": "DDG/Last Word on Yahoo",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-19 09:32 EEST",
+    "date": "2026-10-19 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6656,7 +6236,7 @@
     "link": "https://www.si.com/onsi/serve/news/rise-next-tennis-gen-five-teenage-players-watch-01m3yk49130b",
     "source_name": "DDG/Sports Illustrated",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-17 09:32 EEST",
+    "date": "2026-10-17 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6707,12 +6287,26 @@
     }
   },
   {
+    "title": "Alexander Zverev clinches year-end No. 1 ranking",
+    "description": "Alexander Zverev will finish the 2026 season at No. 1 in the ATP rankings. The German won his firs two Grand Slams at Roland Garros and the US Open this year. (By Arthur Kapetanakis)",
+    "link": "https://www.usopen.org/en_US/news/articles/2026-10-15/alexander_zverev_clinches_year-end_no_1_ranking.html",
+    "source_name": "US Open",
+    "source_url": "https://www.usopen.org/en_US/news/index.html",
+    "date": "2026-10-15 20:29 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.14180199562400111,
+      "detections": []
+    }
+  },
+  {
     "title": "ATP Tour proposes rule changes designed to reduce overplaying after injuries to Alcaraz and Sinner",
     "description": "With tennis stars like Carlos Alcaraz and Jannik Sinner missing long stretches this year due to injury the ATP Tour is proposing rule changes it says will \"reduce the pressure to overplay and help players manage the demands of the season.\".",
     "link": "https://www.clickondetroit.com/sports/2026/10/15/atp-tour-proposes-rule-changes-designed-to-reduce-overplaying-after-injuries-to-alcaraz-and-sinner/",
     "source_name": "DDG/clickondetroit.com",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-15 09:32 EEST",
+    "date": "2026-10-15 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6726,25 +6320,11 @@
     "link": "https://www.espn.com/tennis/story/_/id/50189374/proposed-atp-tour-changes-address-player-welfare-compensation",
     "source_name": "DDG/ESPN",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-15 09:32 EEST",
+    "date": "2026-10-15 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
       "score": 0.03227283743200739,
-      "detections": []
-    }
-  },
-  {
-    "title": "\"Give Us More\" - Tennis Insider Urges Jannik Sinner & His Team To Go Public With The Exact Nature Of His Knee Injury",
-    "description": "Jannik Sinner and his team have been urged by a tennis insider to be more open about the exact nature of the Italian's knee injury. Sinner has been dealing with the injury since his successful Wimbledon title defense in early July, and hasn't played in any ATP Tour-level competition since then.",
-    "link": "https://sports.yahoo.com/articles/us-more-tennis-insider-urges-204334736.html",
-    "source_name": "DuckDuckGo News",
-    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-14 09:32 EEST",
-    "injection": {
-      "scanned": true,
-      "risk": "medium",
-      "score": 0.06683355942624387,
       "detections": []
     }
   },
@@ -6763,6 +6343,20 @@
     }
   },
   {
+    "title": "\"Give Us More\" - Tennis Insider Urges Jannik Sinner & His Team To Go Public With The Exact Nature Of His Knee Injury",
+    "description": "Jannik Sinner and his team have been urged by a tennis insider to be more open about the exact nature of the Italian's knee injury. Sinner has been dealing with the injury since his successful Wimbledon title defense in early July, and hasn't played in any ATP Tour-level competition since then.",
+    "link": "https://sports.yahoo.com/articles/us-more-tennis-insider-urges-204334736.html",
+    "source_name": "DuckDuckGo News",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-10-13 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.06683355942624387,
+      "detections": []
+    }
+  },
+  {
     "title": "Entry list for Swiss Indoors Basel 2026",
     "description": "Entry list for Swiss Indoors Basel 2026World tennis in a nutshell",
     "link": "https://www.swissindoorsbasel.ch/en/tournament/tournament-news/articles/202610-13_Entry-list-for-Swiss-Indoors-Basel-2026.php",
@@ -6773,6 +6367,34 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.08637056778149327,
+      "detections": []
+    }
+  },
+  {
+    "title": "Jannik Sinner's injury shows something 'strange' is going on in men's tennis, says Arthur Fils",
+    "description": "Tennis fans will have to wait until at least 2027 before they get to see Jannik Sinner back in action after the world number one...",
+    "link": "https://sports.yahoo.com/articles/jannik-sinner-injury-shows-something-230000148.html",
+    "source_name": "DDG/The Tennis Gazette on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-10-12 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.045620160649614966,
+      "detections": []
+    }
+  },
+  {
+    "title": "Longest Streaks of Consecutive ATP Tour Seasons With a Title",
+    "description": "Djokovic's 2026 China Open title marked the 102nd of his career, and also made him the first man to reach 21 straight seasons with an ATP title.",
+    "link": "https://www.si.com/onsi/serve/news/longest-streaks-consecutive-atp-tour-seasons-title-01m4dtfw2ay7",
+    "source_name": "DDG/Sports Illustrated",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-10-11 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.07665245087579023,
       "detections": []
     }
   },
@@ -6791,6 +6413,20 @@
     }
   },
   {
+    "title": "beIN Asia Pacific secures exclusive Wimbledon broadcast rights across Southeast Asia and Hong Kong until 2031",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/bein_asia_pacific_2031",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-10-09 03:00 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.049699261164313384,
+      "detections": []
+    }
+  },
+  {
     "title": "Canucks This Week – Week ending Oct. 11, 2026 (final results)",
     "description": "– It’s a crossover week with the women’s WTA 1000 in Beijing overlapping with last...",
     "link": "https://opencourt.ca/wordpress/2026/10/07/canucks-this-week-week-ending-oct-11-2026/",
@@ -6805,12 +6441,40 @@
     }
   },
   {
+    "title": "Tennis-Sinner to miss rest of 2026 to recover from knee injury",
+    "description": "World number one Jannik Sinner will not compete again in 2026 after opting to continue his recovery from a knee injury that has sidelined him since his triumphant Wimbledon campaign in July, the Italian said on Tuesday.",
+    "link": "https://www.ksl.com/article/sports/tennis/tennis-sinner-to-miss-rest-of-2026-to-recover-from-knee-injury/51632863",
+    "source_name": "DDG/KSL",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-10-06 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.06930248962010845,
+      "detections": []
+    }
+  },
+  {
+    "title": "Tennis-Djokovic wins China Open as de Minaur retires with injury",
+    "description": "Alex De Minaur retired with a groin injury during the China Open final against Novak Djokovic on Tuesday, handing the Serbian his seventh title at the tournament.",
+    "link": "https://www.ksl.com/article/sports/tennis/tennis-djokovic-wins-china-open-as-de-minaur-retires-with-injury/51632951",
+    "source_name": "DDG/KSL",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-10-06 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0457428417659727,
+      "detections": []
+    }
+  },
+  {
     "title": "WTA Tour Announces Equal Pay Initiative for 2027 Tennis Season",
     "description": "Better pay parity and schedule adjustments are part of a new pilot program announced by the WTA.",
     "link": "https://www.si.com/onsi/serve/news/wta-tour-announces-equal-pay-initiative-2027-tennis-season-01m3yyava0yb",
     "source_name": "DDG/Sports Illustrated",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-02 09:32 EEST",
+    "date": "2026-10-02 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6824,7 +6488,7 @@
     "link": "https://www.clickondetroit.com/sports/2026/10/01/wta-announces-major-milestone-with-equal-prize-money-at-italian-open-and-other-big-events-in-2027/",
     "source_name": "DDG/clickondetroit.com",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-10-01 09:32 EEST",
+    "date": "2026-10-01 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -6847,6 +6511,20 @@
     }
   },
   {
+    "title": "Tennis-Anisimova ends season early due to recurring wrist injury",
+    "description": "Sept 28 (Reuters) - American Amanda Anisimova said on Monday she would end her 2026 season early to recover from a recurring wrist injury. The 25-year-old's last match came at the US Open, where she suffered a surprise third-round defeat by Russia's ...",
+    "link": "https://kelo.com/2026/09/28/tennis-anisimova-ends-season-early-due-to-recurring-wrist-injury/",
+    "source_name": "DDG/KELO",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-09-28 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04220586451726555,
+      "detections": []
+    }
+  },
+  {
     "title": "Canucks This Week – Week ending Oct. 4, 2026 (final results)",
     "description": "– Despite it being a WTA 1000, the pickings are slim in Beijing for the...",
     "link": "https://opencourt.ca/wordpress/2026/09/27/canucks-this-week-week-ending-oct-4-2026/",
@@ -6857,6 +6535,34 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.03093087673187649,
+      "detections": []
+    }
+  },
+  {
+    "title": "Tennis-Defending champion Sinner withdraws from China Open as knee injury recovery continues",
+    "description": "Sept 25 (Reuters) - World number one Jannik Sinner has withdrawn from the China Open, saying on Friday that he is not yet ready to compete as he continues to recover from the knee injury that also forced him to miss the US Open. The 25-year-old Itali...",
+    "link": "https://kelo.com/2026/09/25/tennis-defending-champion-sinner-withdraws-from-china-open-as-knee-injury-recovery-continues/",
+    "source_name": "DDG/KELO",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-09-25 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.056011802388852804,
+      "detections": []
+    }
+  },
+  {
+    "title": "Remembering Elena Pero",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/remembering-elena-pero",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-09-25 03:00 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.038496304615280016,
       "detections": []
     }
   },
@@ -6959,6 +6665,34 @@
     }
   },
   {
+    "title": "Jack Draper to miss remainder of 2026 tennis season due to arm injury",
+    "description": "British tennis star Jack Draper will miss the remainder of the 2026 season due to his lingering arm injury, the world No. 155 announced Tuesday.",
+    "link": "https://sports.yahoo.com/articles/jack-draper-miss-remainder-2026-143110104.html",
+    "source_name": "DDG/United Press International on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-09-15 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03741628157277032,
+      "detections": []
+    }
+  },
+  {
+    "title": "US Open 2026: Week Two Recap",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/USOpen_2026_Week_Two_Recap",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-09-14 03:00 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.04530422726898885,
+      "detections": []
+    }
+  },
+  {
     "title": "Alexander Zverev Defeats Ben Shelton to Win the US Open for the First Time for his Second Major Title This Year",
     "description": "World No. 2 and top seed Alexander Zverev has won his first US Open with a 6-3, 7-6 (2), 5-7, 6-2 win over No. 8 Ben Shelton. For the German, it’s his first US Open title and second major of the year and his career.",
     "link": "https://www.tennispanorama.com/alexander-zverev-defeats-ben-shelton-to-win-the-us-open-for-the-first-time-for-his-second-major-title-this-year/",
@@ -7034,7 +6768,7 @@
     "link": "https://www.seattletimes.com/nation-world/nation/photos-of-grand-slam-tennis-action-at-the-u-s-open-in-new-york/",
     "source_name": "DDG/Seattle Times",
     "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
-    "date": "2026-09-12 09:32 EEST",
+    "date": "2026-09-12 12:07 EEST",
     "injection": {
       "scanned": true,
       "risk": "medium",
@@ -7113,6 +6847,90 @@
     }
   },
   {
+    "title": "Who has won multiple tennis Grand Slam singles titles?",
+    "description": "The Grand Slam tennis circuit features the Australian Open, French Open, Wimbledon and US Open. Which men and women have taken home the most titles?",
+    "link": "https://www.espn.com/tennis/story/_/id/39364315/who-won-most-grand-slams-tennis-history",
+    "source_name": "DDG/ESPN",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-09-10 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.07708939917066263,
+      "detections": []
+    }
+  },
+  {
+    "title": "Wimbledon commemorates 25 years of introducing local children to tennis with celebratory event",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/wimbledon_commemorates_25_years_of_wjti",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-09-07 03:00 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.03525633408513069,
+      "detections": []
+    }
+  },
+  {
+    "title": "US Open 2026: Week One Recap",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/us-open-2026---week-one-review",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-09-07 03:00 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.044531358470140656,
+      "detections": []
+    }
+  },
+  {
+    "title": "Feeling good in return from injury, Carlos Alcaraz plans to take more long breaks from tennis",
+    "description": "Feeling better than he expected after a four-month absence, Carlos Alcaraz is planning to take more breaks during the tennis season. Alcaraz returned to play at the U.S.",
+    "link": "https://apnews.com/article/us-open-carlos-alcaraz-breaks-73f241e13a891601d987081fc39a620a",
+    "source_name": "DDG/Associated Press",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-09-05 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0327786526093253,
+      "detections": []
+    }
+  },
+  {
+    "title": "\"You Can Say No\"- Carlos Alcaraz Reveals Bold Plan To Deal With \"Impossible\" Tennis Schedule & Injuries",
+    "description": "Injuries and physical exertion are a part of tennis, as they are for any other sport. But in recent years, the frequency of injuries has become so high that players have been forced to point to the demanding tour schedule.",
+    "link": "https://sports.yahoo.com/articles/no-carlos-alcaraz-reveals-bold-064305757.html",
+    "source_name": "DDG/EssentiallySports on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-09-03 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.163189258272095,
+      "detections": []
+    }
+  },
+  {
+    "title": "Injuries cloud tennis as US Open gets under way",
+    "description": "After Carlos Alcaraz and Jannik Sinner split last year's Grand Slams, the two superstars were expected to continue their see-saw rivalry in 2026.Alcaraz and Sinner are far from alone among top players missing big tournaments in 2026 due to injury, a trend that has been a source of growing alarm in the sport.",
+    "link": "https://sports.yahoo.com/articles/injuries-cloud-tennis-us-open-021534464.html",
+    "source_name": "DDG/AFP on Yahoo",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-08-31 12:07 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.06885785590348661,
+      "detections": []
+    }
+  },
+  {
     "title": "Major coup – Rafael Jódar is coming to Basel!",
     "description": "Major coup – Rafael Jódar is coming to Basel!The breakthrough player of the year completes the Star Line-Up",
     "link": "https://www.swissindoorsbasel.ch/en/tournament/tournament-news/articles/2026-08-28_Major-coup-Rafael-Jodar-is-coming-to-Basel.php",
@@ -7123,6 +6941,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.05134739516428542,
+      "detections": []
+    }
+  },
+  {
+    "title": "Grand Slams announce formation of a Grand Slam Player Advisory Council",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/grand_slam_player_advisory_council",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-08-20 03:00 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.053587163366012915,
       "detections": []
     }
   },
@@ -7221,6 +7053,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.04263528824881129,
+      "detections": []
+    }
+  },
+  {
+    "title": "Play Your Way to Wimbledon Returns to SW19 for the 2026 National Finals",
+    "description": "I have read, understand and agree to the Terms of Use",
+    "link": "https://www.wimbledon.com/en_GB/news/Play_Your_Way_to_Wimbledon_Returns_for_2026_Finals",
+    "source_name": "Wimbledon",
+    "source_url": "https://www.wimbledon.com/en_GB/news/index.html",
+    "date": "2026-07-31 03:00 EEST",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0413043389921365,
       "detections": []
     }
   },
@@ -7627,6 +7473,20 @@
       "scanned": true,
       "risk": "medium",
       "score": 0.05262511624579558,
+      "detections": []
+    }
+  },
+  {
+    "title": "5 Common Tennis Injuries Of Weekend Warriors - And How To Avoid Them",
+    "description": "Top sports physicians explain how to train your body and stay fit without falling victim to common injuries.",
+    "link": "https://www.forbes.com/sites/talpatalon/2026/03/20/5-common-tennis-injuries-of-weekend-warriors--and-how-to-avoid-them/",
+    "source_name": "DDG/Forbes",
+    "source_url": "https://duckduckgo.com/?q=tennis&iar=news&df=d",
+    "date": "2026-03-20 12:07 EET",
+    "injection": {
+      "scanned": true,
+      "risk": "medium",
+      "score": 0.0659171480401767,
       "detections": []
     }
   }
